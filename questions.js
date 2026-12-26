@@ -1,8 +1,8 @@
 // 全章复核题库，保留既有编号与原题记录。
 window.SHIYI_QUESTION_BANK = {
   "version": "2026-11-09-all-chapter-audit",
-  "sourceQuestionCount": 620,
-  "gradedSourceCount": 620,
+  "sourceQuestionCount": 968,
+  "gradedSourceCount": 968,
   "answerPolicy": "既有已更正答案继续保留；本轮争议题按用户指定的原书/试卷考试口径恢复，学术分歧及补全说明在答题后以红字展示。明确的文字错误、漏空及作者错配作修订，原题原答案逐项保留。",
   "corrections": [
     {
@@ -16714,6 +16714,8414 @@ window.SHIYI_QUESTION_BANK = {
       "restoredVariantFrom": [
         "c04-m08"
       ]
+    },
+    {
+      "id": "c01-s17",
+      "chapter": 1,
+      "stem": "车尔尼雪夫斯基认为艺术是对生活的",
+      "options": [
+        "审美",
+        "模仿",
+        "再现",
+        "表现"
+      ],
+      "multiple": false,
+      "answers": [
+        2
+      ],
+      "explanation": "真题录入：2014黑龙江艺术概论第1题。答案核对依据：中国社科院俄罗斯东欧中亚研究所（http://euroasia.cssn.cn/elsgqw/egrw/egrw_lsrw/201005/t20100520_1853119.shtml）",
+      "source": {
+        "document": "2014黑龙江艺术概论真题",
+        "page": 1,
+        "number": 17,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c02-s11",
+      "chapter": 2,
+      "stem": "关于艺术的起源在我国占主导地位的理论是",
+      "options": [
+        "游戏说",
+        "劳动说",
+        "巫术说",
+        "模仿说"
+      ],
+      "multiple": false,
+      "answers": [
+        1
+      ],
+      "explanation": "真题录入：2014黑龙江艺术概论第2题。答案核对依据：爱思想（聂珍钊，文艺起源于劳动在我国被广泛认同）（https://www.aisixiang.com/data/93803.html）",
+      "source": {
+        "document": "2014黑龙江艺术概论真题",
+        "page": 1,
+        "number": 11,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c04-s21",
+      "chapter": 4,
+      "stem": "一般意义认为，现代意义上的文化人类学确立于",
+      "options": [
+        "1932 年",
+        "1922 年",
+        "1912 年",
+        "1920 年"
+      ],
+      "multiple": false,
+      "answers": [
+        1
+      ],
+      "explanation": "真题录入：2014黑龙江艺术概论第3题。答案核对依据：识艺现有填空c04-f004（已核对：1922年）",
+      "source": {
+        "document": "2014黑龙江艺术概论真题",
+        "page": 1,
+        "number": 21,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c04-s22",
+      "chapter": 4,
+      "stem": "哲学对艺术的影响，首先表现在对",
+      "options": [
+        "艺术理论的影响",
+        "艺术作品的影响",
+        "艺术欣赏的影响",
+        "艺术家的影响"
+      ],
+      "multiple": false,
+      "answers": [
+        3
+      ],
+      "explanation": "真题录入：2014黑龙江艺术概论第4题。答案核对依据：彭吉象《艺术学概论》教材原文（掌阅）（https://m.zhangyue.com/readbook/10859706/7.html）",
+      "source": {
+        "document": "2014黑龙江艺术概论真题",
+        "page": 1,
+        "number": 22,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c05-s30",
+      "chapter": 5,
+      "stem": "悉尼歌剧院建成于",
+      "options": [
+        "1957 年",
+        "1960 年",
+        "1973 年",
+        "1979 年"
+      ],
+      "multiple": false,
+      "answers": [
+        2
+      ],
+      "explanation": "真题录入：2014黑龙江艺术概论第5题。答案核对依据：澳大利亚国家图书馆（世界遗产资料）（https://www.library.gov.au/sites/default/files/documents/2024-10/world-heritage-sites-of-australia-extract.pdf）",
+      "source": {
+        "document": "2014黑龙江艺术概论真题",
+        "page": 1,
+        "number": 30,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c06-s59",
+      "chapter": 6,
+      "stem": "书法最早也是一门",
+      "options": [
+        "实用艺术",
+        "抽象艺术",
+        "表现性艺术",
+        "再现性艺术"
+      ],
+      "multiple": false,
+      "answers": [
+        0
+      ],
+      "explanation": "真题录入：2014黑龙江艺术概论第7题。答案核对依据：识艺现有填空c06-f003（书法最早是实用艺术）",
+      "source": {
+        "document": "2014黑龙江艺术概论真题",
+        "page": 1,
+        "number": 59,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c06-s60",
+      "chapter": 6,
+      "stem": "《韩熙载夜宴图》的作者是五代画家",
+      "options": [
+        "马远",
+        "张择端",
+        "顾闳中",
+        "巨然"
+      ],
+      "multiple": false,
+      "answers": [
+        2
+      ],
+      "explanation": "真题录入：2014黑龙江艺术概论第8题。答案核对依据：识艺现有填空c01-f001（韩熙载夜宴图作者顾闳中）",
+      "source": {
+        "document": "2014黑龙江艺术概论真题",
+        "page": 1,
+        "number": 60,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c06-s61",
+      "chapter": 6,
+      "stem": "《最后的晚餐》的作者是",
+      "options": [
+        "拉斐尔",
+        "达·芬奇",
+        "米开朗琪罗",
+        "莫奈"
+      ],
+      "multiple": false,
+      "answers": [
+        1
+      ],
+      "explanation": "真题录入：2014黑龙江艺术概论第9题。答案核对依据：识艺现有选择w26-c06-s05（最后的晚餐作者达·芬奇）",
+      "source": {
+        "document": "2014黑龙江艺术概论真题",
+        "page": 2,
+        "number": 61,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c07-s69",
+      "chapter": 7,
+      "stem": "《第九交响曲》，又称为《自新大陆交响曲》的作者是",
+      "options": [
+        "莫扎特",
+        "柴可夫斯基",
+        "贝多芬",
+        "德沃夏克"
+      ],
+      "multiple": false,
+      "answers": [
+        3
+      ],
+      "explanation": "真题录入：2014黑龙江艺术概论第10题。答案核对依据：洛杉矶爱乐LA Phil曲目库（https://www.laphil.com/musicdb/pieces/5331/symphony-no-9-from-the-new-world）",
+      "source": {
+        "document": "2014黑龙江艺术概论真题",
+        "page": 2,
+        "number": 69,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c08-s54",
+      "chapter": 8,
+      "stem": "电影《卧虎藏龙》的导演是",
+      "options": [
+        "徐克",
+        "李安",
+        "张艺谋",
+        "成龙"
+      ],
+      "multiple": false,
+      "answers": [
+        1
+      ],
+      "explanation": "真题录入：2014黑龙江艺术概论第12题。答案核对依据：人民网文化频道（卧虎藏龙导演李安）（http://culture.people.com.cn/big5/n/2013/0226/c22219-20597297.html）",
+      "source": {
+        "document": "2014黑龙江艺术概论真题",
+        "page": 2,
+        "number": 54,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c08-s55",
+      "chapter": 8,
+      "stem": "戏剧《老好还乡》的作者是",
+      "options": [
+        "莎士比亚",
+        "雨果",
+        "大仲马",
+        "迪伦马特"
+      ],
+      "multiple": false,
+      "answers": [
+        3
+      ],
+      "explanation": "真题录入：2014黑龙江艺术概论第13题。答案核对依据：中国作家网/光明日报（迪伦马特与老妇还乡）（http://www.chinawriter.com.cn/news/2015/2015-05-15/242394.html）",
+      "source": {
+        "document": "2014黑龙江艺术概论真题",
+        "page": 2,
+        "number": 55,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c09-s23",
+      "chapter": 9,
+      "stem": "《离骚》的作者是",
+      "options": [
+        "李白",
+        "陆游",
+        "屈原",
+        "杜甫"
+      ],
+      "multiple": false,
+      "answers": [
+        2
+      ],
+      "explanation": "真题录入：2014黑龙江艺术概论第14题。答案核对依据：识艺现有题及教材（离骚作者屈原）",
+      "source": {
+        "document": "2014黑龙江艺术概论真题",
+        "page": 2,
+        "number": 23,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c09-s24",
+      "chapter": 9,
+      "stem": "法国象征主义作品《恶之花》的作者是",
+      "options": [
+        "歌德",
+        "波德莱尔",
+        "司汤达",
+        "果戈理"
+      ],
+      "multiple": false,
+      "answers": [
+        1
+      ],
+      "explanation": "真题录入：2014黑龙江艺术概论第15题。答案核对依据：商务印书馆（恶之花，波德莱尔象征主义）（https://www.cp.com.cn/book/3c72f128-f.html）",
+      "source": {
+        "document": "2014黑龙江艺术概论真题",
+        "page": 2,
+        "number": 24,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c09-s25",
+      "chapter": 9,
+      "stem": "美国著名作家海明威的代表作是",
+      "options": [
+        "《奥德赛》",
+        "《老人与海》",
+        "《红与黑》",
+        "《简·爱》"
+      ],
+      "multiple": false,
+      "answers": [
+        1
+      ],
+      "explanation": "真题录入：2014黑龙江艺术概论第16题。答案核对依据：识艺现有填空c09-f021（老人与海作者海明威）",
+      "source": {
+        "document": "2014黑龙江艺术概论真题",
+        "page": 2,
+        "number": 25,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c08-s56",
+      "chapter": 8,
+      "stem": "《雷雨》的作者是",
+      "options": [
+        "巴金",
+        "曹禺",
+        "鲁迅",
+        "莫言"
+      ],
+      "multiple": false,
+      "answers": [
+        1
+      ],
+      "explanation": "真题录入：2014黑龙江艺术概论第17题。答案核对依据：识艺现有选择c08-m16（雷雨作者曹禺）",
+      "source": {
+        "document": "2014黑龙江艺术概论真题",
+        "page": 2,
+        "number": 56,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c11-s18",
+      "chapter": 11,
+      "stem": "中国传统艺术的辩证思维是指",
+      "options": [
+        "悟",
+        "气",
+        "中庸",
+        "和"
+      ],
+      "multiple": false,
+      "answers": [
+        3
+      ],
+      "explanation": "真题录入：2014黑龙江艺术概论第20题。答案核对依据：海淀敬德书院（和—中国传统艺术辩证思维）（https://jdsy.hdjky.org.cn/portal/newsInfo/222/4482?index=5）",
+      "source": {
+        "document": "2014黑龙江艺术概论真题",
+        "page": 3,
+        "number": 18,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c01-m09",
+      "chapter": 1,
+      "stem": "艺术的基本特征是",
+      "options": [
+        "象征性",
+        "形象性",
+        "意象性",
+        "主体性",
+        "审美性"
+      ],
+      "multiple": true,
+      "answers": [
+        1,
+        3,
+        4
+      ],
+      "explanation": "真题录入：2014黑龙江艺术概论第21题。答案核对依据：北大文化书法网（彭吉象三特征）（https://shufa.pku.edu.cn/msjyb/65982sfw1357694.htm）",
+      "source": {
+        "document": "2014黑龙江艺术概论真题",
+        "page": 3,
+        "number": 9,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c04-m20",
+      "chapter": 4,
+      "stem": "文化大系统主要包括",
+      "options": [
+        "物质文化",
+        "传统文化",
+        "制度文化",
+        "宗教文化",
+        "精神文化"
+      ],
+      "multiple": true,
+      "answers": [
+        0,
+        2,
+        4
+      ],
+      "explanation": "真题录入：2014黑龙江艺术概论第22题。答案核对依据：彭吉象《艺术学概论》原文（豆瓣摘录）（https://book.douban.com/subject/34835136/blockquotes）",
+      "source": {
+        "document": "2014黑龙江艺术概论真题",
+        "page": 3,
+        "number": 20,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c07-m22",
+      "chapter": 7,
+      "stem": "表情艺术的主要种类是",
+      "options": [
+        "音乐",
+        "戏曲",
+        "电影",
+        "舞蹈",
+        "摄影"
+      ],
+      "multiple": true,
+      "answers": [
+        0,
+        3
+      ],
+      "explanation": "真题录入：2014黑龙江艺术概论第24题。答案核对依据：国家高等教育智慧教育平台（表情艺术=音乐舞蹈）（https://www.chinaooc.com.cn/course/6536f77d95ac7bc6588c5f32）",
+      "source": {
+        "document": "2014黑龙江艺术概论真题",
+        "page": 3,
+        "number": 22,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c08-m21",
+      "chapter": 8,
+      "stem": "总体上讲，电影的样式分为",
+      "options": [
+        "故事片",
+        "动作片",
+        "纪录片",
+        "科教片",
+        "美术片"
+      ],
+      "multiple": true,
+      "answers": [
+        0,
+        2,
+        3,
+        4
+      ],
+      "explanation": "真题录入：2014黑龙江艺术概论第25题。答案核对依据：抖音百科（电影四大样式）（https://m.baike.com/wiki/%E7%94%B5%E5%BD%B1%E8%89%BA%E6%9C%AF/21085460）",
+      "source": {
+        "document": "2014黑龙江艺术概论真题",
+        "page": 3,
+        "number": 21,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c06-m34",
+      "chapter": 6,
+      "stem": "雕塑从表现手法和形式来区分可分为",
+      "options": [
+        "石雕",
+        "圆雕",
+        "木雕",
+        "浮雕",
+        "透雕"
+      ],
+      "multiple": true,
+      "answers": [
+        1,
+        3,
+        4
+      ],
+      "explanation": "真题录入：2014黑龙江艺术概论第26题。答案核对依据：国家中小学智慧教育平台（圆雕浮雕透雕）（https://v3.ykt.cbern.com.cn/65/document/1289e6eeafeb44aeab207d0b821b2268/pdf.pdf）",
+      "source": {
+        "document": "2014黑龙江艺术概论真题",
+        "page": 3,
+        "number": 34,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c09-m14",
+      "chapter": 9,
+      "stem": "小说的基本要素是",
+      "options": [
+        "人物",
+        "形象",
+        "主题",
+        "情节",
+        "环境"
+      ],
+      "multiple": true,
+      "answers": [
+        0,
+        3,
+        4
+      ],
+      "explanation": "真题录入：2014黑龙江艺术概论第27题。答案核对依据：中国作家网（小说三要素）（https://www.chinawriter.com.cn/n1/2023/0903/c404030-40069572.html）",
+      "source": {
+        "document": "2014黑龙江艺术概论真题",
+        "page": 3,
+        "number": 14,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c09-m15",
+      "chapter": 9,
+      "stem": "“托尔斯泰三部曲\"包括",
+      "options": [
+        "《在人间》",
+        "《战争与和平》",
+        "《安娜.卡列尼娜》",
+        "《高老头》",
+        "《复活》"
+      ],
+      "multiple": true,
+      "answers": [
+        1,
+        2,
+        4
+      ],
+      "explanation": "真题录入：2014黑龙江艺术概论第28题。答案核对依据：识艺现有选择c04-m08（托尔斯泰三部长篇）",
+      "source": {
+        "document": "2014黑龙江艺术概论真题",
+        "page": 3,
+        "number": 15,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c06-m35",
+      "chapter": 6,
+      "stem": "“威尼斯画派\"的著名画家有",
+      "options": [
+        "提香",
+        "波提切利",
+        "贝里尼父子",
+        "达·芬奇",
+        "乔尔乔涅"
+      ],
+      "multiple": true,
+      "answers": [
+        0,
+        2,
+        4
+      ],
+      "explanation": "真题录入：2014黑龙江艺术概论第29题。答案核对依据：维基英文Venetian painting（威尼斯画派）（http://www.shturl.cc/c9b19c55a5d0deab268ba124308c3ada）",
+      "source": {
+        "document": "2014黑龙江艺术概论真题",
+        "page": 3,
+        "number": 35,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c08-m22",
+      "chapter": 8,
+      "stem": "“荒诞派戏剧\"的代表作品是",
+      "options": [
+        "《等待戈多》",
+        "《尤利西斯》",
+        "《秃头歌女》",
+        "《广岛之恋》",
+        "《可溶解的鱼》"
+      ],
+      "multiple": true,
+      "answers": [
+        0,
+        2
+      ],
+      "explanation": "真题录入：2014黑龙江艺术概论第30题。答案核对依据：识艺现有选择c10-m13（荒诞派等待戈多秃头歌女）",
+      "source": {
+        "document": "2014黑龙江艺术概论真题",
+        "page": 4,
+        "number": 22,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c06-s62",
+      "chapter": 6,
+      "stem": "人们常说的颜筋柳骨指的是唐代著名书法家颜真卿和（",
+      "options": [
+        "柳公权",
+        "柳宗元",
+        "柳永",
+        "柳如是"
+      ],
+      "multiple": false,
+      "answers": [
+        0
+      ],
+      "explanation": "真题录入：2015黑龙江艺术概论第6题。答案核对依据：识艺现有填空c06-f028（颜筋柳骨柳公权）",
+      "source": {
+        "document": "2015黑龙江艺术概论真题",
+        "page": 1,
+        "number": 62,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c06-s63",
+      "chapter": 6,
+      "stem": "《清明上河图》的作者是北宋画家（",
+      "options": [
+        "顾因中",
+        "吴道子",
+        "张择端",
+        "阎立本"
+      ],
+      "multiple": false,
+      "answers": [
+        2
+      ],
+      "explanation": "真题录入：2015黑龙江艺术概论第7题。答案核对依据：教材常识（清明上河图张择端）",
+      "source": {
+        "document": "2015黑龙江艺术概论真题",
+        "page": 1,
+        "number": 63,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c07-s70",
+      "chapter": 7,
+      "stem": "《第三交响曲》的作者是德国著名音乐家（",
+      "options": [
+        "贝多芬",
+        "舒伯特",
+        "肖邦",
+        "李斯特"
+      ],
+      "multiple": false,
+      "answers": [
+        0
+      ],
+      "explanation": "真题录入：2015黑龙江艺术概论第8题。答案核对依据：抖音百科（贝多芬第三交响曲“英雄”）（https://m.baike.com/wiki/%E5%8F%A4%E5%85%B8%E4%B8%BB%E4%B9%89%E9%9F%B3%E4%B9%90/890592）",
+      "source": {
+        "document": "2015黑龙江艺术概论真题",
+        "page": 1,
+        "number": 70,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c08-s57",
+      "chapter": 8,
+      "stem": "京剧“四大名旦”指梅兰芳、程砚秋、荀慧生和（",
+      "options": [
+        "马连良",
+        "谭富英",
+        "杨宝森",
+        "尚小云"
+      ],
+      "multiple": false,
+      "answers": [
+        3
+      ],
+      "explanation": "真题录入：2015黑龙江艺术概论第9题。答案核对依据：教材常识（四大名旦尚小云）",
+      "source": {
+        "document": "2015黑龙江艺术概论真题",
+        "page": 1,
+        "number": 57,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c09-s26",
+      "chapter": 9,
+      "stem": "我国最早一部诗歌总集是（",
+      "options": [
+        "木兰辞",
+        "诗经",
+        "西洲曲",
+        "敕勒歌"
+      ],
+      "multiple": false,
+      "answers": [
+        1
+      ],
+      "explanation": "真题录入：2015黑龙江艺术概论第10题。答案核对依据：教材常识（最早诗歌总集诗经）",
+      "source": {
+        "document": "2015黑龙江艺术概论真题",
+        "page": 2,
+        "number": 26,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c10-s18",
+      "chapter": 10,
+      "stem": "郑板桥“眼中之竹、胸中之竹、手中之竹”其中“胸中之竹”对应的是艺术创作中（",
+      "options": [
+        "艺术积累过程",
+        "艺术传达过程",
+        "艺术表现过程",
+        "艺术构思过程"
+      ],
+      "multiple": false,
+      "answers": [
+        3
+      ],
+      "explanation": "真题录入：2015黑龙江艺术概论第12题。答案核对依据：原图确认（胸中之竹=艺术构思）",
+      "source": {
+        "document": "2015黑龙江艺术概论真题",
+        "page": 2,
+        "number": 18,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c10-s19",
+      "chapter": 10,
+      "stem": "艺术创作主要依据的是（",
+      "options": [
+        "形象思维",
+        "发散思维",
+        "抽象思维",
+        "灵感思维"
+      ],
+      "multiple": false,
+      "answers": [
+        0
+      ],
+      "explanation": "真题录入：2015黑龙江艺术概论第15题。答案核对依据：教材常识（创作主要用形象思维）",
+      "source": {
+        "document": "2015黑龙江艺术概论真题",
+        "page": 2,
+        "number": 19,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c05-s31",
+      "chapter": 5,
+      "stem": "下面不属于世界三大园林体系的是（",
+      "options": [
+        "东方园林",
+        "欧洲园林",
+        "阿拉伯式园林",
+        "美国园林"
+      ],
+      "multiple": false,
+      "answers": [
+        3
+      ],
+      "explanation": "真题录入：2015黑龙江艺术概论第16题。答案核对依据：教材常识（三大园林无美国园林）",
+      "source": {
+        "document": "2015黑龙江艺术概论真题",
+        "page": 2,
+        "number": 31,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c08-s58",
+      "chapter": 8,
+      "stem": "电影《卧虎藏龙》的导演是（",
+      "options": [
+        "张艺谋",
+        "陈凯歌",
+        "冯小刚",
+        "李安"
+      ],
+      "multiple": false,
+      "answers": [
+        3
+      ],
+      "explanation": "真题录入：2015黑龙江艺术概论第17题。答案核对依据：识艺2014样例（卧虎藏龙李安）",
+      "source": {
+        "document": "2015黑龙江艺术概论真题",
+        "page": 2,
+        "number": 58,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c08-s59",
+      "chapter": 8,
+      "stem": "莎士比亚的剧作不包括（",
+      "options": [
+        "哈姆雷特",
+        "奥赛罗",
+        "老妇还乡",
+        "威尼斯商人"
+      ],
+      "multiple": false,
+      "answers": [
+        2
+      ],
+      "explanation": "真题录入：2015黑龙江艺术概论第18题。答案核对依据：中国作家网（老妇还乡属迪伦马特）（http://www.chinawriter.com.cn/news/2015/2015-05-15/242394.html）",
+      "source": {
+        "document": "2015黑龙江艺术概论真题",
+        "page": 2,
+        "number": 59,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c11-s19",
+      "chapter": 11,
+      "stem": "视觉形象、听觉形象、综合形象与文学形象被统称为（",
+      "options": [
+        "艺术语言",
+        "艺术意蕴",
+        "艺术形象",
+        "艺术典型"
+      ],
+      "multiple": false,
+      "answers": [
+        2
+      ],
+      "explanation": "真题录入：2015黑龙江艺术概论第20题。答案核对依据：识艺现有填空c11-f011（四类形象统称艺术形象）",
+      "source": {
+        "document": "2015黑龙江艺术概论真题",
+        "page": 3,
+        "number": 19,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c06-m36",
+      "chapter": 6,
+      "stem": "下列选项中，属于中国画的主要特点的（",
+      "options": [
+        "在工具材料上，往往采用中国特制的毛笔、墨或颜料",
+        "在构图方法上不受焦点透视的束缚，多采用散点透视法",
+        "绘画与诗文、书法、篆刻等有机地结合",
+        "受中华民族悠久的传统文化的影响",
+        "审美趣味在于真和美"
+      ],
+      "multiple": true,
+      "answers": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "真题录入：2015黑龙江艺术概论第24题。答案核对依据：原图确认（中国画特点，E“真和美”为西方口径）",
+      "source": {
+        "document": "2015黑龙江艺术概论真题",
+        "page": 3,
+        "number": 36,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c06-m37",
+      "chapter": 6,
+      "stem": "下列关于《兰亭集序》的说法正确的有（",
+      "options": [
+        "是东晋著名的书法家王羲之的作品",
+        "也称《兰亭序》",
+        "素有“天下第一行书\"的盛",
+        "全书共 28 行，共计324 字",
+        "他的书法有“若断还连”“如斜反直\"的特点"
+      ],
+      "multiple": true,
+      "answers": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "explanation": "真题录入：2015黑龙江艺术概论第25题。答案核对依据：识艺现有选择c06-m32（兰亭集序ABCDE）",
+      "source": {
+        "document": "2015黑龙江艺术概论真题",
+        "page": 3,
+        "number": 37,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c07-m23",
+      "chapter": 7,
+      "stem": "18世纪下半叶至19 世纪维也纳形成的海顿、莫扎特等人为主要代表的古典乐派，其主要特点是（",
+      "options": [
+        "推崇理性和情感的统一",
+        "注重戏剧的对比、冲突",
+        "追求艺术形式的严谨",
+        "强调激情",
+        "强调表现个性"
+      ],
+      "multiple": true,
+      "answers": [
+        0,
+        2
+      ],
+      "explanation": "真题录入：2015黑龙江艺术概论第26题。答案核对依据：抖音百科（古典乐派理智情感统一、形式严谨）（https://m.baike.com/wiki/%E5%8F%A4%E5%85%B8%E4%B8%BB%E4%B9%89%E9%9F%B3%E4%B9%90/890592）",
+      "source": {
+        "document": "2015黑龙江艺术概论真题",
+        "page": 4,
+        "number": 23,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c08-m23",
+      "chapter": 8,
+      "stem": "下列关于西方传统悲剧的说法正确的有（",
+      "options": [
+        "悲剧有命运悲剧、性格悲剧、社会悲剧等不同的发展阶段",
+        "命运悲剧的代表作有《俄狄浦斯王》",
+        "性格悲剧的代表作有《哈姆雷特》",
+        "社会悲剧的代表作有《茶花女》",
+        "西方传统悲剧的结果最终都会苦尽甘来"
+      ],
+      "multiple": true,
+      "answers": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "真题录入：2015黑龙江艺术概论第27题。答案核对依据：原图确认（西方悲剧四阶段，E苦尽甘来为中国戏曲）",
+      "source": {
+        "document": "2015黑龙江艺术概论真题",
+        "page": 4,
+        "number": 23,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c09-m16",
+      "chapter": 9,
+      "stem": "下列选项中，属于语言艺术审美特征的有（",
+      "options": [
+        "文学形象具有间接性",
+        "文学形象具有广阔性",
+        "文学作品的情感性突出",
+        "语言艺术的形象富有深刻的思想性",
+        "语言本身具有审美价值"
+      ],
+      "multiple": true,
+      "answers": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "explanation": "真题录入：2015黑龙江艺术概论第28题。答案核对依据：识艺现有选择c09-m08（拆分对应，间接广阔情感思想语言美）",
+      "source": {
+        "document": "2015黑龙江艺术概论真题",
+        "page": 4,
+        "number": 16,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c08-m24",
+      "chapter": 8,
+      "stem": "下列不属于世界古老的三大戏剧的有（",
+      "options": [
+        "古希腊戏剧",
+        "美国歌舞剧",
+        "印度梵剧",
+        "中国戏曲",
+        "电影艺术"
+      ],
+      "multiple": true,
+      "answers": [
+        1,
+        4
+      ],
+      "explanation": "真题录入：2015黑龙江艺术概论第29题。答案核对依据：原图确认（三大古老戏剧，问“不属于”）",
+      "source": {
+        "document": "2015黑龙江艺术概论真题",
+        "page": 4,
+        "number": 24,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c10-m18",
+      "chapter": 10,
+      "stem": "下列关于后现代主义文化说法正确的是（",
+      "options": [
+        "后现代主义的思想根源主要来自存在主义、非理性主义等",
+        "后现代主义强调弘扬个性与表现自我",
+        "后现代主义崇尚解构主义",
+        "后现代主义推崇大众文化",
+        "后现代主义消解艺术与非艺术的区别"
+      ],
+      "multiple": true,
+      "answers": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "explanation": "真题录入：2015黑龙江艺术概论第30题。答案核对依据：用户拍板：E项文字干净，“消解艺术与非艺术区别”是后现代公认特征，选ABCDE（现有c10-m16因E项乱字保持ABCD不动）",
+      "source": {
+        "document": "2015黑龙江艺术概论真题",
+        "page": 4,
+        "number": 18,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c01-s18",
+      "chapter": 1,
+      "stem": "认为艺术是“自我意识的表现\"的观点属于",
+      "options": [
+        "主观精神说",
+        "客观精神说",
+        "模仿说",
+        "再现说"
+      ],
+      "multiple": false,
+      "answers": [
+        0
+      ],
+      "explanation": "真题录入：2016黑龙江艺术概论第1题。答案核对依据：识艺现有题（主观精神说=自我意识表现）",
+      "source": {
+        "document": "2016黑龙江艺术概论真题",
+        "page": 1,
+        "number": 18,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c03-s11",
+      "chapter": 3,
+      "stem": "下列选项中不属于艺术教育的任务的是",
+      "options": [
+        "提高人的艺术",
+        "健全审美心理结构",
+        "普及艺术的基本知",
+        "抑制人的情感"
+      ],
+      "multiple": false,
+      "answers": [
+        3
+      ],
+      "explanation": "真题录入：2016黑龙江艺术概论第3题。答案核对依据：原图确认（艺术教育任务，“抑制情感”不属于）",
+      "source": {
+        "document": "2016黑龙江艺术概论真题",
+        "page": 1,
+        "number": 11,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c04-s23",
+      "chapter": 4,
+      "stem": "下列选项中不属于精神文化的子系统的是",
+      "options": [
+        "哲学",
+        "物质",
+        "道德",
+        "艺术"
+      ],
+      "multiple": false,
+      "answers": [
+        1
+      ],
+      "explanation": "真题录入：2016黑龙江艺术概论第4题。答案核对依据：识艺现有填空（精神文化子系统，“物质”不属于）",
+      "source": {
+        "document": "2016黑龙江艺术概论真题",
+        "page": 1,
+        "number": 23,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c04-s24",
+      "chapter": 4,
+      "stem": "下列关于现代科学技术对艺术的影响，表述不正确的是影响，也促进了科学技术与文学艺术自身的发展",
+      "options": [
+        "为艺术提供了新的物质技术手段",
+        "为艺术提供了更广阔的天地",
+        "在科学领域的重大发现对艺术观念和美学观念毫无影响",
+        "艺术与技术，美学与科学相互结合与渗透，对人类生活产生了深刻"
+      ],
+      "multiple": false,
+      "answers": [
+        2
+      ],
+      "explanation": "真题录入：2016黑龙江艺术概论第5题。答案核对依据：原图确认（科技影响，“毫无影响”不正确）",
+      "source": {
+        "document": "2016黑龙江艺术概论真题",
+        "page": 1,
+        "number": 24,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c11-s20",
+      "chapter": 11,
+      "stem": "下列选项中不能表现动作的持续状态的是",
+      "options": [
+        "绘画",
+        "影视",
+        "戏剧",
+        "文学作品"
+      ],
+      "multiple": false,
+      "answers": [
+        0
+      ],
+      "explanation": "真题录入：2016黑龙江艺术概论第7题。答案核对依据：教材常识（绘画为静态空间艺术，不能表现动作持续）",
+      "source": {
+        "document": "2016黑龙江艺术概论真题",
+        "page": 2,
+        "number": 20,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c05-s32",
+      "chapter": 5,
+      "stem": "下列选项中不属于环境设计的是",
+      "options": [
+        "装帧设计",
+        "室内设计",
+        "庭园设计",
+        "建筑设计"
+      ],
+      "multiple": false,
+      "answers": [
+        0
+      ],
+      "explanation": "真题录入：2016黑龙江艺术概论第8题。答案核对依据：原图确认（装帧设计不属于环境设计）",
+      "source": {
+        "document": "2016黑龙江艺术概论真题",
+        "page": 2,
+        "number": 32,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c05-s33",
+      "chapter": 5,
+      "stem": "下列选项中不属于传统手工艺的是",
+      "options": [
+        "玉器",
+        "书籍装帧",
+        "刺绣",
+        "景泰蓝"
+      ],
+      "multiple": false,
+      "answers": [
+        1
+      ],
+      "explanation": "真题录入：2016黑龙江艺术概论第9题。答案核对依据：原图确认（书籍装帧不属于传统手工艺）",
+      "source": {
+        "document": "2016黑龙江艺术概论真题",
+        "page": 2,
+        "number": 33,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c06-s64",
+      "chapter": 6,
+      "stem": "享有“天下第一行书\"盛誉的书法作品是",
+      "options": [
+        "《圣教序》",
+        "《阴符经》",
+        "《心经》",
+        "《兰亭集序》"
+      ],
+      "multiple": false,
+      "answers": [
+        3
+      ],
+      "explanation": "真题录入：2016黑龙江艺术概论第10题。答案核对依据：识艺现有选择c06-m32（天下第一行书兰亭集序）",
+      "source": {
+        "document": "2016黑龙江艺术概论真题",
+        "page": 2,
+        "number": 64,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c07-s71",
+      "chapter": 7,
+      "stem": "下列选项中属于打击乐器的是",
+      "options": [
+        "钢琴",
+        "小号",
+        "锣",
+        "笛"
+      ],
+      "multiple": false,
+      "answers": [
+        2
+      ],
+      "explanation": "真题录入：2016黑龙江艺术概论第11题。答案核对依据：教材常识（锣为打击乐器）",
+      "source": {
+        "document": "2016黑龙江艺术概论真题",
+        "page": 2,
+        "number": 71,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c07-s72",
+      "chapter": 7,
+      "stem": "以海顿、莫扎特和贝多芬为主要代表的音乐流派是",
+      "options": [
+        "民族乐派",
+        "浪漫乐派",
+        "古典乐派",
+        "现代乐派"
+      ],
+      "multiple": false,
+      "answers": [
+        2
+      ],
+      "explanation": "真题录入：2016黑龙江艺术概论第12题。答案核对依据：识艺现有填空c07-f014（古典乐派三杰）",
+      "source": {
+        "document": "2016黑龙江艺术概论真题",
+        "page": 2,
+        "number": 72,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c08-s60",
+      "chapter": 8,
+      "stem": "戏剧艺术按照作品的样式类型可分为悲剧、喜剧和",
+      "options": [
+        "儿童剧",
+        "名慕剧",
+        "独幕剧",
+        "正剧"
+      ],
+      "multiple": false,
+      "answers": [
+        3
+      ],
+      "explanation": "真题录入：2016黑龙江艺术概论第13题。答案核对依据：识艺现有选择c08-s07（悲剧喜剧正剧）",
+      "source": {
+        "document": "2016黑龙江艺术概论真题",
+        "page": 2,
+        "number": 60,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c08-s61",
+      "chapter": 8,
+      "stem": "曾被称为“盛在铁盒子里的大使\"的艺术门类是",
+      "options": [
+        "电影",
+        "戏剧",
+        "声乐",
+        "国画"
+      ],
+      "multiple": false,
+      "answers": [
+        0
+      ],
+      "explanation": "真题录入：2016黑龙江艺术概论第14题。答案核对依据：教材常识（电影=盛在铁盒子里的大使）",
+      "source": {
+        "document": "2016黑龙江艺术概论真题",
+        "page": 2,
+        "number": 61,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c09-s27",
+      "chapter": 9,
+      "stem": "根据容量大小和篇幅长短，可将小说分为长篇小说、中篇小说和",
+      "options": [
+        "神话小说",
+        "传奇小说",
+        "志怪小说",
+        "短篇小说"
+      ],
+      "multiple": false,
+      "answers": [
+        3
+      ],
+      "explanation": "真题录入：2016黑龙江艺术概论第15题。答案核对依据：教材常识（长中短篇小说）",
+      "source": {
+        "document": "2016黑龙江艺术概论真题",
+        "page": 2,
+        "number": 27,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c11-s21",
+      "chapter": 11,
+      "stem": "由人的耳朵直接感受的，构成材料是时间性的艺术形象是",
+      "options": [
+        "视觉形象",
+        "听觉形象",
+        "综合形象",
+        "文学形象"
+      ],
+      "multiple": false,
+      "answers": [
+        1
+      ],
+      "explanation": "真题录入：2016黑龙江艺术概论第16题。答案核对依据：识艺现有填空c11-f016（听觉形象）",
+      "source": {
+        "document": "2016黑龙江艺术概论真题",
+        "page": 2,
+        "number": 21,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c11-s22",
+      "chapter": 11,
+      "stem": "将诗分为物镜、情境、意境的著作是唐代诗人王昌龄的",
+      "options": [
+        "《诗品》",
+        "《文赋》",
+        "《诗格》",
+        "《文心雕龙》"
+      ],
+      "multiple": false,
+      "answers": [
+        2
+      ],
+      "explanation": "真题录入：2016黑龙江艺术概论第17题。答案核对依据：识艺现有填空c11-f071（王昌龄诗格三境）",
+      "source": {
+        "document": "2016黑龙江艺术概论真题",
+        "page": 3,
+        "number": 22,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c06-s65",
+      "chapter": 6,
+      "stem": "举世闻名的雕塑作品《思想者》的创作者是法国著名雕塑家",
+      "options": [
+        "乌冬",
+        "罗丹",
+        "吕德",
+        "贾科海蒂"
+      ],
+      "multiple": false,
+      "answers": [
+        1
+      ],
+      "explanation": "真题录入：2016黑龙江艺术概论第19题。答案核对依据：识艺现有填空c01-f016（罗丹思想者）",
+      "source": {
+        "document": "2016黑龙江艺术概论真题",
+        "page": 3,
+        "number": 65,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c11-s23",
+      "chapter": 11,
+      "stem": "下列关于艺术意蕴表述不正确的是别中包含着普遍",
+      "options": [
+        "从一定意义上讲，它是艺术作品蕴藏的文化含义和人文精神",
+        "不完全是由艺术形象体现出来的主题思想",
+        "指艺术作品应当在有限中体现出无限，在偶然中蓝藏着必然，在个",
+        "是每一个艺术作品都必须具有的"
+      ],
+      "multiple": false,
+      "answers": [
+        3
+      ],
+      "explanation": "真题录入：2016黑龙江艺术概论第20题。答案核对依据：识艺现有选择c11-m04（艺术意蕴非每作必有）",
+      "source": {
+        "document": "2016黑龙江艺术概论真题",
+        "page": 3,
+        "number": 23,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c06-m38",
+      "chapter": 6,
+      "stem": "下列选项中属于拉斐尔所绘制的壁画作品包括",
+      "options": [
+        "《维摩像》",
+        "《鹿王本生图》",
+        "《雅典学院》",
+        "《巴那斯山》",
+        "《圣典辩论》"
+      ],
+      "multiple": true,
+      "answers": [
+        2,
+        3,
+        4
+      ],
+      "explanation": "真题录入：2016黑龙江艺术概论第23题。答案核对依据：原图确认（拉斐尔壁画，维摩诘/鹿王本生为中国绘画）",
+      "source": {
+        "document": "2016黑龙江艺术概论真题",
+        "page": 3,
+        "number": 38,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c05-m11",
+      "chapter": 5,
+      "stem": "下列关于建筑艺术表述正确的有",
+      "options": [
+        "空间是建筑的基本形式要素",
+        "形体主要指建筑物的总体轮廓",
+        "三个基本原则分别是实用、坚固和美观",
+        "均衡主要指建筑在构图上的对称",
+        "最常见的均衡方式是在中轴线的左右实现对称"
+      ],
+      "multiple": true,
+      "answers": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "explanation": "真题录入：2016黑龙江艺术概论第24题。答案核对依据：原图确认（建筑艺术五项全对）",
+      "source": {
+        "document": "2016黑龙江艺术概论真题",
+        "page": 4,
+        "number": 11,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c05-m12",
+      "chapter": 5,
+      "stem": "下列关于园林艺术表述正确的有",
+      "options": [
+        "园林不注重观赏性",
+        "中国园林特别重视人与自然的亲和，可称为自然式",
+        "欧洲园林强调几何形图案",
+        "阿拉伯园林崇尚自然美",
+        "阿拉伯式园林发源于挪威"
+      ],
+      "multiple": true,
+      "answers": [
+        1,
+        2
+      ],
+      "explanation": "真题录入：2016黑龙江艺术概论第25题。答案核对依据：原图确认（中国自然式、欧洲几何式；阿拉伯园林几何式且源于中东）",
+      "source": {
+        "document": "2016黑龙江艺术概论真题",
+        "page": 4,
+        "number": 12,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c05-m13",
+      "chapter": 5,
+      "stem": "下列选项中属于视觉设汁范围的有",
+      "options": [
+        "装帧设计",
+        "印刷设计",
+        "包装设计",
+        "展示陈列设计",
+        "广告设计"
+      ],
+      "multiple": true,
+      "answers": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "explanation": "真题录入：2016黑龙江艺术概论第26题。答案核对依据：原图确认（视觉设计五项）",
+      "source": {
+        "document": "2016黑龙江艺术概论真题",
+        "page": 4,
+        "number": 13,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c06-m39",
+      "chapter": 6,
+      "stem": "下列关于中国绘画的表述不正确的有",
+      "options": [
+        "中国绘画尚意",
+        "中国绘画重表现",
+        "中国绘画重理性",
+        "中国绘画由光和色来表现物象",
+        "中国绘画严格遵守时间和空间的界限"
+      ],
+      "multiple": true,
+      "answers": [
+        2,
+        3,
+        4
+      ],
+      "explanation": "真题录入：2016黑龙江艺术概论第27题。答案核对依据：原图确认（中国绘画“不正确”：重理性/光色/守时空界限为西方）",
+      "source": {
+        "document": "2016黑龙江艺术概论真题",
+        "page": 4,
+        "number": 39,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c06-m40",
+      "chapter": 6,
+      "stem": "广义的大篆包括",
+      "options": [
+        "秦篆",
+        "甲骨文",
+        "金文",
+        "文",
+        "正书"
+      ],
+      "multiple": true,
+      "answers": [
+        1,
+        2,
+        3
+      ],
+      "explanation": "真题录入：2016黑龙江艺术概论第29题。答案核对依据：识艺现有选择c06-m19（大篆甲骨文金文籀文）",
+      "source": {
+        "document": "2016黑龙江艺术概论真题",
+        "page": 5,
+        "number": 40,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c07-m24",
+      "chapter": 7,
+      "stem": "下列关于舞蹈艺术的表述正确的有",
+      "options": [
+        "最早的舞蹈既是巫术礼仪，又是歌舞活动",
+        "交际舞最早起源于欧洲",
+        "华尔兹俗称“慢四步\"",
+        "布鲁斯俗称“慢三步\"",
+        "探戈和伦巴节奏鲜明、动作跳跃"
+      ],
+      "multiple": true,
+      "answers": [
+        0,
+        1,
+        4
+      ],
+      "explanation": "真题录入：2016黑龙江艺术概论第30题。答案核对依据：原图确认（华尔兹=慢三步、布鲁斯=慢四步，C/D说反）",
+      "source": {
+        "document": "2016黑龙江艺术概论真题",
+        "page": 5,
+        "number": 24,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c01-s19",
+      "chapter": 1,
+      "stem": "被称为“艺术学之父\"的德国哲学家是（",
+      "options": [
+        "康拉德·费德勒",
+        "伊曼努尔·康德",
+        "弗里德里希·威廉·尼采",
+        "车尔尼雪夫斯基"
+      ],
+      "multiple": false,
+      "answers": [
+        0
+      ],
+      "explanation": "真题录入：2017黑龙江艺术概论第1题。答案核对依据：教材常识（艺术学之父费德勒）",
+      "source": {
+        "document": "2017黑龙江艺术概论真题",
+        "page": 1,
+        "number": 19,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c06-s66",
+      "chapter": 6,
+      "stem": "意大利文艺复兴时期美术作品《西斯廷圣母》的创作者是（",
+      "options": [
+        "罗丹",
+        "拉斐尔",
+        "达·芬奇",
+        "米开朗基罗"
+      ],
+      "multiple": false,
+      "answers": [
+        1
+      ],
+      "explanation": "真题录入：2017黑龙江艺术概论第2题。答案核对依据：教材常识（西斯廷圣母拉斐尔）",
+      "source": {
+        "document": "2017黑龙江艺术概论真题",
+        "page": 1,
+        "number": 66,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c01-s20",
+      "chapter": 1,
+      "stem": "马克思从生产实践活动出发考察艺术问题，提出的概念是（）",
+      "options": [
+        "客观精神说",
+        "艺术生产",
+        "剩余价值",
+        "．审美意识"
+      ],
+      "multiple": false,
+      "answers": [
+        1
+      ],
+      "explanation": "真题录入：2017黑龙江艺术概论第3题。答案核对依据：识艺现有选择c01-s09（艺术生产）",
+      "source": {
+        "document": "2017黑龙江艺术概论真题",
+        "page": 1,
+        "number": 20,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c06-s67",
+      "chapter": 6,
+      "stem": "法国莫奈的作品《日出印象》、《草垛》属于（",
+      "options": [
+        "现实主义",
+        "新古典主义",
+        "浪漫主义",
+        "印象主义"
+      ],
+      "multiple": false,
+      "answers": [
+        3
+      ],
+      "explanation": "真题录入：2017黑龙江艺术概论第4题。答案核对依据：教材常识（莫奈印象主义）",
+      "source": {
+        "document": "2017黑龙江艺术概论真题",
+        "page": 1,
+        "number": 67,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c04-s25",
+      "chapter": 4,
+      "stem": "最早提出“意识流\"这一概念的人是（",
+      "options": [
+        "威廉·詹姆斯",
+        "普鲁斯特",
+        "乔伊斯",
+        "费里尼"
+      ],
+      "multiple": false,
+      "answers": [
+        0
+      ],
+      "explanation": "真题录入：2017黑龙江艺术概论第5题。答案核对依据：识艺现有选择w26-c04-s13（意识流威廉·詹姆斯）",
+      "source": {
+        "document": "2017黑龙江艺术概论真题",
+        "page": 1,
+        "number": 25,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c05-s34",
+      "chapter": 5,
+      "stem": "下列选项中不属于静态艺术的是（",
+      "options": [
+        "建筑",
+        "绘画",
+        "雕塑",
+        "影视"
+      ],
+      "multiple": false,
+      "answers": [
+        3
+      ],
+      "explanation": "真题录入：2017黑龙江艺术概论第6题。答案核对依据：识艺现有填空c05-f025（静态艺术，影视为动态）",
+      "source": {
+        "document": "2017黑龙江艺术概论真题",
+        "page": 1,
+        "number": 34,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c06-s68",
+      "chapter": 6,
+      "stem": "写出《祭侄文稿》追祭以身殉国的侄子的唐代书法家是（",
+      "options": [
+        "王安石",
+        "颜真卿",
+        "褚遂良",
+        "柳公权"
+      ],
+      "multiple": false,
+      "answers": [
+        1
+      ],
+      "explanation": "真题录入：2017黑龙江艺术概论第7题。答案核对依据：教材常识（祭侄文稿颜真卿）",
+      "source": {
+        "document": "2017黑龙江艺术概论真题",
+        "page": 1,
+        "number": 68,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c09-s28",
+      "chapter": 9,
+      "stem": "．小说三要素不包括（",
+      "options": [
+        "形象",
+        "环境",
+        "人物",
+        "情节"
+      ],
+      "multiple": false,
+      "answers": [
+        0
+      ],
+      "explanation": "真题录入：2017黑龙江艺术概论第8题。答案核对依据：识艺现有题（小说三要素人物情节环境）",
+      "source": {
+        "document": "2017黑龙江艺术概论真题",
+        "page": 1,
+        "number": 28,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c09-s29",
+      "chapter": 9,
+      "stem": "中国西汉司马迁所作、被鲁迅称为“史家之绝唱，无前之《离强》\"的落作是（《南史》",
+      "options": [
+        "《汉书》",
+        "《史记》",
+        "《资治通鉴》",
+        "《南史》"
+      ],
+      "multiple": false,
+      "answers": [
+        1
+      ],
+      "explanation": "真题录入：2017黑龙江艺术概论第9题。答案核对依据：教材常识（史记）",
+      "source": {
+        "document": "2017黑龙江艺术概论真题",
+        "page": 1,
+        "number": 29,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c09-s30",
+      "chapter": 9,
+      "stem": "创作“激流三部曲”、《家》、《春》、《秋》的中国作家是（",
+      "options": [
+        "茅盾",
+        "胡适",
+        "老舍",
+        "巴金"
+      ],
+      "multiple": false,
+      "answers": [
+        3
+      ],
+      "explanation": "真题录入：2017黑龙江艺术概论第10题。答案核对依据：教材常识（巴金激流三部曲）",
+      "source": {
+        "document": "2017黑龙江艺术概论真题",
+        "page": 2,
+        "number": 30,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c12-s30",
+      "chapter": 12,
+      "stem": "伊赛尔认为任何文学本文都具有未定型，它的存在本身就是一个",
+      "options": [
+        "意识经验",
+        "潜意识",
+        "召唤结构",
+        "艺术境界"
+      ],
+      "multiple": false,
+      "answers": [
+        2
+      ],
+      "explanation": "真题录入：2017黑龙江艺术概论第11题。答案核对依据：识艺现有填空c12-f028（伊瑟尔召唤结构）",
+      "source": {
+        "document": "2017黑龙江艺术概论真题",
+        "page": 2,
+        "number": 30,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c11-s24",
+      "chapter": 11,
+      "stem": "彭吉象主编的《中国艺术学》里，将中国传统艺术精神提炼为(",
+      "options": [
+        "道、气、心、舞、悟、和",
+        "形、象、言、意、道、心",
+        "气、韵、法、舞、灵、心",
+        "儒、释、道、空、正、雅"
+      ],
+      "multiple": false,
+      "answers": [
+        0
+      ],
+      "explanation": "真题录入：2017黑龙江艺术概论第12题。答案核对依据：识艺现有填空c11-f082（道气心舞悟和）",
+      "source": {
+        "document": "2017黑龙江艺术概论真题",
+        "page": 2,
+        "number": 24,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c09-s31",
+      "chapter": 9,
+      "stem": "歌德花费近 60 年时间完成的诗剧是（",
+      "options": [
+        "《复活》",
+        "《浮士德》",
+        "《伊利亚特》",
+        "《荒原》"
+      ],
+      "multiple": false,
+      "answers": [
+        1
+      ],
+      "explanation": "真题录入：2017黑龙江艺术概论第13题。答案核对依据：教材常识（歌德浮士德）",
+      "source": {
+        "document": "2017黑龙江艺术概论真题",
+        "page": 2,
+        "number": 31,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c09-s32",
+      "chapter": 9,
+      "stem": "长篇小说《约翰·克里斯朵夫》的作者是法国作家（",
+      "options": [
+        "马丁.希恩",
+        "尤特凯维奇",
+        "罗曼·罗兰",
+        "梅特林克"
+      ],
+      "multiple": false,
+      "answers": [
+        2
+      ],
+      "explanation": "真题录入：2017黑龙江艺术概论第14题。答案核对依据：教材常识（罗曼·罗兰）",
+      "source": {
+        "document": "2017黑龙江艺术概论真题",
+        "page": 2,
+        "number": 32,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c08-s62",
+      "chapter": 8,
+      "stem": "莫里哀的讽刺喜剧《伪君子》中伪善卑劣的主角是（",
+      "options": [
+        "达尔丢夫",
+        "老葛朗台",
+        "奥勒罗莫夫",
+        "艾丝美拉达"
+      ],
+      "multiple": false,
+      "answers": [
+        0
+      ],
+      "explanation": "真题录入：2017黑龙江艺术概论第15题。答案核对依据：教材常识（伪君子达尔丢夫）",
+      "source": {
+        "document": "2017黑龙江艺术概论真题",
+        "page": 2,
+        "number": 62,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c10-s20",
+      "chapter": 10,
+      "stem": "弗洛伊德将人的心理结构分为了三个部分：本我、自我和（",
+      "options": [
+        "意识",
+        "超我",
+        "思维",
+        "逻辑"
+      ],
+      "multiple": false,
+      "answers": [
+        1
+      ],
+      "explanation": "真题录入：2017黑龙江艺术概论第16题。答案核对依据：识艺现有填空c10-f026（弗洛伊德超我）",
+      "source": {
+        "document": "2017黑龙江艺术概论真题",
+        "page": 2,
+        "number": 20,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c10-s21",
+      "chapter": 10,
+      "stem": "艺术家的思维方式主要是（",
+      "options": [
+        "逻辑推理",
+        "抽象思维",
+        "形象思维",
+        "思维定式"
+      ],
+      "multiple": false,
+      "answers": [
+        2
+      ],
+      "explanation": "真题录入：2017黑龙江艺术概论第17题。答案核对依据：识艺现有题（形象思维）",
+      "source": {
+        "document": "2017黑龙江艺术概论真题",
+        "page": 2,
+        "number": 21,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c09-s33",
+      "chapter": 9,
+      "stem": "高尔基的自传体小说三部曲包括《童年》、《在人间》和（）",
+      "options": [
+        "《城南旧事》",
+        "《老妇还乡》",
+        "《百年孤独》",
+        "《我的大学》"
+      ],
+      "multiple": false,
+      "answers": [
+        3
+      ],
+      "explanation": "真题录入：2017黑龙江艺术概论第18题。答案核对依据：教材常识（高尔基我的大学）",
+      "source": {
+        "document": "2017黑龙江艺术概论真题",
+        "page": 2,
+        "number": 33,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c05-s35",
+      "chapter": 5,
+      "stem": "世界三大园林体系包括阿拉伯式园林、欧洲园林和（",
+      "options": [
+        "苏州园林",
+        "行宫园林",
+        "东方园林",
+        "巴比伦园林"
+      ],
+      "multiple": false,
+      "answers": [
+        2
+      ],
+      "explanation": "真题录入：2017黑龙江艺术概论第20题。答案核对依据：识艺现有题（三大园林东方园林）",
+      "source": {
+        "document": "2017黑龙江艺术概论真题",
+        "page": 3,
+        "number": 35,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c01-m10",
+      "chapter": 1,
+      "stem": "艺术的基本特征（",
+      "options": [
+        "形象性",
+        "主体性",
+        "审美性",
+        "发展性",
+        "稳定性"
+      ],
+      "multiple": true,
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "真题录入：2017黑龙江艺术概论第21题。答案核对依据：识艺现有题（三特征形象主体审美）",
+      "source": {
+        "document": "2017黑龙江艺术概论真题",
+        "page": 3,
+        "number": 10,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c09-m17",
+      "chapter": 9,
+      "stem": "托尔斯泰所创作的“三部曲”包括（",
+      "options": [
+        "《莫斯科没有眼泪》",
+        "《战争与和平》",
+        "《玩偶之家》",
+        "《复活》",
+        "《安娜.卡列尼娜》"
+      ],
+      "multiple": true,
+      "answers": [
+        1,
+        3,
+        4
+      ],
+      "explanation": "真题录入：2017黑龙江艺术概论第22题。答案核对依据：识艺现有选择c04-m08（托尔斯泰三部长篇）",
+      "source": {
+        "document": "2017黑龙江艺术概论真题",
+        "page": 3,
+        "number": 17,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c02-m04",
+      "chapter": 2,
+      "stem": "在关于艺术起源的众多观点中，影响较大的主要有（",
+      "options": [
+        "模仿说",
+        "游戏说",
+        "表现说",
+        "巫术说",
+        "劳动说"
+      ],
+      "multiple": true,
+      "answers": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "explanation": "真题录入：2017黑龙江艺术概论第23题。答案核对依据：识艺现有题（五大起源说）",
+      "source": {
+        "document": "2017黑龙江艺术概论真题",
+        "page": 3,
+        "number": 4,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c05-m14",
+      "chapter": 5,
+      "stem": "实用艺术的审美特征包括（",
+      "options": [
+        "实用性与审美性",
+        "表现性与形式美",
+        "民族性与时代性",
+        "物质性与内韵美",
+        "逻辑性与理想性"
+      ],
+      "multiple": true,
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "真题录入：2017黑龙江艺术概论第24题。答案核对依据：教材常识（实用艺术三审美特征）",
+      "source": {
+        "document": "2017黑龙江艺术概论真题",
+        "page": 3,
+        "number": 14,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c08-m25",
+      "chapter": 8,
+      "stem": "代表古希腊悲剧艺术最高成就的三大悲剧家是（",
+      "options": [
+        "阿里斯托芬",
+        "弗洛伊德",
+        "埃斯库罗斯",
+        "索福克勒斯",
+        "欧里庇得斯"
+      ],
+      "multiple": true,
+      "answers": [
+        2,
+        3,
+        4
+      ],
+      "explanation": "真题录入：2017黑龙江艺术概论第25题。答案核对依据：教材常识（古希腊三大悲剧家）",
+      "source": {
+        "document": "2017黑龙江艺术概论真题",
+        "page": 3,
+        "number": 25,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c01-m11",
+      "chapter": 1,
+      "stem": "艺术社会价值的产生和实现，必须通过艺术生产的全过程，它包含的环节有（",
+      "options": [
+        "艺术创作",
+        "艺术灵感",
+        "艺术作品",
+        "艺术形象",
+        "艺术鉴赏"
+      ],
+      "multiple": true,
+      "answers": [
+        0,
+        2,
+        4
+      ],
+      "explanation": "真题录入：2017黑龙江艺术概论第26题。答案核对依据：教材常识（艺术生产全过程：创作-作品-鉴赏）",
+      "source": {
+        "document": "2017黑龙江艺术概论真题",
+        "page": 3,
+        "number": 11,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c08-m26",
+      "chapter": 8,
+      "stem": "在影视艺术中，蒙太奇的完整概念应该包括的含义有（",
+      "options": [
+        "为电影提供了丰富的技术手段和艺术语言",
+        "具有浓都的民族风格和民族特色",
+        "从技术层面上讲，蒙太奇就是剪辑",
+        "从艺术层面上讲，应当是电影的基本结构手段和叙事方式",
+        "从美学层面上讲，是影视艺术独特的思维方式和创作方法"
+      ],
+      "multiple": true,
+      "answers": [
+        2,
+        3,
+        4
+      ],
+      "explanation": "真题录入：2017黑龙江艺术概论第27题。答案核对依据：教材常识（蒙太奇三层含义）",
+      "source": {
+        "document": "2017黑龙江艺术概论真题",
+        "page": 3,
+        "number": 26,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c08-m27",
+      "chapter": 8,
+      "stem": "戏剧家莎士比亚的“四大悲剧\"有（",
+      "options": [
+        "《成尼斯商人》",
+        "《麦克白》",
+        "《李尔王》",
+        "《奥赛罗》",
+        "《哈姆雷特》"
+      ],
+      "multiple": true,
+      "answers": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "explanation": "真题录入：2017黑龙江艺术概论第28题。答案核对依据：教材常识（莎士比亚四大悲剧）",
+      "source": {
+        "document": "2017黑龙江艺术概论真题",
+        "page": 4,
+        "number": 27,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c10-m19",
+      "chapter": 10,
+      "stem": "艺术创作的过程大致可以分为哪几个阶段？（",
+      "options": [
+        "艺术体验思维",
+        "艺术体验活动",
+        "艺术构思活动",
+        "艺术传达活动",
+        "艺术创作活动"
+      ],
+      "multiple": true,
+      "answers": [
+        1,
+        2,
+        3
+      ],
+      "explanation": "真题录入：2017黑龙江艺术概论第29题。答案核对依据：识艺现有题（创作三阶段体验构思传达）",
+      "source": {
+        "document": "2017黑龙江艺术概论真题",
+        "page": 4,
+        "number": 19,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c11-m09",
+      "chapter": 11,
+      "stem": "从艺术作品的角度来看，艺术形象可以分为（",
+      "options": [
+        "视觉形象",
+        "听觉形象",
+        "综合形象",
+        "文学形象",
+        "人物形象"
+      ],
+      "multiple": true,
+      "answers": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "真题录入：2017黑龙江艺术概论第30题。答案核对依据：识艺现有题（四类形象）",
+      "source": {
+        "document": "2017黑龙江艺术概论真题",
+        "page": 4,
+        "number": 9,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c02-s12",
+      "chapter": 2,
+      "stem": "《美育书简》的作者是（",
+      "options": [
+        "席勒",
+        "康德",
+        "苏珊.朗格",
+        "斯宾塞"
+      ],
+      "multiple": false,
+      "answers": [
+        0
+      ],
+      "explanation": "真题录入：2018黑龙江艺术概论第1题。答案核对依据：识艺现有填空c02-f016（席勒美育书简）",
+      "source": {
+        "document": "2018黑龙江艺术概论真题",
+        "page": 1,
+        "number": 12,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c03-s12",
+      "chapter": 3,
+      "stem": "下列选项中，不属于艺术审美教育作用特点之一的是（",
+      "options": [
+        "以情感人",
+        "促进就业",
+        "潜移默化",
+        "寓教于乐"
+      ],
+      "multiple": false,
+      "answers": [
+        1
+      ],
+      "explanation": "真题录入：2018黑龙江艺术概论第2题。答案核对依据：识艺现有选择c03-m06（审美教育特点，促进就业不属于）",
+      "source": {
+        "document": "2018黑龙江艺术概论真题",
+        "page": 1,
+        "number": 12,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c08-s63",
+      "chapter": 8,
+      "stem": "中国电视事业的开端是（",
+      "options": [
+        "1895 年 12 月 28 日",
+        "1936 年 11 月 2 日",
+        "1954 年 11月2 日",
+        "1958 年5 月 1日"
+      ],
+      "multiple": false,
+      "answers": [
+        3
+      ],
+      "explanation": "真题录入：2018黑龙江艺术概论第3题。答案核对依据：识艺现有选择c08-s42（我国第一座电视台1958）",
+      "source": {
+        "document": "2018黑龙江艺术概论真题",
+        "page": 1,
+        "number": 63,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c12-s31",
+      "chapter": 12,
+      "stem": "艺术鉴赏活动的中心环节是（",
+      "options": [
+        "审美直觉",
+        "审美升华",
+        "审美体验",
+        "审美教育"
+      ],
+      "multiple": false,
+      "answers": [
+        2
+      ],
+      "explanation": "真题录入：2018黑龙江艺术概论第4题。答案核对依据：教材常识（鉴赏中心环节审美体验）",
+      "source": {
+        "document": "2018黑龙江艺术概论真题",
+        "page": 1,
+        "number": 31,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c05-s36",
+      "chapter": 5,
+      "stem": "建筑在构图上的对称指的是（",
+      "options": [
+        "节奏",
+        "色彩",
+        "反复",
+        "均衡"
+      ],
+      "multiple": false,
+      "answers": [
+        3
+      ],
+      "explanation": "真题录入：2018黑龙江艺术概论第6题。答案核对依据：识艺现有填空c05（建筑均衡）",
+      "source": {
+        "document": "2018黑龙江艺术概论真题",
+        "page": 1,
+        "number": 36,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c05-s37",
+      "chapter": 5,
+      "stem": "下列属于环境设计的是（",
+      "options": [
+        "庭园设计",
+        "包装设计",
+        "印刷设计",
+        "装帧设计"
+      ],
+      "multiple": false,
+      "answers": [
+        0
+      ],
+      "explanation": "真题录入：2018黑龙江艺术概论第7题。答案核对依据：识艺现有题（环境设计含庭园）",
+      "source": {
+        "document": "2018黑龙江艺术概论真题",
+        "page": 1,
+        "number": 37,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c06-s69",
+      "chapter": 6,
+      "stem": "下列不属于明末清初“四大名僧\"的是（",
+      "options": [
+        "石涛",
+        "八大山人",
+        "仇英",
+        "弘仁"
+      ],
+      "multiple": false,
+      "answers": [
+        2
+      ],
+      "explanation": "真题录入：2018黑龙江艺术概论第8题。答案核对依据：教材常识（四大名僧，仇英为明四家）",
+      "source": {
+        "document": "2018黑龙江艺术概论真题",
+        "page": 1,
+        "number": 69,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c06-s70",
+      "chapter": 6,
+      "stem": "下列不属于文艺复兴时期“画坛三杰\"的是（",
+      "options": [
+        "达.芬奇",
+        "达利",
+        "拉斐尔",
+        "米开朗基罗"
+      ],
+      "multiple": false,
+      "answers": [
+        1
+      ],
+      "explanation": "真题录入：2018黑龙江艺术概论第9题。答案核对依据：教材常识（画坛三杰，达利为现代派）",
+      "source": {
+        "document": "2018黑龙江艺术概论真题",
+        "page": 1,
+        "number": 70,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c06-s71",
+      "chapter": 6,
+      "stem": "以表现大自然的风景为主的是（",
+      "options": [
+        "肖像摄影",
+        "人物摄影",
+        "风光摄影",
+        "舞台摄影"
+      ],
+      "multiple": false,
+      "answers": [
+        2
+      ],
+      "explanation": "真题录入：2018黑龙江艺术概论第10题。答案核对依据：识艺现有填空w26-c06-f07（风光摄影）",
+      "source": {
+        "document": "2018黑龙江艺术概论真题",
+        "page": 2,
+        "number": 71,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c07-s73",
+      "chapter": 7,
+      "stem": "芭蕾是法文Ballet 的音译，起源于（",
+      "options": [
+        "法国",
+        "意大利",
+        "俄国",
+        "英国"
+      ],
+      "multiple": false,
+      "answers": [
+        1
+      ],
+      "explanation": "真题录入：2018黑龙江艺术概论第11题。答案核对依据：识艺现有填空c07-f049（芭蕾起源意大利）",
+      "source": {
+        "document": "2018黑龙江艺术概论真题",
+        "page": 2,
+        "number": 73,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c06-s72",
+      "chapter": 6,
+      "stem": "《韩熙载夜宴图》的作者是五代南唐画家（",
+      "options": [
+        "顾炎武",
+        "王羲之",
+        "张择端",
+        "顾闳中"
+      ],
+      "multiple": false,
+      "answers": [
+        3
+      ],
+      "explanation": "真题录入：2018黑龙江艺术概论第12题。答案核对依据：识艺现有填空c01-f001（顾闳中）",
+      "source": {
+        "document": "2018黑龙江艺术概论真题",
+        "page": 2,
+        "number": 72,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c07-s74",
+      "chapter": 7,
+      "stem": "下列人物中，不属于古典乐派的是（",
+      "options": [
+        "肖邦",
+        "海顿",
+        "莫扎特",
+        "贝多芬"
+      ],
+      "multiple": false,
+      "answers": [
+        0
+      ],
+      "explanation": "真题录入：2018黑龙江艺术概论第13题。答案核对依据：识艺现有填空c07-f014（古典乐派，肖邦为浪漫派）",
+      "source": {
+        "document": "2018黑龙江艺术概论真题",
+        "page": 2,
+        "number": 74,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c07-s75",
+      "chapter": 7,
+      "stem": "在音乐中，最基本和最重要的表现手段是（",
+      "options": [
+        "指挥家",
+        "复调",
+        "曲式",
+        "节奏"
+      ],
+      "multiple": false,
+      "answers": [
+        3
+      ],
+      "explanation": "真题录入：2018黑龙江艺术概论第14题。答案核对依据：识艺现有选择c07-m19（节奏最基本表现手段）",
+      "source": {
+        "document": "2018黑龙江艺术概论真题",
+        "page": 2,
+        "number": 75,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c07-s76",
+      "chapter": 7,
+      "stem": "由捷克作曲家德沃夏克创作的，又称为《自新大陆交响曲》的是",
+      "options": [
+        "《第三交响曲》",
+        "《第六交响曲》",
+        "《第九交响曲》",
+        "《第五交响曲》"
+      ],
+      "multiple": false,
+      "answers": [
+        2
+      ],
+      "explanation": "真题录入：2018黑龙江艺术概论第15题。答案核对依据：识艺现有选择（德沃夏克第九自新大陆）",
+      "source": {
+        "document": "2018黑龙江艺术概论真题",
+        "page": 2,
+        "number": 76,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c08-s64",
+      "chapter": 8,
+      "stem": "下列人物中，不属于古希腊三大悲剧家的是（",
+      "options": [
+        "莎士比亚",
+        "埃斯库罗斯",
+        "索福克勒斯",
+        "欧里庇得斯"
+      ],
+      "multiple": false,
+      "answers": [
+        0
+      ],
+      "explanation": "真题录入：2018黑龙江艺术概论第16题。答案核对依据：识艺现有选择（三大悲剧家，莎士比亚不属于）",
+      "source": {
+        "document": "2018黑龙江艺术概论真题",
+        "page": 2,
+        "number": 64,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c09-s34",
+      "chapter": 9,
+      "stem": "《荷马史诗》被正式用文字记录下来的时间是（",
+      "options": [
+        "公元前 6 世纪",
+        "公元前 7世纪",
+        "公元前 8 世纪",
+        "公元前 9 世纪"
+      ],
+      "multiple": false,
+      "answers": [
+        0
+      ],
+      "explanation": "真题录入：2018黑龙江艺术概论第17题。答案核对依据：教材常识（荷马史诗公元前6世纪文字记录）",
+      "source": {
+        "document": "2018黑龙江艺术概论真题",
+        "page": 2,
+        "number": 34,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c11-s25",
+      "chapter": 11,
+      "stem": "下列表述不正确的是（",
+      "options": [
+        "听觉形象的构成材料是时间性的",
+        "视觉形象的构成材料是空间性的",
+        "综合形象的构成材料仅仅是时间性的",
+        "文学形象最鲜明的特征是间接性"
+      ],
+      "multiple": false,
+      "answers": [
+        2
+      ],
+      "explanation": "真题录入：2018黑龙江艺术概论第18题。答案核对依据：识艺现有题（综合形象时空兼具）",
+      "source": {
+        "document": "2018黑龙江艺术概论真题",
+        "page": 2,
+        "number": 25,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c12-s32",
+      "chapter": 12,
+      "stem": "在:1750年第一次使用了“美学\"这个术语，标志美学作为一门独立学科的诞生，亦被称为“美学之父的是”（",
+      "options": [
+        "苏珊.朗格",
+        "姆嘉通",
+        "黑格尔",
+        "夏夫兹博里"
+      ],
+      "multiple": false,
+      "answers": [
+        1
+      ],
+      "explanation": "真题录入：2018黑龙江艺术概论第19题。答案核对依据：识艺现有填空c12-f063（美学之父鲍姆嘉通1750）",
+      "source": {
+        "document": "2018黑龙江艺术概论真题",
+        "page": 3,
+        "number": 32,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c12-s33",
+      "chapter": 12,
+      "stem": "鉴赏主体审美经验的创新期待视野指的是鉴赏心理的（",
+      "options": [
+        "保守性",
+        "封闭性",
+        "融合性",
+        "变异性"
+      ],
+      "multiple": false,
+      "answers": [
+        3
+      ],
+      "explanation": "真题录入：2018黑龙江艺术概论第20题。答案核对依据：识艺现有填空c12-f069（创新期待视野=变异性）",
+      "source": {
+        "document": "2018黑龙江艺术概论真题",
+        "page": 3,
+        "number": 33,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c03-m08",
+      "chapter": 3,
+      "stem": "下列关于美育的说法，表述正确的有（者王国维",
+      "options": [
+        "“美育\"这个概念是由 18世纪德国美学家席勒正式提出来的",
+        "美育的核心是艺术教育",
+        "西方近代美育理论的发展，对20世纪初的中国没有产生任何影响",
+        "中国近代最早公开将美育与德育、智育相提并论来提倡的是清末学",
+        "蔡元培提出了“以美育代宗教\"的主张"
+      ],
+      "multiple": true,
+      "answers": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "explanation": "真题录入：2018黑龙江艺术概论第21题。答案核对依据：原图确认（C“没有任何影响”错）",
+      "source": {
+        "document": "2018黑龙江艺术概论真题",
+        "page": 3,
+        "number": 8,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c04-m21",
+      "chapter": 4,
+      "stem": "下列关于象征主义的表述，正确的有（",
+      "options": [
+        "是西方现代派艺术中出现最早、影响最大的一个流派",
+        "理论基础是叔本华的唯心主义哲学",
+        "理论基础是柏格森的直觉主义",
+        "象征主义艺术家强调用象征和暗示来表现人们内心的精神世界",
+        "代表人物在文学上有波德莱尔、艾略特"
+      ],
+      "multiple": true,
+      "answers": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "explanation": "真题录入：2018黑龙江艺术概论第22题。答案核对依据：识艺现有填空c04-f006（象征主义理论基础叔本华，柏格森不选）",
+      "source": {
+        "document": "2018黑龙江艺术概论真题",
+        "page": 3,
+        "number": 21,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c06-m41",
+      "chapter": 6,
+      "stem": "下列属于莫高窟壁画的有（",
+      "options": [
+        "《维摩洁像》",
+        "《鹿王本生图》",
+        "《雅典学院》",
+        "《巴那斯山》",
+        "《张议潮夫妇出行图》"
+      ],
+      "multiple": true,
+      "answers": [
+        0,
+        1,
+        4
+      ],
+      "explanation": "真题录入：2018黑龙江艺术概论第23题。答案核对依据：识艺现有题（莫高窟壁画，雅典学院巴那斯山为拉斐尔）",
+      "source": {
+        "document": "2018黑龙江艺术概论真题",
+        "page": 4,
+        "number": 41,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c12-m07",
+      "chapter": 12,
+      "stem": "接受美学的内容十分丰富，其中影响最大的概念是（",
+      "options": [
+        "布洛提出的“距离说\"",
+        "姚斯提出的“期待视野\"",
+        "马斯洛提出的“高峰体验'",
+        "伊塞尔提出的“空白\"",
+        "马克思提出的“艺术生产I"
+      ],
+      "multiple": true,
+      "answers": [
+        1,
+        3
+      ],
+      "explanation": "真题录入：2018黑龙江艺术概论第24题。答案核对依据：识艺现有填空c12-f093（姚斯期待视野、伊塞尔空白）",
+      "source": {
+        "document": "2018黑龙江艺术概论真题",
+        "page": 4,
+        "number": 7,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c05-m15",
+      "chapter": 5,
+      "stem": "以艺术形象的审美方式为依据，艺术可以划分为（",
+      "options": [
+        "动态艺术",
+        "听觉艺术",
+        "视觉艺术",
+        "视听艺术",
+        "时空艺术"
+      ],
+      "multiple": true,
+      "answers": [
+        1,
+        2,
+        3
+      ],
+      "explanation": "真题录入：2018黑龙江艺术概论第25题。答案核对依据：识艺现有填空c05-f036（听觉视觉视听艺术）",
+      "source": {
+        "document": "2018黑龙江艺术概论真题",
+        "page": 4,
+        "number": 15,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c06-m42",
+      "chapter": 6,
+      "stem": "下列关于西方绘画，表述正确的有（",
+      "options": [
+        "西方绘画尚意",
+        "西方绘画重表现",
+        "两方给画重理性",
+        "西方绘画由光和色来表现物象",
+        "西方绘画严格遵守时间利空间的界限"
+      ],
+      "multiple": true,
+      "answers": [
+        2,
+        3,
+        4
+      ],
+      "explanation": "真题录入：2018黑龙江艺术概论第26题。答案核对依据：识艺现有题（西方绘画重理性光色守时空）",
+      "source": {
+        "document": "2018黑龙江艺术概论真题",
+        "page": 4,
+        "number": 42,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c08-m28",
+      "chapter": 8,
+      "stem": "综合艺术的审美特征包括（",
+      "options": [
+        "综合性与独特性",
+        "情节性与主人公",
+        "民族性与时代性",
+        "文学性与表演性",
+        "问接性与广阔性"
+      ],
+      "multiple": true,
+      "answers": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "真题录入：2018黑龙江艺术概论第27题。答案核对依据：教材常识（综合艺术审美四特征，间接广阔为语言艺术）",
+      "source": {
+        "document": "2018黑龙江艺术概论真题",
+        "page": 4,
+        "number": 28,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c06-m43",
+      "chapter": 6,
+      "stem": "下列关于书法艺术，表述正确的有（",
+      "options": [
+        "小篆又叫做秦篆",
+        "楷书又叫做正楷",
+        "草书始于汉代",
+        "侧重于草法的行书叫行草",
+        "侧重于楷法的行书叫行楷"
+      ],
+      "multiple": true,
+      "answers": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "explanation": "真题录入：2018黑龙江艺术概论第28题。答案核对依据：识艺现有题（书法五项全对）",
+      "source": {
+        "document": "2018黑龙江艺术概论真题",
+        "page": 4,
+        "number": 43,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c07-m25",
+      "chapter": 7,
+      "stem": "下列关于音乐艺术，表述正确的有（",
+      "options": [
+        "交响曲是由大型管弦乐队演奏的器乐套曲",
+        "交响曲通常包含 4 个乐章",
+        "贝多芬被人们尊称为“乐圣\"",
+        "《热情》是贝多芬音乐风格成熟的标志",
+        "《第三交响曲》是贝多芬音乐风格成熟的标志"
+      ],
+      "multiple": true,
+      "answers": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "explanation": "真题录入：2018黑龙江艺术概论第29题。答案核对依据：识艺现有题（贝多芬风格成熟标志为第三交响曲，非热情）",
+      "source": {
+        "document": "2018黑龙江艺术概论真题",
+        "page": 4,
+        "number": 25,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c08-m29",
+      "chapter": 8,
+      "stem": "下列关于戏剧的表述，正确的有（",
+      "options": [
+        "没有冲突就没有戏剧",
+        "戏剧没有自身独具的特征",
+        "戏剧性是戏剧艺术首要特征",
+        "剧场性是戏剧艺术的特点之一",
+        "戏剧艺术最本质的要素是演员"
+      ],
+      "multiple": true,
+      "answers": [
+        0,
+        2,
+        3,
+        4
+      ],
+      "explanation": "真题录入：2018黑龙江艺术概论第30题。答案核对依据：识艺现有题（戏剧特征，B“没有独具特征”错）",
+      "source": {
+        "document": "2018黑龙江艺术概论真题",
+        "page": 5,
+        "number": 29,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c07-s77",
+      "chapter": 7,
+      "stem": "贝多芬创作的《第三交响曲》又称为",
+      "options": [
+        "《命运交响曲》",
+        "《田园交响曲》",
+        "《英雄交响曲》",
+        "《合唱交响曲》"
+      ],
+      "multiple": false,
+      "answers": [
+        2
+      ],
+      "explanation": "真题录入：2019黑龙江艺术概论第1题。答案核对依据：识艺现有题（贝多芬第三英雄交响曲）",
+      "source": {
+        "document": "2019黑龙江艺术概论真题",
+        "page": 1,
+        "number": 77,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c07-s78",
+      "chapter": 7,
+      "stem": "第一部真正的芭蕾舞作品是》D、《睡美人》",
+      "options": [
+        "《吉赛尔》",
+        "《王后喜剧芭蕾》",
+        "《天鹅湖》",
+        ""
+      ],
+      "multiple": false,
+      "answers": [
+        1
+      ],
+      "explanation": "真题录入：2019黑龙江艺术概论第2题。答案核对依据：识艺现有填空c07-f015（第一部真正芭蕾王后喜剧芭蕾）",
+      "source": {
+        "document": "2019黑龙江艺术概论真题",
+        "page": 1,
+        "number": 78,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c06-s73",
+      "chapter": 6,
+      "stem": "下列不属于“明代四大家\"的是",
+      "options": [
+        "弘仁",
+        "文徵明",
+        "唐寅",
+        "仇英"
+      ],
+      "multiple": false,
+      "answers": [
+        0
+      ],
+      "explanation": "真题录入：2019黑龙江艺术概论第3题。答案核对依据：教材常识（明四家，弘仁为四大名僧）",
+      "source": {
+        "document": "2019黑龙江艺术概论真题",
+        "page": 1,
+        "number": 73,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c09-s35",
+      "chapter": 9,
+      "stem": "下列哪部作品是俄国作家托尔斯泰的著作",
+      "options": [
+        "《荷马史诗》",
+        "《神曲》",
+        "《红与黑》",
+        "《战争与和平》"
+      ],
+      "multiple": false,
+      "answers": [
+        3
+      ],
+      "explanation": "真题录入：2019黑龙江艺术概论第4题。答案核对依据：识艺现有选择c04-m08（托尔斯泰战争与和平）",
+      "source": {
+        "document": "2019黑龙江艺术概论真题",
+        "page": 1,
+        "number": 35,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c08-s65",
+      "chapter": 8,
+      "stem": "下列哪部作品是元代杂剧家关汉卿的代表作品",
+      "options": [
+        "《牡丹亭》",
+        "《窦娥冤》",
+        "《西厢记》",
+        "《三岔口》"
+      ],
+      "multiple": false,
+      "answers": [
+        1
+      ],
+      "explanation": "真题录入：2019黑龙江艺术概论第5题。答案核对依据：识艺现有填空c08-f044（关汉卿窦娥冤）",
+      "source": {
+        "document": "2019黑龙江艺术概论真题",
+        "page": 1,
+        "number": 65,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c09-s36",
+      "chapter": 9,
+      "stem": "下列哪部作品不属于巴金的“激流三部曲”",
+      "options": [
+        "《家》",
+        "《春》",
+        "《风》",
+        "《秋》"
+      ],
+      "multiple": false,
+      "answers": [
+        2
+      ],
+      "explanation": "真题录入：2019黑龙江艺术概论第7题。答案核对依据：识艺现有题（巴金激流家春秋，风不属于）",
+      "source": {
+        "document": "2019黑龙江艺术概论真题",
+        "page": 1,
+        "number": 36,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c06-s74",
+      "chapter": 6,
+      "stem": "雕塑《思想者》的作者是",
+      "options": [
+        "米开朗基罗",
+        "拉斐尔",
+        "达利",
+        "罗丹"
+      ],
+      "multiple": false,
+      "answers": [
+        3
+      ],
+      "explanation": "真题录入：2019黑龙江艺术概论第8题。答案核对依据：识艺现有填空c01-f016（罗丹思想者）",
+      "source": {
+        "document": "2019黑龙江艺术概论真题",
+        "page": 1,
+        "number": 74,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c09-s37",
+      "chapter": 9,
+      "stem": "改编成戏剧的同名小说《茶花女》的作者是",
+      "options": [
+        "小仲马",
+        "大仲马",
+        "易卜生",
+        "迪伦马特"
+      ],
+      "multiple": false,
+      "answers": [
+        0
+      ],
+      "explanation": "真题录入：2019黑龙江艺术概论第9题。答案核对依据：教材常识（茶花女小仲马）",
+      "source": {
+        "document": "2019黑龙江艺术概论真题",
+        "page": 1,
+        "number": 37,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c03-s13",
+      "chapter": 3,
+      "stem": "美育的核心是",
+      "options": [
+        "艺术教育",
+        "艺术鉴赏",
+        "艺术思维",
+        "艺术审美"
+      ],
+      "multiple": false,
+      "answers": [
+        0
+      ],
+      "explanation": "真题录入：2019黑龙江艺术概论第11题。答案核对依据：识艺现有填空c03-f022（艺术教育为美育核心）",
+      "source": {
+        "document": "2019黑龙江艺术概论真题",
+        "page": 2,
+        "number": 13,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c09-s38",
+      "chapter": 9,
+      "stem": "下列不属于散文种类的是",
+      "options": [
+        "抒情散文",
+        "叙事散文",
+        "议论散文",
+        "诗歌散文"
+      ],
+      "multiple": false,
+      "answers": [
+        3
+      ],
+      "explanation": "真题录入：2019黑龙江艺术概论第12题。答案核对依据：识艺现有填空c09-f002（散文抒情叙事议论，诗歌散文不属）",
+      "source": {
+        "document": "2019黑龙江艺术概论真题",
+        "page": 2,
+        "number": 38,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c06-s75",
+      "chapter": 6,
+      "stem": "龙门石窟的代表作奉先寺卢舍那大佛像出自我国",
+      "options": [
+        "魏晋时期",
+        "南北朝时期",
+        "唐朝",
+        "宋朝"
+      ],
+      "multiple": false,
+      "answers": [
+        2
+      ],
+      "explanation": "真题录入：2019黑龙江艺术概论第13题。答案核对依据：教材常识（奉先寺卢舍那大佛为唐代）",
+      "source": {
+        "document": "2019黑龙江艺术概论真题",
+        "page": 2,
+        "number": 75,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c08-s66",
+      "chapter": 8,
+      "stem": "昆曲发源于哪个省份",
+      "options": [
+        "浙江省",
+        "江西省",
+        "江苏省",
+        "安徽省"
+      ],
+      "multiple": false,
+      "answers": [
+        2
+      ],
+      "explanation": "真题录入：2019黑龙江艺术概论第14题。答案核对依据：教材常识（昆曲发源于江苏昆山）",
+      "source": {
+        "document": "2019黑龙江艺术概论真题",
+        "page": 2,
+        "number": 66,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c02-s13",
+      "chapter": 2,
+      "stem": "游戏说的代表人物不包括",
+      "options": [
+        "席勒",
+        "斯宾塞",
+        "谷鲁斯",
+        "黑格尔"
+      ],
+      "multiple": false,
+      "answers": [
+        3
+      ],
+      "explanation": "真题录入：2019黑龙江艺术概论第15题。答案核对依据：识艺现有题（游戏说席勒斯宾塞谷鲁斯，黑格尔不属）",
+      "source": {
+        "document": "2019黑龙江艺术概论真题",
+        "page": 2,
+        "number": 13,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c06-s76",
+      "chapter": 6,
+      "stem": "《清明上河图》的作者是",
+      "options": [
+        "张择端",
+        "张大千",
+        "顾闳中",
+        "郑板桥"
+      ],
+      "multiple": false,
+      "answers": [
+        0
+      ],
+      "explanation": "真题录入：2019黑龙江艺术概论第17题。答案核对依据：识艺现有题（清明上河图张择端）",
+      "source": {
+        "document": "2019黑龙江艺术概论真题",
+        "page": 2,
+        "number": 76,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c08-s67",
+      "chapter": 8,
+      "stem": "电影《罗生门》的导演是",
+      "options": [
+        "伯格曼",
+        "费里尼",
+        "黑泽明",
+        "科波拉"
+      ],
+      "multiple": false,
+      "answers": [
+        2
+      ],
+      "explanation": "真题录入：2019黑龙江艺术概论第18题。答案核对依据：教材常识（罗生门黑泽明）",
+      "source": {
+        "document": "2019黑龙江艺术概论真题",
+        "page": 2,
+        "number": 67,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c05-s38",
+      "chapter": 5,
+      "stem": "澳大利亚的悉尼歌剧院，堪称“有机建筑\"的一个杰作，它的设计师是(",
+      "options": [
+        "贝聿明",
+        "伍重",
+        "格罗彼乌斯",
+        "维特鲁威"
+      ],
+      "multiple": false,
+      "answers": [
+        1
+      ],
+      "explanation": "真题录入：2019黑龙江艺术概论第19题。答案核对依据：识艺现有题（悉尼歌剧院伍重）",
+      "source": {
+        "document": "2019黑龙江艺术概论真题",
+        "page": 2,
+        "number": 38,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c07-s79",
+      "chapter": 7,
+      "stem": "歌剧《费加罗的婚礼》的作者是",
+      "options": [
+        "肖邦",
+        "李斯特",
+        "瓦格纳",
+        "莫扎特"
+      ],
+      "multiple": false,
+      "answers": [
+        3
+      ],
+      "explanation": "真题录入：2019黑龙江艺术概论第20题。答案核对依据：教材常识（费加罗婚礼莫扎特）",
+      "source": {
+        "document": "2019黑龙江艺术概论真题",
+        "page": 3,
+        "number": 79,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c06-m44",
+      "chapter": 6,
+      "stem": "造型艺术主要包括哪些种类",
+      "options": [
+        "绘画",
+        "雕塑",
+        "戏曲",
+        "书法",
+        "摄影"
+      ],
+      "multiple": true,
+      "answers": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "explanation": "真题录入：2019黑龙江艺术概论第21题。答案核对依据：识艺现有题（造型艺术绘画雕塑书法摄影，戏曲为综合）",
+      "source": {
+        "document": "2019黑龙江艺术概论真题",
+        "page": 3,
+        "number": 44,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c03-m09",
+      "chapter": 3,
+      "stem": "艺术的具体社会功能有许多种，但主要社会功能应当是",
+      "options": [
+        "责任功能",
+        "审美教育功能",
+        "审美娱乐功能",
+        "审美认知功能",
+        "使用功能"
+      ],
+      "multiple": true,
+      "answers": [
+        1,
+        2,
+        3
+      ],
+      "explanation": "真题录入：2019黑龙江艺术概论第22题。答案核对依据：识艺现有题（三大社会功能认知教育娱乐）",
+      "source": {
+        "document": "2019黑龙江艺术概论真题",
+        "page": 3,
+        "number": 9,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c05-m16",
+      "chapter": 5,
+      "stem": "中国园林艺术的美学思想包括",
+      "options": [
+        "自然美",
+        "建筑美",
+        "意境美",
+        "感官美",
+        "文化美"
+      ],
+      "multiple": true,
+      "answers": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "explanation": "真题录入：2019黑龙江艺术概论第23题。答案核对依据：识艺现有填空c05-f028（园林自然建筑文化美+意境美，感官美不选）",
+      "source": {
+        "document": "2019黑龙江艺术概论真题",
+        "page": 3,
+        "number": 16,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c12-m08",
+      "chapter": 12,
+      "stem": "艺术批评具有哪些特征",
+      "options": [
+        "科学性",
+        "审美性",
+        "实践性",
+        "创造性",
+        "艺术性"
+      ],
+      "multiple": true,
+      "answers": [
+        0,
+        4
+      ],
+      "explanation": "真题录入：2019黑龙江艺术概论第24题。答案核对依据：彭吉象教材（艺术批评二重性：科学性与艺术性统一）（http://www.freekaoyan.com/jy/zhuanyekeziliao/2019/03-22/1553213552384825_9.shtml）",
+      "source": {
+        "document": "2019黑龙江艺术概论真题",
+        "page": 3,
+        "number": 8,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c09-m18",
+      "chapter": 9,
+      "stem": "语言艺术指人们常说的文学，它包括",
+      "options": [
+        "诗歌",
+        "散文",
+        "小说",
+        "剧本",
+        "绘画"
+      ],
+      "multiple": true,
+      "answers": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "真题录入：2019黑龙江艺术概论第25题。答案核对依据：识艺现有题（语言艺术诗歌散文小说剧本，绘画不选）",
+      "source": {
+        "document": "2019黑龙江艺术概论真题",
+        "page": 3,
+        "number": 18,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c07-m26",
+      "chapter": 7,
+      "stem": "我国的民间舞源远流长，十分丰富，一般可分为",
+      "options": [
+        "汉族民间舞",
+        "筷子民间舞",
+        "狮子民间舞",
+        "少数民族民间舞",
+        "腰鼓民间舞"
+      ],
+      "multiple": true,
+      "answers": [
+        0,
+        3
+      ],
+      "explanation": "真题录入：2019黑龙江艺术概论第26题。答案核对依据：教材常识（民间舞分汉族与少数民族，其余为具体舞种）",
+      "source": {
+        "document": "2019黑龙江艺术概论真题",
+        "page": 3,
+        "number": 26,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c10-m20",
+      "chapter": 10,
+      "stem": "形象思维的主要特征包括",
+      "options": [
+        "感性",
+        "想象性",
+        "情感性",
+        "整体性",
+        "审美性"
+      ],
+      "multiple": true,
+      "answers": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "真题录入：2019黑龙江艺术概论第27题。答案核对依据：彭吉象教材（形象思维感性想象情感整体性，审美性不选）",
+      "source": {
+        "document": "2019黑龙江艺术概论真题",
+        "page": 3,
+        "number": 20,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c05-m17",
+      "chapter": 5,
+      "stem": "实用艺术是指实用和审美相结合的表现性空间艺术，主要包括",
+      "options": [
+        "宗教艺术 B、园林艺术 C、工艺美术 D、现代设计 E、建筑艺术",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "multiple": true,
+      "answers": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "explanation": "真题录入：2019黑龙江艺术概论第28题。答案核对依据：识艺现有题（实用艺术园林工艺美术现代设计建筑，宗教不选）",
+      "source": {
+        "document": "2019黑龙江艺术概论真题",
+        "page": 3,
+        "number": 17,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c06-m45",
+      "chapter": 6,
+      "stem": "下列关于中国画表述正确的有",
+      "options": [
+        "中国画又称“水墨画\"或“彩墨画”",
+        "中国画构图灵活自由",
+        "中国画具有内容美和形式美",
+        "中国画工具材料独特",
+        "中国画源于中国传统文化和丰富的美学思想"
+      ],
+      "multiple": true,
+      "answers": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "explanation": "真题录入：2019黑龙江艺术概论第29题。答案核对依据：识艺现有题（中国画五项全对）",
+      "source": {
+        "document": "2019黑龙江艺术概论真题",
+        "page": 4,
+        "number": 45,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c02-m05",
+      "chapter": 2,
+      "stem": "《艺术的起源》中提到，导致艺术产生的最基本的人类生活冲动的来源是",
+      "options": [
+        "劳动 B、巫术 C、恋爱与性欲冲动",
+        "",
+        "",
+        "知识传达 E、记忆保存",
+        ""
+      ],
+      "multiple": true,
+      "answers": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "explanation": "真题录入：2019黑龙江艺术概论第30题。答案核对依据：识艺现有填空c02-f030（希尔恩六类冲动，选项五项均在其中）",
+      "source": {
+        "document": "2019黑龙江艺术概论真题",
+        "page": 4,
+        "number": 5,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c08-s68",
+      "chapter": 8,
+      "stem": "在戏剧这一综合体中，居于中心地位和主导地位的是（",
+      "options": [
+        "剧本",
+        "导演艺术",
+        "演员的表演艺术",
+        "舞台布景"
+      ],
+      "multiple": false,
+      "answers": [
+        2
+      ],
+      "explanation": "真题录入：2020黑龙江艺术概论第1题。答案核对依据：识艺现有题（戏剧中心为演员表演）",
+      "source": {
+        "document": "2020黑龙江艺术概论真题",
+        "page": 1,
+        "number": 68,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c08-s69",
+      "chapter": 8,
+      "stem": "下列作品属于莎士比亚悲剧创作最高成就标志的是（",
+      "options": [
+        "《俄狄浦斯王》",
+        "《仲夏夜之梦》",
+        "《哈姆雷特》",
+        "《无事生非》"
+      ],
+      "multiple": false,
+      "answers": [
+        2
+      ],
+      "explanation": "真题录入：2020黑龙江艺术概论第2题。答案核对依据：识艺现有题（哈姆雷特为悲剧最高成就）",
+      "source": {
+        "document": "2020黑龙江艺术概论真题",
+        "page": 1,
+        "number": 69,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c05-s39",
+      "chapter": 5,
+      "stem": "我国古代漆器工艺的高峰是在（",
+      "options": [
+        "汉代",
+        "周代",
+        "秦代",
+        "唐代"
+      ],
+      "multiple": false,
+      "answers": [
+        0
+      ],
+      "explanation": "真题录入：2020黑龙江艺术概论第3题。答案核对依据：识艺现有选择w26-c05-s11（漆器高峰汉代）",
+      "source": {
+        "document": "2020黑龙江艺术概论真题",
+        "page": 1,
+        "number": 39,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c09-s39",
+      "chapter": 9,
+      "stem": "下列不属于小说三要素的是（",
+      "options": [
+        "脚本",
+        "人物",
+        "情节",
+        "环境"
+      ],
+      "multiple": false,
+      "answers": [
+        0
+      ],
+      "explanation": "真题录入：2020黑龙江艺术概论第4题。答案核对依据：识艺现有题（小说三要素人物情节环境，脚本不属）",
+      "source": {
+        "document": "2020黑龙江艺术概论真题",
+        "page": 1,
+        "number": 39,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c08-s70",
+      "chapter": 8,
+      "stem": "元代戏曲创作和演出空前繁荣，其中成就较高的《窦娥冤》的作者是（",
+      "options": [
+        "王实甫",
+        "汤显祖",
+        "关汉卿",
+        "马连良"
+      ],
+      "multiple": false,
+      "answers": [
+        2
+      ],
+      "explanation": "真题录入：2020黑龙江艺术概论第5题。答案核对依据：识艺现有填空c08-f044（窦娥冤关汉卿）",
+      "source": {
+        "document": "2020黑龙江艺术概论真题",
+        "page": 1,
+        "number": 70,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c07-s80",
+      "chapter": 7,
+      "stem": "下列不属于芭蕾舞的是（",
+      "options": [
+        "《天鹅湖》",
+        "《睡美人》",
+        "《吉赛尔》",
+        "《宝莲灯》"
+      ],
+      "multiple": false,
+      "answers": [
+        3
+      ],
+      "explanation": "真题录入：2020黑龙江艺术概论第6题。答案核对依据：教材常识（宝莲灯为中国民族舞剧，非芭蕾）",
+      "source": {
+        "document": "2020黑龙江艺术概论真题",
+        "page": 1,
+        "number": 80,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c06-s77",
+      "chapter": 6,
+      "stem": "著名书法家王羲之的《兰亭集序》，亦称《兰亭序》，是著名的行书法帖，写于（",
+      "options": [
+        "东晋时期",
+        "西晋时期",
+        "北宋时期",
+        "南宋时期"
+      ],
+      "multiple": false,
+      "answers": [
+        0
+      ],
+      "explanation": "真题录入：2020黑龙江艺术概论第7题。答案核对依据：识艺现有选择c06-m32（兰亭集序东晋）",
+      "source": {
+        "document": "2020黑龙江艺术概论真题",
+        "page": 1,
+        "number": 77,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c06-s78",
+      "chapter": 6,
+      "stem": "摄影技术的发明者是法国人（",
+      "options": [
+        "阿尔普",
+        "罗丹",
+        "亨利.摩尔",
+        "达盖尔"
+      ],
+      "multiple": false,
+      "answers": [
+        3
+      ],
+      "explanation": "真题录入：2020黑龙江艺术概论第8题。答案核对依据：识艺现有选择c06-s29（达盖尔1839摄影）",
+      "source": {
+        "document": "2020黑龙江艺术概论真题",
+        "page": 1,
+        "number": 78,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c05-s40",
+      "chapter": 5,
+      "stem": "欧洲中世纪哥特教堂体现了（",
+      "options": [
+        "封建皇权的至高无上",
+        "人对柔美的追求",
+        "神权在生活中的绝对地位",
+        "人和大自然的亲切融合"
+      ],
+      "multiple": false,
+      "answers": [
+        2
+      ],
+      "explanation": "真题录入：2020黑龙江艺术概论第9题。答案核对依据：识艺现有选择c05-s06（哥特教堂神权绝对地位）",
+      "source": {
+        "document": "2020黑龙江艺术概论真题",
+        "page": 2,
+        "number": 40,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c08-s71",
+      "chapter": 8,
+      "stem": "下列哪项是莫里哀的著名讽刺喜剧作品",
+      "options": [
+        "《钦差大臣》",
+        "《第十二夜》",
+        "《费加罗的婚礼》",
+        "《吝啬鬼》"
+      ],
+      "multiple": false,
+      "answers": [
+        3
+      ],
+      "explanation": "真题录入：2020黑龙江艺术概论第11题。答案核对依据：识艺现有填空c01-f020（莫里哀吝啬鬼）",
+      "source": {
+        "document": "2020黑龙江艺术概论真题",
+        "page": 2,
+        "number": 71,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c11-s26",
+      "chapter": 11,
+      "stem": "儒家美学代表人物不包括（",
+      "options": [
+        "杜甫",
+        "庄子",
+        "范仲淹",
+        "陆游"
+      ],
+      "multiple": false,
+      "answers": [
+        1
+      ],
+      "explanation": "真题录入：2020黑龙江艺术概论第12题。答案核对依据：识艺现有选择c11-m06（儒家美学，庄子为道家）",
+      "source": {
+        "document": "2020黑龙江艺术概论真题",
+        "page": 2,
+        "number": 26,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c06-s79",
+      "chapter": 6,
+      "stem": "楷书最早产生于（",
+      "options": [
+        "汉代",
+        "魏晋",
+        "唐代",
+        "宋代"
+      ],
+      "multiple": false,
+      "answers": [
+        0
+      ],
+      "explanation": "真题录入：2020黑龙江艺术概论第13题。答案核对依据：教材常识（楷书最早产生于汉末）",
+      "source": {
+        "document": "2020黑龙江艺术概论真题",
+        "page": 2,
+        "number": 79,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c06-s80",
+      "chapter": 6,
+      "stem": "法国巴黎卢浮宫博物馆陈列的作品不包括（",
+      "options": [
+        "《萨莫德拉克的胜利女神》",
+        "《大卫》",
+        "《蒙娜.丽莎》",
+        "《米洛斯的阿芙洛狄特》"
+      ],
+      "multiple": false,
+      "answers": [
+        1
+      ],
+      "explanation": "真题录入：2020黑龙江艺术概论第14题。答案核对依据：教材常识（卢浮宫无大卫，大卫藏佛罗伦萨）",
+      "source": {
+        "document": "2020黑龙江艺术概论真题",
+        "page": 2,
+        "number": 80,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c07-s81",
+      "chapter": 7,
+      "stem": "贝多芬创作的《第六交响曲》又称为（",
+      "options": [
+        "《命运交响曲》",
+        "《田园交响曲》",
+        "《英雄交响曲》",
+        "《合唱交响曲》"
+      ],
+      "multiple": false,
+      "answers": [
+        1
+      ],
+      "explanation": "真题录入：2020黑龙江艺术概论第15题。答案核对依据：识艺现有题（贝多芬第六田园）",
+      "source": {
+        "document": "2020黑龙江艺术概论真题",
+        "page": 2,
+        "number": 81,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c09-s40",
+      "chapter": 9,
+      "stem": "新诗体《离强》的作者是（",
+      "options": [
+        "杜甫",
+        "李白",
+        "屈原",
+        "孟浩然"
+      ],
+      "multiple": false,
+      "answers": [
+        2
+      ],
+      "explanation": "真题录入：2020黑龙江艺术概论第16题。答案核对依据：识艺现有题（离骚屈原）",
+      "source": {
+        "document": "2020黑龙江艺术概论真题",
+        "page": 2,
+        "number": 40,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c08-s72",
+      "chapter": 8,
+      "stem": "作为综合艺术的戏剧、戏曲、电视剧、电影基本上都属于（",
+      "options": [
+        "抒情性艺术",
+        "叙事性艺术",
+        "真实性艺术",
+        "冲突性艺术"
+      ],
+      "multiple": false,
+      "answers": [
+        1
+      ],
+      "explanation": "真题录入：2020黑龙江艺术概论第17题。答案核对依据：教材常识（综合艺术属叙事性艺术）",
+      "source": {
+        "document": "2020黑龙江艺术概论真题",
+        "page": 2,
+        "number": 72,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c07-s82",
+      "chapter": 7,
+      "stem": "我国舞剧《丝路花雨》是（",
+      "options": [
+        "独舞",
+        "双人舞",
+        "三人舞",
+        "群舞"
+      ],
+      "multiple": false,
+      "answers": [
+        3
+      ],
+      "explanation": "真题录入：2020黑龙江艺术概论第18题。答案核对依据：教材常识（丝路花雨为群舞舞剧）",
+      "source": {
+        "document": "2020黑龙江艺术概论真题",
+        "page": 2,
+        "number": 82,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c06-s81",
+      "chapter": 6,
+      "stem": "“元代四大家\"不包括（",
+      "options": [
+        "黄公望",
+        "吴镇",
+        "王蒙",
+        "石涛"
+      ],
+      "multiple": false,
+      "answers": [
+        3
+      ],
+      "explanation": "真题录入：2020黑龙江艺术概论第19题。答案核对依据：识艺现有题（元四家黄公望吴镇王蒙，石涛清代）",
+      "source": {
+        "document": "2020黑龙江艺术概论真题",
+        "page": 3,
+        "number": 81,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c06-s82",
+      "chapter": 6,
+      "stem": "创作《晨》《暮》《昼》《夜》这四件大理石雕刻作品的是（",
+      "options": [
+        "米开朗基罗",
+        "罗丹",
+        "维特鲁威",
+        "马约尔"
+      ],
+      "multiple": false,
+      "answers": [
+        0
+      ],
+      "explanation": "真题录入：2020黑龙江艺术概论第20题。答案核对依据：教材常识（米开朗基罗晨暮昼夜）",
+      "source": {
+        "document": "2020黑龙江艺术概论真题",
+        "page": 3,
+        "number": 82,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c06-m46",
+      "chapter": 6,
+      "stem": "下列属于著名印象主义美术代表人物莫奈创作的作品有（",
+      "options": [
+        "《蒙娜丽莎》",
+        "《向日葵》",
+        "《日出·印象》",
+        "《最后的晚餐》",
+        "《草垛》"
+      ],
+      "multiple": true,
+      "answers": [
+        2,
+        4
+      ],
+      "explanation": "真题录入：2020黑龙江艺术概论第21题。答案核对依据：识艺现有题（莫奈日出印象草垛，向日葵梵高）",
+      "source": {
+        "document": "2020黑龙江艺术概论真题",
+        "page": 3,
+        "number": 46,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c10-m21",
+      "chapter": 10,
+      "stem": "从总体上讲，艺术创作过程大致可分为（",
+      "options": [
+        "艺术联想",
+        "艺术体验",
+        "艺术构思",
+        "艺术表现",
+        "艺术传达"
+      ],
+      "multiple": true,
+      "answers": [
+        1,
+        2,
+        4
+      ],
+      "explanation": "真题录入：2020黑龙江艺术概论第22题。答案核对依据：识艺现有题（创作三阶段体验构思传达）",
+      "source": {
+        "document": "2020黑龙江艺术概论真题",
+        "page": 3,
+        "number": 21,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c03-m10",
+      "chapter": 3,
+      "stem": "亚里士多德认为艺术应具有的功能包括（",
+      "options": [
+        "熏陶",
+        "教育",
+        "净化",
+        "快感",
+        "感染"
+      ],
+      "multiple": true,
+      "answers": [
+        1,
+        2,
+        3
+      ],
+      "explanation": "真题录入：2020黑龙江艺术概论第23题。答案核对依据：识艺现有填空c03-f019（亚里士多德教育净化快感）",
+      "source": {
+        "document": "2020黑龙江艺术概论真题",
+        "page": 3,
+        "number": 10,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c03-m11",
+      "chapter": 3,
+      "stem": "艺术审美教育作用的特点包括（",
+      "options": [
+        "以情感人",
+        "艺术升华",
+        "情绪渲染",
+        "潜移默化",
+        "寓教于乐"
+      ],
+      "multiple": true,
+      "answers": [
+        0,
+        3,
+        4
+      ],
+      "explanation": "真题录入：2020黑龙江艺术概论第24题。答案核对依据：识艺现有选择c03-m06（以情感人潜移默化寓教于乐）",
+      "source": {
+        "document": "2020黑龙江艺术概论真题",
+        "page": 3,
+        "number": 11,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c08-m30",
+      "chapter": 8,
+      "stem": "中国戏曲的审美特征有（",
+      "options": [
+        "综合性",
+        "比喻性",
+        "程式化",
+        "虚拟性",
+        "丰富性"
+      ],
+      "multiple": true,
+      "answers": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "真题录入：2020黑龙江艺术概论第25题。答案核对依据：识艺现有填空c08-f007（综合程式化虚拟）",
+      "source": {
+        "document": "2020黑龙江艺术概论真题",
+        "page": 3,
+        "number": 30,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c06-m47",
+      "chapter": 6,
+      "stem": "在中国画的墨色中，“墨\"具有的色度包括（",
+      "options": [
+        "焦",
+        "浓",
+        "重",
+        "淡",
+        "清"
+      ],
+      "multiple": true,
+      "answers": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "explanation": "真题录入：2020黑龙江艺术概论第26题。答案核对依据：识艺现有填空c06-f018（墨分五彩焦浓重淡清）",
+      "source": {
+        "document": "2020黑龙江艺术概论真题",
+        "page": 3,
+        "number": 47,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c12-m09",
+      "chapter": 12,
+      "stem": "联想是由一种事物想到另一事物的心理过程，可分为（",
+      "options": [
+        "对比联想",
+        "相似联想",
+        "因果联想",
+        "控制联想",
+        "接近联想"
+      ],
+      "multiple": true,
+      "answers": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "explanation": "真题录入：2020黑龙江艺术概论第27题。答案核对依据：识艺现有填空c12-f032（联想六类，选项五种均在其中）",
+      "source": {
+        "document": "2020黑龙江艺术概论真题",
+        "page": 3,
+        "number": 9,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c07-m27",
+      "chapter": 7,
+      "stem": "18、19 世纪之交维也纳古典乐派的代表人物有（",
+      "options": [
+        "海顿",
+        "肖邦",
+        "莫扎特",
+        "贝多芬",
+        "舒伯特"
+      ],
+      "multiple": true,
+      "answers": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "真题录入：2020黑龙江艺术概论第28题。答案核对依据：识艺现有填空c07-f014（古典乐派海顿莫扎特贝多芬）",
+      "source": {
+        "document": "2020黑龙江艺术概论真题",
+        "page": 3,
+        "number": 27,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c11-m10",
+      "chapter": 11,
+      "stem": "中国传统艺术的美学思想包括（",
+      "options": [
+        "儒家思想",
+        "道家思想",
+        "墨家思想",
+        "佛家思想",
+        "法家思想"
+      ],
+      "multiple": true,
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "真题录入：2020黑龙江艺术概论第30题。答案核对依据：识艺现有选择c11-m06/m07（儒道佛三家，墨法不选）",
+      "source": {
+        "document": "2020黑龙江艺术概论真题",
+        "page": 4,
+        "number": 10,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c01-s21",
+      "chapter": 1,
+      "stem": "19 世纪末，极力主张美学与艺术学区分开来，并被誉为“艺术学之父\"的是德国的（",
+      "options": [
+        "威廉·莫里斯",
+        "鲍姆嘉通",
+        "达·芬奇",
+        "康拉德·费德勒"
+      ],
+      "multiple": false,
+      "answers": [
+        3
+      ],
+      "explanation": "真题录入：2021黑龙江艺术概论第1题。答案核对依据：识艺现有题（费德勒艺术学之父）",
+      "source": {
+        "document": "2021黑龙江艺术概论真题",
+        "page": 1,
+        "number": 21,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c01-s22",
+      "chapter": 1,
+      "stem": "认为艺术是“理念”或客观“宇宙精神”的体现，这一观点属于（　）",
+      "options": [
+        "客观精神说",
+        "主观精神说",
+        "模仿说",
+        "游戏说"
+      ],
+      "multiple": false,
+      "answers": [
+        0
+      ],
+      "explanation": "真题录入：2021黑龙江艺术概论第2题。答案核对依据：识艺现有题（客观精神说）",
+      "source": {
+        "document": "2021黑龙江艺术概论真题",
+        "page": 1,
+        "number": 22,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c03-s14",
+      "chapter": 3,
+      "stem": "下列选项中，不属于艺术审美教育作用特点的是（",
+      "options": [
+        "提高艺术品价格",
+        "以情感人",
+        "潜移默化",
+        "寓教于乐"
+      ],
+      "multiple": false,
+      "answers": [
+        0
+      ],
+      "explanation": "真题录入：2021黑龙江艺术概论第3题。答案核对依据：识艺现有选择c03-m06（提高价格不属教育特点）",
+      "source": {
+        "document": "2021黑龙江艺术概论真题",
+        "page": 1,
+        "number": 14,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c02-s14",
+      "chapter": 2,
+      "stem": "下列选项中被称为“席勒-斯宾塞”（",
+      "options": [
+        "模仿说",
+        "巫术说",
+        "游戏说",
+        "表现"
+      ],
+      "multiple": false,
+      "answers": [
+        2
+      ],
+      "explanation": "真题录入：2021黑龙江艺术概论第4题。答案核对依据：识艺现有题（席勒-斯宾塞游戏说）",
+      "source": {
+        "document": "2021黑龙江艺术概论真题",
+        "page": 1,
+        "number": 14,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c08-s73",
+      "chapter": 8,
+      "stem": "电影诞生于（",
+      "options": [
+        "1195",
+        "1895",
+        "1903",
+        "1910"
+      ],
+      "multiple": false,
+      "answers": [
+        1
+      ],
+      "explanation": "真题录入：2021黑龙江艺术概论第5题。答案核对依据：教材常识（电影1895年卢米埃尔）",
+      "source": {
+        "document": "2021黑龙江艺术概论真题",
+        "page": 1,
+        "number": 73,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c06-s83",
+      "chapter": 6,
+      "stem": "下列选项中属于“凹版”（",
+      "options": [
+        "铜版画",
+        "石版画",
+        "木刻版画",
+        "麻胶版画"
+      ],
+      "multiple": false,
+      "answers": [
+        0
+      ],
+      "explanation": "真题录入：2021黑龙江艺术概论第7题。答案核对依据：教材常识（凹版含铜版画）",
+      "source": {
+        "document": "2021黑龙江艺术概论真题",
+        "page": 1,
+        "number": 83,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c06-s84",
+      "chapter": 6,
+      "stem": "下列选项中不属于文艺复兴（",
+      "options": [
+        "达芬奇",
+        "伦勃朗",
+        "拉斐尔",
+        "米开朗基罗"
+      ],
+      "multiple": false,
+      "answers": [
+        1
+      ],
+      "explanation": "真题录入：2021黑龙江艺术概论第8题。答案核对依据：教材常识（伦勃朗为17世纪荷兰，非文艺复兴）",
+      "source": {
+        "document": "2021黑龙江艺术概论真题",
+        "page": 1,
+        "number": 84,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c06-s85",
+      "chapter": 6,
+      "stem": "《向日葵》的作者是（",
+      "options": [
+        "莫奈",
+        "高更",
+        "梵高",
+        "雷诺阿"
+      ],
+      "multiple": false,
+      "answers": [
+        2
+      ],
+      "explanation": "真题录入：2021黑龙江艺术概论第9题。答案核对依据：识艺现有题（向日葵梵高）",
+      "source": {
+        "document": "2021黑龙江艺术概论真题",
+        "page": 1,
+        "number": 85,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c07-s83",
+      "chapter": 7,
+      "stem": "下列选项中属于打击乐器",
+      "options": [
+        "钢琴",
+        "长笛",
+        "箫",
+        "鼓"
+      ],
+      "multiple": false,
+      "answers": [
+        3
+      ],
+      "explanation": "真题录入：2021黑龙江艺术概论第10题。答案核对依据：教材常识（鼓为打击乐）",
+      "source": {
+        "document": "2021黑龙江艺术概论真题",
+        "page": 2,
+        "number": 83,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c08-s74",
+      "chapter": 8,
+      "stem": "从狭义上讲戏剧主要指（",
+      "options": [
+        "戏曲",
+        "歌剧",
+        "舞剧",
+        "话剧"
+      ],
+      "multiple": false,
+      "answers": [
+        3
+      ],
+      "explanation": "真题录入：2021黑龙江艺术概论第11题。答案核对依据：识艺现有题（狭义戏剧指话剧）",
+      "source": {
+        "document": "2021黑龙江艺术概论真题",
+        "page": 2,
+        "number": 74,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c05-s41",
+      "chapter": 5,
+      "stem": "主要以十字型道路交又处的水池为中心格局的园林是（",
+      "options": [
+        "中式园林",
+        "日式园林",
+        "欧洲园林",
+        "阿拉伯园林"
+      ],
+      "multiple": false,
+      "answers": [
+        3
+      ],
+      "explanation": "真题录入：2021黑龙江艺术概论第13题。答案核对依据：识艺现有填空c05-f027（阿拉伯园林十字水池）",
+      "source": {
+        "document": "2021黑龙江艺术概论真题",
+        "page": 2,
+        "number": 41,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c06-s86",
+      "chapter": 6,
+      "stem": "楷书也叫做（",
+      "options": [
+        "秦篆",
+        "金文",
+        "正书",
+        "籀文"
+      ],
+      "multiple": false,
+      "answers": [
+        2
+      ],
+      "explanation": "真题录入：2021黑龙江艺术概论第14题。答案核对依据：教材常识（楷书又称正书）",
+      "source": {
+        "document": "2021黑龙江艺术概论真题",
+        "page": 2,
+        "number": 86,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c07-s84",
+      "chapter": 7,
+      "stem": "芭蕾舞起源（",
+      "options": [
+        "美国",
+        "俄国",
+        "意大利",
+        "德国"
+      ],
+      "multiple": false,
+      "answers": [
+        2
+      ],
+      "explanation": "真题录入：2021黑龙江艺术概论第15题。答案核对依据：识艺现有题（芭蕾起源意大利）",
+      "source": {
+        "document": "2021黑龙江艺术概论真题",
+        "page": 2,
+        "number": 84,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c07-s85",
+      "chapter": 7,
+      "stem": "在音乐中最基本最主要的表现手段是（",
+      "options": [
+        "时间",
+        "节奏",
+        "乐器",
+        "音乐家"
+      ],
+      "multiple": false,
+      "answers": [
+        1
+      ],
+      "explanation": "真题录入：2021黑龙江艺术概论第16题。答案核对依据：教材常识（节奏为音乐最基本表现手段）",
+      "source": {
+        "document": "2021黑龙江艺术概论真题",
+        "page": 2,
+        "number": 85,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c07-s86",
+      "chapter": 7,
+      "stem": "下列选项中不属于古典乐派作曲家的是（",
+      "options": [
+        "海顿",
+        "莫扎特",
+        "贝多芬",
+        "肖邦"
+      ],
+      "multiple": false,
+      "answers": [
+        3
+      ],
+      "explanation": "真题录入：2021黑龙江艺术概论第17题。答案核对依据：识艺现有题（肖邦浪漫派非古典乐派）",
+      "source": {
+        "document": "2021黑龙江艺术概论真题",
+        "page": 2,
+        "number": 86,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c07-s87",
+      "chapter": 7,
+      "stem": "下列选项中属于木管乐器（",
+      "options": [
+        "手风琴",
+        "短笛",
+        "小号",
+        "大鼓"
+      ],
+      "multiple": false,
+      "answers": [
+        1
+      ],
+      "explanation": "真题录入：2021黑龙江艺术概论第18题。答案核对依据：教材常识（短笛为木管）",
+      "source": {
+        "document": "2021黑龙江艺术概论真题",
+        "page": 2,
+        "number": 87,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c08-s75",
+      "chapter": 8,
+      "stem": "世界上三种最古老的戏剧艺术不包括（",
+      "options": [
+        "古希腊戏剧",
+        "印度梵剧",
+        "西班牙深歌",
+        "中国戏曲"
+      ],
+      "multiple": false,
+      "answers": [
+        2
+      ],
+      "explanation": "真题录入：2021黑龙江艺术概论第19题。答案核对依据：教材常识（三大古老戏剧无西班牙深歌）",
+      "source": {
+        "document": "2021黑龙江艺术概论真题",
+        "page": 2,
+        "number": 75,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c09-s41",
+      "chapter": 9,
+      "stem": "下列选项中不属于叙事散文（",
+      "options": [
+        "报告文学",
+        "传记文学",
+        "游记",
+        "诗歌"
+      ],
+      "multiple": false,
+      "answers": [
+        3
+      ],
+      "explanation": "真题录入：2021黑龙江艺术概论第20题。答案核对依据：教材常识（诗歌不属叙事散文）",
+      "source": {
+        "document": "2021黑龙江艺术概论真题",
+        "page": 2,
+        "number": 41,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c01-m12",
+      "chapter": 1,
+      "stem": "艺术的基本特征包括（",
+      "options": [
+        "形象",
+        "消费",
+        "审美",
+        "主体",
+        "时效"
+      ],
+      "multiple": true,
+      "answers": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "真题录入：2021黑龙江艺术概论第21题。答案核对依据：识艺现有题（艺术三特征形象审美主体）",
+      "source": {
+        "document": "2021黑龙江艺术概论真题",
+        "page": 3,
+        "number": 12,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c05-m18",
+      "chapter": 5,
+      "stem": "下列关于实用艺术表述正确的有（",
+      "options": [
+        "应当划分为空间艺术的范围",
+        "是所有艺术种类中最普及的一大类别",
+        "既有实用价值又有审美价值",
+        "不强调再现性，强调表现性",
+        "是人类文化史上最古老的艺术种类之一"
+      ],
+      "multiple": true,
+      "answers": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "explanation": "真题录入：2021黑龙江艺术概论第22题。答案核对依据：教材原文（实用艺术空间艺术/最普及/实用审美/重表现/最古老之一）",
+      "source": {
+        "document": "2021黑龙江艺术概论真题",
+        "page": 3,
+        "number": 18,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c06-m48",
+      "chapter": 6,
+      "stem": "“墨分五彩\"指的是墨色的哪些不同色度（",
+      "options": [
+        "焦",
+        "浓",
+        "重",
+        "淡",
+        "清"
+      ],
+      "multiple": true,
+      "answers": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "explanation": "真题录入：2021黑龙江艺术概论第23题。答案核对依据：识艺现有填空c06-f018（墨分五彩焦浓重淡清）",
+      "source": {
+        "document": "2021黑龙江艺术概论真题",
+        "page": 3,
+        "number": 48,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c06-m49",
+      "chapter": 6,
+      "stem": "魏晋六朝时期出现的“六朝三杰\"分别是（",
+      "options": [
+        "王羲之",
+        "顾恺之",
+        "陆探微",
+        "张僧繇",
+        "任伯年"
+      ],
+      "multiple": true,
+      "answers": [
+        1,
+        2,
+        3
+      ],
+      "explanation": "真题录入：2021黑龙江艺术概论第24题。答案核对依据：教材常识（六朝三杰顾恺之陆探微张僧繇）",
+      "source": {
+        "document": "2021黑龙江艺术概论真题",
+        "page": 3,
+        "number": 49,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c06-m50",
+      "chapter": 6,
+      "stem": "下列作品中米开朗基罗的作品有（",
+      "options": [
+        "晨暮昼夜",
+        "思想者",
+        "大卫",
+        "摩西",
+        "哀悼基督"
+      ],
+      "multiple": true,
+      "answers": [
+        0,
+        2,
+        3,
+        4
+      ],
+      "explanation": "真题录入：2021黑龙江艺术概论第25题。答案核对依据：教材常识（思想者为罗丹，其余米开朗基罗）",
+      "source": {
+        "document": "2021黑龙江艺术概论真题",
+        "page": 3,
+        "number": 50,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c01-m13",
+      "chapter": 1,
+      "stem": "下列关于艺术生产理论的表述正确的有（",
+      "options": [
+        "艺术生产理论揭示了艺术的起源",
+        "艺术生产理论揭示了艺术的性质",
+        "艺术生产理论揭示了艺术的特点",
+        "艺术生产理论阐明了两种生产的“不平衡关系”",
+        "艺术生产理论揭示了艺术系统的奥秘"
+      ],
+      "multiple": true,
+      "answers": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "explanation": "真题录入：2021黑龙江艺术概论第26题。答案核对依据：教材原文（艺术生产理论揭示起源性质特点/不平衡关系/系统奥秘）",
+      "source": {
+        "document": "2021黑龙江艺术概论真题",
+        "page": 3,
+        "number": 13,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c05-m19",
+      "chapter": 5,
+      "stem": "实用艺术的审美特征包括（",
+      "options": [
+        "实用性和审美性",
+        "表现性和形式美",
+        "民族性",
+        "时代感",
+        "唯一性"
+      ],
+      "multiple": true,
+      "answers": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "真题录入：2021黑龙江艺术概论第27题。答案核对依据：教材原文（实用艺术审美特征，唯一性不选）",
+      "source": {
+        "document": "2021黑龙江艺术概论真题",
+        "page": 3,
+        "number": 19,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c06-m51",
+      "chapter": 6,
+      "stem": "吴门四家指的是（",
+      "options": [
+        "沈周",
+        "文徵明",
+        "唐寅",
+        "八大山人",
+        "仇英"
+      ],
+      "multiple": true,
+      "answers": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "explanation": "真题录入：2021黑龙江艺术概论第28题。答案核对依据：教材常识（吴门四家沈周文徵明唐寅仇英，八大山人不选）",
+      "source": {
+        "document": "2021黑龙江艺术概论真题",
+        "page": 4,
+        "number": 51,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c08-m31",
+      "chapter": 8,
+      "stem": "京剧中著名四大名旦有（",
+      "options": [
+        "梅兰芳",
+        "周信芳",
+        "程砚秋",
+        "荀慧生",
+        "尚小云"
+      ],
+      "multiple": true,
+      "answers": [
+        0,
+        2,
+        3,
+        4
+      ],
+      "explanation": "真题录入：2021黑龙江艺术概论第29题。答案核对依据：教材常识（四大名旦，周信芳为老生不选）",
+      "source": {
+        "document": "2021黑龙江艺术概论真题",
+        "page": 4,
+        "number": 31,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c01-s23",
+      "chapter": 1,
+      "stem": "第一个以独立体系阐明美学概念的是古希腊美学家的（",
+      "options": [
+        "亚里士多德",
+        "泰勒",
+        "柏拉图",
+        "德谟克利特"
+      ],
+      "multiple": false,
+      "answers": [
+        2
+      ],
+      "explanation": "真题录入：2022黑龙江艺术概论第1题。答案核对依据：识艺现有题（柏拉图第一个独立体系阐明美学）",
+      "source": {
+        "document": "2022黑龙江艺术概论真题",
+        "page": 1,
+        "number": 23,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c07-s88",
+      "chapter": 7,
+      "stem": "著名的歌舞大曲《霓裳羽衣曲》属于（",
+      "options": [
+        "唐代",
+        "宋代",
+        "元代",
+        "明代"
+      ],
+      "multiple": false,
+      "answers": [
+        0
+      ],
+      "explanation": "真题录入：2022黑龙江艺术概论第2题。答案核对依据：识艺现有选择c07-s43（霓裳羽衣唐代）",
+      "source": {
+        "document": "2022黑龙江艺术概论真题",
+        "page": 1,
+        "number": 88,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c07-s89",
+      "chapter": 7,
+      "stem": "歌剧《费加罗的婚礼》的作曲家是（",
+      "options": [
+        "海顿",
+        "贝多芬",
+        "莫扎特",
+        "舒伯特"
+      ],
+      "multiple": false,
+      "answers": [
+        2
+      ],
+      "explanation": "真题录入：2022黑龙江艺术概论第3题。答案核对依据：识艺现有填空c07-f018（费加罗婚礼莫扎特）",
+      "source": {
+        "document": "2022黑龙江艺术概论真题",
+        "page": 1,
+        "number": 89,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c02-s15",
+      "chapter": 2,
+      "stem": "最早提出艺术起源于\"巫术\"的理论主张的是（",
+      "options": [
+        "尼采",
+        "席勒",
+        "康德",
+        "泰勒"
+      ],
+      "multiple": false,
+      "answers": [
+        3
+      ],
+      "explanation": "真题录入：2022黑龙江艺术概论第4题。答案核对依据：识艺现有填空c02-f005（泰勒巫术说）",
+      "source": {
+        "document": "2022黑龙江艺术概论真题",
+        "page": 1,
+        "number": 15,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c04-s26",
+      "chapter": 4,
+      "stem": "西方现代派艺术中出现最早、影响最大的一个流派（",
+      "options": [
+        "存在主义",
+        "象征主义",
+        "现代主义",
+        "浪漫主义"
+      ],
+      "multiple": false,
+      "answers": [
+        1
+      ],
+      "explanation": "真题录入：2022黑龙江艺术概论第5题。答案核对依据：识艺现有填空c04-f006（象征主义最早影响最大）",
+      "source": {
+        "document": "2022黑龙江艺术概论真题",
+        "page": 1,
+        "number": 26,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c09-s42",
+      "chapter": 9,
+      "stem": "《安娜.卡列尼娜》的作者（",
+      "options": [
+        "艾略特",
+        "萨特",
+        "列夫·托尔斯泰",
+        "乔伊斯"
+      ],
+      "multiple": false,
+      "answers": [
+        2
+      ],
+      "explanation": "真题录入：2022黑龙江艺术概论第6题。答案核对依据：教材常识（安娜·卡列尼娜列夫·托尔斯泰）",
+      "source": {
+        "document": "2022黑龙江艺术概论真题",
+        "page": 1,
+        "number": 42,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c04-s27",
+      "chapter": 4,
+      "stem": "文化人类学，初步形成于（",
+      "options": [
+        "16 世纪下半叶",
+        "17 世纪下半叶",
+        "18 世纪下半叶",
+        "19 世纪下半叶"
+      ],
+      "multiple": false,
+      "answers": [
+        3
+      ],
+      "explanation": "真题录入：2022黑龙江艺术概论第8题。答案核对依据：识艺现有填空c04-f004（文化人类学19世纪下半叶）",
+      "source": {
+        "document": "2022黑龙江艺术概论真题",
+        "page": 1,
+        "number": 27,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c06-s87",
+      "chapter": 6,
+      "stem": "巨型长卷风俗画《清明上河图》的作者是（",
+      "options": [
+        "沈周",
+        "张择端",
+        "唐寅",
+        "石涛"
+      ],
+      "multiple": false,
+      "answers": [
+        1
+      ],
+      "explanation": "真题录入：2022黑龙江艺术概论第9题。答案核对依据：识艺现有填空c01-f012（清明上河图张择端）",
+      "source": {
+        "document": "2022黑龙江艺术概论真题",
+        "page": 1,
+        "number": 87,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c06-s88",
+      "chapter": 6,
+      "stem": "下列作品中，梵高创作的是（>B．《蒙娜·丽莎》",
+      "options": [
+        "《向日葵》",
+        "《蒙娜丽莎》",
+        "《日出·印象》",
+        "《最后的晚餐》"
+      ],
+      "multiple": false,
+      "answers": [
+        0
+      ],
+      "explanation": "真题录入：2022黑龙江艺术概论第10题。答案核对依据：识艺现有题（梵高向日葵）",
+      "source": {
+        "document": "2022黑龙江艺术概论真题",
+        "page": 2,
+        "number": 88,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c06-s89",
+      "chapter": 6,
+      "stem": "下列选项中，不属于“元代四大家\"的是（",
+      "options": [
+        "石涛",
+        "王蒙",
+        "倪瓒",
+        "黄公望"
+      ],
+      "multiple": false,
+      "answers": [
+        0
+      ],
+      "explanation": "真题录入：2022黑龙江艺术概论第11题。答案核对依据：识艺现有题（石涛不属元四家）",
+      "source": {
+        "document": "2022黑龙江艺术概论真题",
+        "page": 2,
+        "number": 89,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c06-s90",
+      "chapter": 6,
+      "stem": "1839 年发明摄影技术的是法国人（",
+      "options": [
+        "阿尔普",
+        "亨利",
+        "达盖尔",
+        "罗丹"
+      ],
+      "multiple": false,
+      "answers": [
+        2
+      ],
+      "explanation": "真题录入：2022黑龙江艺术概论第12题。答案核对依据：识艺现有选择c06-s29（达盖尔1839）",
+      "source": {
+        "document": "2022黑龙江艺术概论真题",
+        "page": 2,
+        "number": 90,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c06-s91",
+      "chapter": 6,
+      "stem": "小篆又称为（",
+      "options": [
+        "大篆",
+        "甲骨文",
+        "金文",
+        "秦篆"
+      ],
+      "multiple": false,
+      "answers": [
+        3
+      ],
+      "explanation": "真题录入：2022黑龙江艺术概论第13题。答案核对依据：教材常识（小篆又称秦篆）",
+      "source": {
+        "document": "2022黑龙江艺术概论真题",
+        "page": 2,
+        "number": 91,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c06-s92",
+      "chapter": 6,
+      "stem": "下列选项中属于罗丹作品的有（",
+      "options": [
+        "《大卫》",
+        "《哀悼基督》",
+        "《巴尔扎克像》",
+        "《米洛斯的阿芙洛蒂忒》"
+      ],
+      "multiple": false,
+      "answers": [
+        2
+      ],
+      "explanation": "真题录入：2022黑龙江艺术概论第14题。答案核对依据：教材常识（巴尔扎克像为罗丹）",
+      "source": {
+        "document": "2022黑龙江艺术概论真题",
+        "page": 2,
+        "number": 92,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c06-s93",
+      "chapter": 6,
+      "stem": "享有天下第一行书的作品有（",
+      "options": [
+        "《祭侄文稿》",
+        "《兰亭集序》",
+        "《伯远帖》",
+        "《蜀素帖》"
+      ],
+      "multiple": false,
+      "answers": [
+        1
+      ],
+      "explanation": "真题录入：2022黑龙江艺术概论第15题。答案核对依据：识艺现有填空c06-f059（兰亭集序天下第一行书）",
+      "source": {
+        "document": "2022黑龙江艺术概论真题",
+        "page": 2,
+        "number": 93,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c09-s43",
+      "chapter": 9,
+      "stem": "文学作品《老人与海》的作者是（",
+      "options": [
+        "海明威",
+        "霍桑",
+        "高尔基",
+        "茨威格"
+      ],
+      "multiple": false,
+      "answers": [
+        0
+      ],
+      "explanation": "真题录入：2022黑龙江艺术概论第16题。答案核对依据：教材常识（老人与海海明威）",
+      "source": {
+        "document": "2022黑龙江艺术概论真题",
+        "page": 2,
+        "number": 43,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c08-s76",
+      "chapter": 8,
+      "stem": "属于第七艺术的是（",
+      "options": [
+        "绘画",
+        "摄影",
+        "音乐",
+        "电影"
+      ],
+      "multiple": false,
+      "answers": [
+        3
+      ],
+      "explanation": "真题录入：2022黑龙江艺术概论第17题。答案核对依据：识艺现有选择c08-s32（第七艺术电影）",
+      "source": {
+        "document": "2022黑龙江艺术概论真题",
+        "page": 2,
+        "number": 76,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c08-s77",
+      "chapter": 8,
+      "stem": "中国第一部有声电影是（",
+      "options": [
+        "《推手》",
+        "《喜宴》",
+        "《歌女红牡丹》",
+        "《饮食男女》"
+      ],
+      "multiple": false,
+      "answers": [
+        2
+      ],
+      "explanation": "真题录入：2022黑龙江艺术概论第18题。答案核对依据：教材常识（第一部有声片歌女红牡丹）",
+      "source": {
+        "document": "2022黑龙江艺术概论真题",
+        "page": 2,
+        "number": 77,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c08-s78",
+      "chapter": 8,
+      "stem": "昆曲发源于（",
+      "options": [
+        "北京",
+        "江苏",
+        "台湾",
+        "上海"
+      ],
+      "multiple": false,
+      "answers": [
+        1
+      ],
+      "explanation": "真题录入：2022黑龙江艺术概论第19题。答案核对依据：教材常识（昆曲发源于江苏昆山）",
+      "source": {
+        "document": "2022黑龙江艺术概论真题",
+        "page": 2,
+        "number": 78,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c08-s79",
+      "chapter": 8,
+      "stem": "莎士比亚的“四大悲剧\"中，最早创作并且影响最大的一部作品是",
+      "options": [
+        "《奥赛罗》",
+        "《李尔王》",
+        "《麦克白》",
+        "《哈姆雷特》"
+      ],
+      "multiple": false,
+      "answers": [
+        3
+      ],
+      "explanation": "真题录入：2022黑龙江艺术概论第20题。答案核对依据：识艺现有填空c08-f041（哈姆雷特最早影响最大）",
+      "source": {
+        "document": "2022黑龙江艺术概论真题",
+        "page": 3,
+        "number": 79,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c08-m32",
+      "chapter": 8,
+      "stem": "电影是一门综合艺术，它的综合性分为（）个层次",
+      "options": [
+        "是想象的创造",
+        "各门艺术的综合",
+        "艺术与科学的综合",
+        "美学层次的综合",
+        "是情感的创造"
+      ],
+      "multiple": true,
+      "answers": [
+        1,
+        2,
+        3
+      ],
+      "explanation": "真题录入：2022黑龙江艺术概论第21题。答案核对依据：教材常识（电影综合性三层次）",
+      "source": {
+        "document": "2022黑龙江艺术概论真题",
+        "page": 3,
+        "number": 32,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c03-m12",
+      "chapter": 3,
+      "stem": "艺术教育的任务包括（",
+      "options": [
+        "普及艺术教育的基本知识",
+        "提高人的艺术修养",
+        "健全审美心理人格",
+        "充分发挥人的想象和创造力",
+        "陶冶人的情感"
+      ],
+      "multiple": true,
+      "answers": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "explanation": "真题录入：2022黑龙江艺术概论第22题。答案核对依据：识艺现有选择c03-m02（艺术教育任务全选）",
+      "source": {
+        "document": "2022黑龙江艺术概论真题",
+        "page": 3,
+        "number": 12,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c04-m22",
+      "chapter": 4,
+      "stem": "文化大系统的三个子系统分别是（",
+      "options": [
+        "物质文化",
+        "制度文化",
+        "精神文化",
+        "小说文化",
+        "诗歌文化"
+      ],
+      "multiple": true,
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "真题录入：2022黑龙江艺术概论第23题。答案核对依据：识艺现有填空c04-f016（物质制度精神文化）",
+      "source": {
+        "document": "2022黑龙江艺术概论真题",
+        "page": 3,
+        "number": 22,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c04-m23",
+      "chapter": 4,
+      "stem": "哲学对艺术的影响（",
+      "options": [
+        "对艺术作品价格的影响",
+        "对艺术家的影响",
+        "产生富于哲理性的艺术作品",
+        "起到促进艺术思潮的作用",
+        "促进画廊和拍卖市场的运作"
+      ],
+      "multiple": true,
+      "answers": [
+        1,
+        2,
+        3
+      ],
+      "explanation": "真题录入：2022黑龙江艺术概论第24题。答案核对依据：教材常识（哲学影响艺术家/哲理作品/艺术思潮）",
+      "source": {
+        "document": "2022黑龙江艺术概论真题",
+        "page": 3,
+        "number": 23,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c04-m24",
+      "chapter": 4,
+      "stem": "下列属于象征主义作品有（",
+      "options": [
+        "《恶之花》",
+        "《荒原》",
+        "《青鸟》",
+        "《墙》",
+        "《沉钟》"
+      ],
+      "multiple": true,
+      "answers": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "explanation": "真题录入：2022黑龙江艺术概论第25题。答案核对依据：识艺现有选择c04-m02（象征主义，墙为萨特存在主义不选）",
+      "source": {
+        "document": "2022黑龙江艺术概论真题",
+        "page": 3,
+        "number": 24,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c06-m52",
+      "chapter": 6,
+      "stem": "下列作品中，属于莫高窟壁画的是（《张议潮夫妇》",
+      "options": [
+        "《鹿王本生图》",
+        "《维摩诘像》",
+        "《张议潮夫妇出行图》",
+        "《创世纪》",
+        "《卢舍那大佛像》"
+      ],
+      "multiple": true,
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "真题录入：2022黑龙江艺术概论第26题。答案核对依据：教材常识（莫高窟壁画，创世纪米开朗基罗/卢舍那龙门石窟不选）",
+      "source": {
+        "document": "2022黑龙江艺术概论真题",
+        "page": 3,
+        "number": 52,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c07-m28",
+      "chapter": 7,
+      "stem": "下列作品中，属于贝多芬创作的交响曲的是（《自新大陆交响曲》《伟大交响曲》",
+      "options": [
+        "《自新大陆交响曲》",
+        "《田园交响曲》",
+        "《合唱交响曲》",
+        "《伟大交响曲》",
+        "《命运交响曲》"
+      ],
+      "multiple": true,
+      "answers": [
+        1,
+        2,
+        4
+      ],
+      "explanation": "真题录入：2022黑龙江艺术概论第29题。答案核对依据：教材常识（贝多芬田园合唱命运；自新大陆德沃夏克/伟大为舒伯特不选）",
+      "source": {
+        "document": "2022黑龙江艺术概论真题",
+        "page": 4,
+        "number": 28,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c06-m53",
+      "chapter": 6,
+      "stem": "下列属于“吴门四家\"的是（",
+      "options": [
+        "王蒙",
+        "唐寅",
+        "仇英",
+        "文徵明",
+        "沈周"
+      ],
+      "multiple": true,
+      "answers": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "explanation": "真题录入：2022黑龙江艺术概论第30题。答案核对依据：识艺现有题（吴门四家，王蒙元四家不选）",
+      "source": {
+        "document": "2022黑龙江艺术概论真题",
+        "page": 4,
+        "number": 53,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c06-s94",
+      "chapter": 6,
+      "stem": "19 世纪最有影响力的雕塑家是（",
+      "options": [
+        "罗丹",
+        "马约尔",
+        "亨利·摩尔",
+        "阿尔普"
+      ],
+      "multiple": false,
+      "answers": [
+        0
+      ],
+      "explanation": "真题录入：2023黑龙江艺术概论第1题。答案核对依据：识艺现有题（罗丹19世纪最有影响雕塑家）",
+      "source": {
+        "document": "2023黑龙江艺术概论真题",
+        "page": 1,
+        "number": 94,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c08-s80",
+      "chapter": 8,
+      "stem": "被称为英国戏剧之父的戏剧家是（",
+      "options": [
+        "斯宾塞",
+        "萧伯纳",
+        "勃朗特",
+        "莎士比亚"
+      ],
+      "multiple": false,
+      "answers": [
+        3
+      ],
+      "explanation": "真题录入：2023黑龙江艺术概论第3题。答案核对依据：识艺现有填空c08-f051（莎士比亚英国戏剧之父）",
+      "source": {
+        "document": "2023黑龙江艺术概论真题",
+        "page": 1,
+        "number": 80,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c06-s95",
+      "chapter": 6,
+      "stem": "唐代被称为草圣的是（",
+      "options": [
+        "王羲之",
+        "颜真卿",
+        "怀素",
+        "张旭"
+      ],
+      "multiple": false,
+      "answers": [
+        3
+      ],
+      "explanation": "真题录入：2023黑龙江艺术概论第4题。答案核对依据：教材常识（张旭唐代草圣）",
+      "source": {
+        "document": "2023黑龙江艺术概论真题",
+        "page": 1,
+        "number": 95,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c04-s28",
+      "chapter": 4,
+      "stem": "法国象征主义作品《恶之花》的作者是（",
+      "options": [
+        "艾略特",
+        "波德莱尔",
+        "梅特林克",
+        "萨特"
+      ],
+      "multiple": false,
+      "answers": [
+        1
+      ],
+      "explanation": "真题录入：2023黑龙江艺术概论第5题。答案核对依据：识艺现有填空c04-f007（恶之花波德莱尔）",
+      "source": {
+        "document": "2023黑龙江艺术概论真题",
+        "page": 1,
+        "number": 28,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c08-s81",
+      "chapter": 8,
+      "stem": "中国经典艺术话剧《雷雨》创作者（",
+      "options": [
+        "巴金",
+        "鲁迅",
+        "曹禺",
+        "老舍"
+      ],
+      "multiple": false,
+      "answers": [
+        2
+      ],
+      "explanation": "真题录入：2023黑龙江艺术概论第6题。答案核对依据：教材常识（雷雨曹禺）",
+      "source": {
+        "document": "2023黑龙江艺术概论真题",
+        "page": 1,
+        "number": 81,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c02-s16",
+      "chapter": 2,
+      "stem": "《艺术的起源》的作者是（",
+      "options": [
+        "丹纳",
+        "希尔恩",
+        "阿尔都塞",
+        "普列汉诺夫"
+      ],
+      "multiple": false,
+      "answers": [
+        1
+      ],
+      "explanation": "真题录入：2023黑龙江艺术概论第7题。答案核对依据：教材常识（希尔恩《艺术的起源》）",
+      "source": {
+        "document": "2023黑龙江艺术概论真题",
+        "page": 1,
+        "number": 16,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c04-s29",
+      "chapter": 4,
+      "stem": "最早提出“意识流\"这一概念的人是（",
+      "options": [
+        "威廉·詹姆斯",
+        "普鲁斯特",
+        "乔伊斯",
+        "费里尼"
+      ],
+      "multiple": false,
+      "answers": [
+        0
+      ],
+      "explanation": "真题录入：2023黑龙江艺术概论第8题。答案核对依据：识艺现有选择w26-c04-s13（意识流威廉·詹姆斯）",
+      "source": {
+        "document": "2023黑龙江艺术概论真题",
+        "page": 1,
+        "number": 29,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c08-s82",
+      "chapter": 8,
+      "stem": "被视为中国 20 世纪三四十年代现实主义电影艺术最高峰是电影是",
+      "options": [
+        "《卧虎藏龙》",
+        "《火车进站》",
+        "《水浇园丁》",
+        "《一江春水向东流》"
+      ],
+      "multiple": false,
+      "answers": [
+        3
+      ],
+      "explanation": "真题录入：2023黑龙江艺术概论第9题。答案核对依据：教材常识（一江春水向东流三四十年代高峰）",
+      "source": {
+        "document": "2023黑龙江艺术概论真题",
+        "page": 1,
+        "number": 82,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c06-s96",
+      "chapter": 6,
+      "stem": "被誉为一代宗师，起到了承前启后作用的印象派画家是（",
+      "options": [
+        "莫奈",
+        "塞尚",
+        "高更",
+        "马奈"
+      ],
+      "multiple": false,
+      "answers": [
+        1
+      ],
+      "explanation": "真题录入：2023黑龙江艺术概论第10题。答案核对依据：教材常识（塞尚承前启后现代绘画之父）",
+      "source": {
+        "document": "2023黑龙江艺术概论真题",
+        "page": 2,
+        "number": 96,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c06-s97",
+      "chapter": 6,
+      "stem": "《掷铁饼者》的作者是雕家（",
+      "options": [
+        "菲狄亚斯",
+        "米隆",
+        "罗丹",
+        "马约尔"
+      ],
+      "multiple": false,
+      "answers": [
+        1
+      ],
+      "explanation": "真题录入：2023黑龙江艺术概论第11题。答案核对依据：教材常识（掷铁饼者米隆）",
+      "source": {
+        "document": "2023黑龙江艺术概论真题",
+        "page": 2,
+        "number": 97,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c05-s42",
+      "chapter": 5,
+      "stem": "悉尼歌剧院由丹麦设计师（）设计于 1957年",
+      "options": [
+        "柯布西耶",
+        "赖特",
+        "伍重",
+        "米斯"
+      ],
+      "multiple": false,
+      "answers": [
+        2
+      ],
+      "explanation": "真题录入：2023黑龙江艺术概论第12题。答案核对依据：识艺现有填空c05-f038（悉尼歌剧院伍重）",
+      "source": {
+        "document": "2023黑龙江艺术概论真题",
+        "page": 2,
+        "number": 42,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c03-s15",
+      "chapter": 3,
+      "stem": "美育的核心是（",
+      "options": [
+        "艺术教育",
+        "思想教育",
+        "认知教育",
+        "情感教育"
+      ],
+      "multiple": false,
+      "answers": [
+        0
+      ],
+      "explanation": "真题录入：2023黑龙江艺术概论第13题。答案核对依据：识艺现有填空c03-f022（美育核心艺术教育）",
+      "source": {
+        "document": "2023黑龙江艺术概论真题",
+        "page": 2,
+        "number": 15,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c05-s43",
+      "chapter": 5,
+      "stem": "《园冶》的作者是明代园林家（",
+      "options": [
+        "苏舜钦",
+        "李城",
+        "计成",
+        "张浩"
+      ],
+      "multiple": false,
+      "answers": [
+        2
+      ],
+      "explanation": "真题录入：2023黑龙江艺术概论第14题。答案核对依据：教材常识（园冶计成）",
+      "source": {
+        "document": "2023黑龙江艺术概论真题",
+        "page": 2,
+        "number": 43,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c01-s24",
+      "chapter": 1,
+      "stem": "提出“理式世界才是真实的，现实世界只是理式世界的墓本\"的古希腊哲学家是（",
+      "options": [
+        "赫拉克利特",
+        "柏拉图",
+        "亚里士多德",
+        "毕达哥拉斯"
+      ],
+      "multiple": false,
+      "answers": [
+        1
+      ],
+      "explanation": "真题录入：2023黑龙江艺术概论第15题。答案核对依据：识艺现有题（柏拉图理式世界）",
+      "source": {
+        "document": "2023黑龙江艺术概论真题",
+        "page": 2,
+        "number": 24,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c01-s25",
+      "chapter": 1,
+      "stem": "18 世纪德国古典美学是谁提出的（",
+      "options": [
+        "黑格尔",
+        "席勒",
+        "康德",
+        "尼采"
+      ],
+      "multiple": false,
+      "answers": [
+        2
+      ],
+      "explanation": "真题录入：2023黑龙江艺术概论第16题。答案核对依据：教材常识（康德18世纪德国古典美学）",
+      "source": {
+        "document": "2023黑龙江艺术概论真题",
+        "page": 2,
+        "number": 25,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c07-s90",
+      "chapter": 7,
+      "stem": "贝多芬创作的()可以看做是贝多芬音乐风格成熟的标志（",
+      "options": [
+        "《第三交响曲》",
+        "《黎明》",
+        "《悲怆交响曲》",
+        "《大刀进行曲》"
+      ],
+      "multiple": false,
+      "answers": [
+        0
+      ],
+      "explanation": "真题录入：2023黑龙江艺术概论第17题。答案核对依据：识艺现有填空c07-f022（第三交响曲成熟标志）",
+      "source": {
+        "document": "2023黑龙江艺术概论真题",
+        "page": 2,
+        "number": 90,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c06-s98",
+      "chapter": 6,
+      "stem": "下列不属于“吴门四家\"的是（",
+      "options": [
+        "沈周",
+        "仇英",
+        "石涛",
+        "唐寅"
+      ],
+      "multiple": false,
+      "answers": [
+        2
+      ],
+      "explanation": "真题录入：2023黑龙江艺术概论第18题。答案核对依据：识艺现有题（石涛不属吴门四家）",
+      "source": {
+        "document": "2023黑龙江艺术概论真题",
+        "page": 2,
+        "number": 98,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c05-s44",
+      "chapter": 5,
+      "stem": "哥特式风格的建筑（",
+      "options": [
+        "朗香教堂",
+        "巴黎圣母院",
+        "圣彼得大教堂",
+        "圣索菲亚大教堂"
+      ],
+      "multiple": false,
+      "answers": [
+        1
+      ],
+      "explanation": "真题录入：2023黑龙江艺术概论第19题。答案核对依据：教材常识（巴黎圣母院哥特式）",
+      "source": {
+        "document": "2023黑龙江艺术概论真题",
+        "page": 2,
+        "number": 44,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c09-s44",
+      "chapter": 9,
+      "stem": "下列作品不属于列夫托尔斯泰的是（",
+      "options": [
+        "《战争与和平》",
+        "《安娜.卡列尼娜》",
+        "《茶花女》",
+        "《复活》"
+      ],
+      "multiple": false,
+      "answers": [
+        2
+      ],
+      "explanation": "真题录入：2023黑龙江艺术概论第20题。答案核对依据：教材常识（茶花女小仲马，不属托尔斯泰）",
+      "source": {
+        "document": "2023黑龙江艺术概论真题",
+        "page": 3,
+        "number": 44,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c03-m13",
+      "chapter": 3,
+      "stem": "我国古代学校教育的主要内容是“六艺\"，下列选项属于“六艺\"的是（",
+      "options": [
+        "乐",
+        "礼",
+        "射",
+        "御",
+        "书"
+      ],
+      "multiple": true,
+      "answers": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "explanation": "真题录入：2023黑龙江艺术概论第21题。答案核对依据：教材常识（六艺礼乐射御书数，选项五种均在其中）",
+      "source": {
+        "document": "2023黑龙江艺术概论真题",
+        "page": 3,
+        "number": 13,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c11-m11",
+      "chapter": 11,
+      "stem": "艺术作品可以划分为三个层次，分别为（",
+      "options": [
+        "艺术风格",
+        "艺术语言",
+        "艺术形象",
+        "艺术意蕴",
+        "艺术教育"
+      ],
+      "multiple": true,
+      "answers": [
+        1,
+        2,
+        3
+      ],
+      "explanation": "真题录入：2023黑龙江艺术概论第22题。答案核对依据：识艺现有题（作品三层次语言形象意蕴）",
+      "source": {
+        "document": "2023黑龙江艺术概论真题",
+        "page": 3,
+        "number": 11,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c08-m33",
+      "chapter": 8,
+      "stem": "戏剧家莎士比亚的“四大悲剧\"有（",
+      "options": [
+        "《威尼斯商人》",
+        "《麦克白》",
+        "《李尔王》",
+        "《奥赛罗》",
+        "《哈姆雷特》"
+      ],
+      "multiple": true,
+      "answers": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "explanation": "真题录入：2023黑龙江艺术概论第23题。答案核对依据：识艺现有填空c08-f040（四大悲剧，威尼斯商人喜剧不选）",
+      "source": {
+        "document": "2023黑龙江艺术概论真题",
+        "page": 3,
+        "number": 33,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c08-m34",
+      "chapter": 8,
+      "stem": "中国戏曲的审美特征（",
+      "options": [
+        "综合性",
+        "比喻性",
+        "程式化",
+        "虚拟性",
+        "丰富性"
+      ],
+      "multiple": true,
+      "answers": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "真题录入：2023黑龙江艺术概论第24题。答案核对依据：识艺现有填空c08-f007（戏曲综合程式虚拟）",
+      "source": {
+        "document": "2023黑龙江艺术概论真题",
+        "page": 3,
+        "number": 34,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c06-m54",
+      "chapter": 6,
+      "stem": "下列属于史前时代的雕刻作品是（",
+      "options": [
+        "《马踏匈奴》",
+        "《维伦多夫的维纳斯》",
+        "《持兽角杯的女巫》",
+        "《命运三女神》",
+        "《卧马》"
+      ],
+      "multiple": true,
+      "answers": [
+        1,
+        2
+      ],
+      "explanation": "真题录入：2023黑龙江艺术概论第25题。答案核对依据：识艺现有选择w26-c06-m13（史前雕塑维伦多夫/持兽角杯）",
+      "source": {
+        "document": "2023黑龙江艺术概论真题",
+        "page": 3,
+        "number": 54,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c06-m55",
+      "chapter": 6,
+      "stem": "下列属于“卢浮宫三宝\"的是（",
+      "options": [
+        "《萨莫德拉克的胜利女神》",
+        "《米洛斯的阿芙洛蒂忒》",
+        "《掷铁饼者》",
+        "《大卫》",
+        "《蒙娜·丽莎》"
+      ],
+      "multiple": true,
+      "answers": [
+        0,
+        1,
+        4
+      ],
+      "explanation": "真题录入：2023黑龙江艺术概论第26题。答案核对依据：教材常识（卢浮宫三宝胜利女神/米洛斯/蒙娜丽莎）",
+      "source": {
+        "document": "2023黑龙江艺术概论真题",
+        "page": 3,
+        "number": 55,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c05-m20",
+      "chapter": 5,
+      "stem": "世界三大园林体系包括（",
+      "options": [
+        "欧洲园林",
+        "东方园林",
+        "阿拉伯式园林",
+        "日本园林",
+        "中国园林"
+      ],
+      "multiple": true,
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "真题录入：2023黑龙江艺术概论第28题。答案核对依据：识艺现有填空c05-f027（三大园林欧洲东方阿拉伯）",
+      "source": {
+        "document": "2023黑龙江艺术概论真题",
+        "page": 3,
+        "number": 20,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c06-m56",
+      "chapter": 6,
+      "stem": "被称为文艺复兴“画坛三杰\"的有（",
+      "options": [
+        "波提切利",
+        "提香",
+        "达·芬奇",
+        "拉斐尔",
+        "米开朗基罗"
+      ],
+      "multiple": true,
+      "answers": [
+        2,
+        3,
+        4
+      ],
+      "explanation": "真题录入：2023黑龙江艺术概论第30题。答案核对依据：识艺现有选择w26-c06-m03（画坛三杰达芬奇拉斐尔米开朗基罗）",
+      "source": {
+        "document": "2023黑龙江艺术概论真题",
+        "page": 4,
+        "number": 56,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c01-s26",
+      "chapter": 1,
+      "stem": "以“美是理念的感性显现\"为美学思想核心的哲学家是（",
+      "options": [
+        "柏拉图",
+        "黑格尔",
+        "亚里士多德",
+        "托马斯·阿奎那"
+      ],
+      "multiple": false,
+      "answers": [
+        1
+      ],
+      "explanation": "真题录入：2024黑龙江艺术概论第1题。答案核对依据：识艺现有题（黑格尔美是理念感性显现）",
+      "source": {
+        "document": "2024黑龙江艺术概论真题",
+        "page": 1,
+        "number": 26,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c06-s99",
+      "chapter": 6,
+      "stem": "下列属于五代南唐画家顾闳中创作的绘画是（",
+      "options": [
+        "《听琴图》",
+        "《五牛图》",
+        "《天王送子图》",
+        "《韩熙载夜宴图》"
+      ],
+      "multiple": false,
+      "answers": [
+        3
+      ],
+      "explanation": "真题录入：2024黑龙江艺术概论第2题。答案核对依据：识艺现有题（顾闳中韩熙载夜宴图）",
+      "source": {
+        "document": "2024黑龙江艺术概论真题",
+        "page": 1,
+        "number": 99,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c05-s45",
+      "chapter": 5,
+      "stem": "下列被誉为古希腊神庙典范的是（",
+      "options": [
+        "帕提农神庙",
+        "万神庙",
+        "阿布辛贝勒神庙",
+        "乌鲁克神庙"
+      ],
+      "multiple": false,
+      "answers": [
+        0
+      ],
+      "explanation": "真题录入：2024黑龙江艺术概论第3题。答案核对依据：教材常识（帕提农神庙古希腊神庙典范）",
+      "source": {
+        "document": "2024黑龙江艺术概论真题",
+        "page": 1,
+        "number": 45,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c05-s46",
+      "chapter": 5,
+      "stem": "强调制作工业美术品必须“材美工巧\"的古籍是（",
+      "options": [
+        "《考工记》",
+        "《墨经》",
+        "《营造法式》",
+        "《格古要论》"
+      ],
+      "multiple": false,
+      "answers": [
+        0
+      ],
+      "explanation": "真题录入：2024黑龙江艺术概论第5题。答案核对依据：教材常识（考工记材美工巧）",
+      "source": {
+        "document": "2024黑龙江艺术概论真题",
+        "page": 1,
+        "number": 46,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c06-s100",
+      "chapter": 6,
+      "stem": "宋代张择端《清明上河图》属于什么形式（",
+      "options": [
+        "中堂",
+        "余幅",
+        "长卷",
+        "斗方"
+      ],
+      "multiple": false,
+      "answers": [
+        2
+      ],
+      "explanation": "真题录入：2024黑龙江艺术概论第6题。答案核对依据：识艺现有题（清明上河图长卷）",
+      "source": {
+        "document": "2024黑龙江艺术概论真题",
+        "page": 1,
+        "number": 100,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c06-s101",
+      "chapter": 6,
+      "stem": "摄影作品《二次大战时的丘吉尔》创作者（",
+      "options": [
+        "卡帕",
+        "布列松",
+        "卡希",
+        "亚当斯"
+      ],
+      "multiple": false,
+      "answers": [
+        2
+      ],
+      "explanation": "真题录入：2024黑龙江艺术概论第7题。答案核对依据：识艺现有选择c06-s33（愤怒的丘吉尔卡希）",
+      "source": {
+        "document": "2024黑龙江艺术概论真题",
+        "page": 1,
+        "number": 101,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c07-s91",
+      "chapter": 7,
+      "stem": "由奥地利著名音乐家莫扎特作曲的歌剧作品是（",
+      "options": [
+        "《费加罗的婚礼》",
+        "《天鹅湖》",
+        "《第三交响曲》",
+        "《第九交响曲》"
+      ],
+      "multiple": false,
+      "answers": [
+        0
+      ],
+      "explanation": "真题录入：2024黑龙江艺术概论第8题。答案核对依据：识艺现有填空c07-f018（费加罗婚礼莫扎特）",
+      "source": {
+        "document": "2024黑龙江艺术概论真题",
+        "page": 1,
+        "number": 91,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c08-s83",
+      "chapter": 8,
+      "stem": "《俄狄浦斯王》属于什么悲剧（",
+      "options": [
+        "性格悲剧",
+        "命运悲剧",
+        "社会悲剧",
+        "悲喜剧"
+      ],
+      "multiple": false,
+      "answers": [
+        1
+      ],
+      "explanation": "真题录入：2024黑龙江艺术概论第9题。答案核对依据：教材常识（俄狄浦斯王命运悲剧）",
+      "source": {
+        "document": "2024黑龙江艺术概论真题",
+        "page": 1,
+        "number": 83,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c08-s84",
+      "chapter": 8,
+      "stem": "创作了《窦娥冤》的元代杂剧家（",
+      "options": [
+        "白朴",
+        "马致远",
+        "郑光祖",
+        "关汉卿"
+      ],
+      "multiple": false,
+      "answers": [
+        3
+      ],
+      "explanation": "真题录入：2024黑龙江艺术概论第10题。答案核对依据：识艺现有填空c08-f044（窦娥冤关汉卿）",
+      "source": {
+        "document": "2024黑龙江艺术概论真题",
+        "page": 2,
+        "number": 84,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c08-s85",
+      "chapter": 8,
+      "stem": "黑白故事片《罗生门》作者（",
+      "options": [
+        "北野武",
+        "黑泽明",
+        "山田洋次",
+        "科波拉"
+      ],
+      "multiple": false,
+      "answers": [
+        1
+      ],
+      "explanation": "真题录入：2024黑龙江艺术概论第11题。答案核对依据：识艺现有选择c08-s53（罗生门黑泽明）",
+      "source": {
+        "document": "2024黑龙江艺术概论真题",
+        "page": 2,
+        "number": 85,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c06-s102",
+      "chapter": 6,
+      "stem": "创作了《夜巡》的荷兰画家（",
+      "options": [
+        "卡拉瓦乔",
+        "伦勃朗",
+        "透纳",
+        "鲁本斯"
+      ],
+      "multiple": false,
+      "answers": [
+        1
+      ],
+      "explanation": "真题录入：2024黑龙江艺术概论第12题。答案核对依据：教材常识（夜巡伦勃朗）",
+      "source": {
+        "document": "2024黑龙江艺术概论真题",
+        "page": 2,
+        "number": 102,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c01-s27",
+      "chapter": 1,
+      "stem": "提出艺术乃是有意味的形式是（",
+      "options": [
+        "科林伍德",
+        "歌德",
+        "罗兰·巴特",
+        "克莱夫贝尔"
+      ],
+      "multiple": false,
+      "answers": [
+        3
+      ],
+      "explanation": "真题录入：2024黑龙江艺术概论第13题。答案核对依据：识艺现有题（克莱夫·贝尔有意味的形式）",
+      "source": {
+        "document": "2024黑龙江艺术概论真题",
+        "page": 2,
+        "number": 27,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c11-s27",
+      "chapter": 11,
+      "stem": "下列不属于中国三大美学思想体系的是（",
+      "options": [
+        "儒家文学",
+        "道家文学",
+        "法家文学",
+        "禅宗美学"
+      ],
+      "multiple": false,
+      "answers": [
+        2
+      ],
+      "explanation": "真题录入：2024黑龙江艺术概论第14题。答案核对依据：识艺现有选择c11-m06（三大美学儒道禅，法家不选）",
+      "source": {
+        "document": "2024黑龙江艺术概论真题",
+        "page": 2,
+        "number": 27,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c09-s45",
+      "chapter": 9,
+      "stem": "在《普通语言学》教程中提出了语言的结构主义模式的学者是",
+      "options": [
+        "索绪尔",
+        "克里斯蒂安·麦茨",
+        "乔姆斯基",
+        "海德格尔"
+      ],
+      "multiple": false,
+      "answers": [
+        0
+      ],
+      "explanation": "真题录入：2024黑龙江艺术概论第15题。答案核对依据：教材常识（索绪尔普通语言学教程结构主义）",
+      "source": {
+        "document": "2024黑龙江艺术概论真题",
+        "page": 2,
+        "number": 45,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c08-s86",
+      "chapter": 8,
+      "stem": "《社会支柱》《国民公敌》等戏剧的作者（",
+      "options": [
+        "安徒生",
+        "果戈理",
+        "莫里哀",
+        "易卜生"
+      ],
+      "multiple": false,
+      "answers": [
+        3
+      ],
+      "explanation": "真题录入：2024黑龙江艺术概论第16题。答案核对依据：教材常识（易卜生社会支柱国民公敌）",
+      "source": {
+        "document": "2024黑龙江艺术概论真题",
+        "page": 2,
+        "number": 86,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c01-s28",
+      "chapter": 1,
+      "stem": "提出“美是和谐\"美学观点的学派是（",
+      "options": [
+        "斯多葛学派",
+        "伊壁鸠鲁学派",
+        "毕达哥拉斯学派",
+        "爱利亚学派"
+      ],
+      "multiple": false,
+      "answers": [
+        2
+      ],
+      "explanation": "真题录入：2024黑龙江艺术概论第17题。答案核对依据：识艺现有选择c01-s10（毕达哥拉斯美是和谐）",
+      "source": {
+        "document": "2024黑龙江艺术概论真题",
+        "page": 2,
+        "number": 28,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c05-s47",
+      "chapter": 5,
+      "stem": "建筑外形富丽堂皇，装饰奇特精巧，复杂曲线故意造成不对称感，室内广泛采用昂贵的壁画和巨大的镜子，表现出上层社会审美的是",
+      "options": [
+        "罗马式",
+        "哥特式",
+        "巴洛克式",
+        "罗可可式"
+      ],
+      "multiple": false,
+      "answers": [
+        3
+      ],
+      "explanation": "真题录入：2024黑龙江艺术概论第18题。答案核对依据：教材常识（洛可可富丽镜子曲线）",
+      "source": {
+        "document": "2024黑龙江艺术概论真题",
+        "page": 2,
+        "number": 47,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c05-s48",
+      "chapter": 5,
+      "stem": "采用“饕餮纹”作为青铜器主要装饰纹样的时期是（　）",
+      "options": [
+        "新石器",
+        "殷商",
+        "魏晋",
+        "秦汉"
+      ],
+      "multiple": false,
+      "answers": [
+        1
+      ],
+      "explanation": "真题录入：2024黑龙江艺术概论第19题。答案核对依据：教材常识（殷商青铜器饕餮纹）",
+      "source": {
+        "document": "2024黑龙江艺术概论真题",
+        "page": 2,
+        "number": 48,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c06-s103",
+      "chapter": 6,
+      "stem": "提出了“外师造化，中得心源\"的创作理论的画家是（",
+      "options": [
+        "张",
+        "赵孟颊",
+        "倪瓒",
+        "吴道子"
+      ],
+      "multiple": false,
+      "answers": [
+        0
+      ],
+      "explanation": "真题录入：2024黑龙江艺术概论第20题。答案核对依据：教材常识（外师造化中得心源张璪）",
+      "source": {
+        "document": "2024黑龙江艺术概论真题",
+        "page": 3,
+        "number": 103,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c05-m21",
+      "chapter": 5,
+      "stem": "下列属于再现艺术的有（",
+      "options": [
+        "音乐",
+        "舞蹈",
+        "小说",
+        "戏剧",
+        "绘画"
+      ],
+      "multiple": true,
+      "answers": [
+        2,
+        3,
+        4
+      ],
+      "explanation": "真题录入：2024黑龙江艺术概论第21题。答案核对依据：识艺现有选择w26-c05-s01（再现艺术小说戏剧绘画，音乐舞蹈为表现）",
+      "source": {
+        "document": "2024黑龙江艺术概论真题",
+        "page": 3,
+        "number": 21,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c05-m22",
+      "chapter": 5,
+      "stem": "视觉设计包括（",
+      "options": [
+        "装帧设计",
+        "印刷设计",
+        "包装设计",
+        "广告设计",
+        "展示陈列设计"
+      ],
+      "multiple": true,
+      "answers": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "explanation": "真题录入：2024黑龙江艺术概论第22题。答案核对依据：教材常识（视觉设计五分支全选）",
+      "source": {
+        "document": "2024黑龙江艺术概论真题",
+        "page": 3,
+        "number": 22,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c06-m57",
+      "chapter": 6,
+      "stem": "意大利文艺复兴时期画家达芬奇的代表作（",
+      "options": [
+        "《不期而至》",
+        "《最后的晚餐》",
+        "《蒙娜·丽莎》",
+        "《西斯廷圣母》",
+        "《雅典学院》"
+      ],
+      "multiple": true,
+      "answers": [
+        1,
+        2
+      ],
+      "explanation": "真题录入：2024黑龙江艺术概论第23题。答案核对依据：识艺现有题（达芬奇最后晚餐蒙娜丽莎，西斯廷/雅典学院为拉斐尔）",
+      "source": {
+        "document": "2024黑龙江艺术概论真题",
+        "page": 3,
+        "number": 57,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c08-m35",
+      "chapter": 8,
+      "stem": "欧洲古典主义戏剧的“三一律\"原则中需要保持完整一致的要素有",
+      "options": [
+        "情节",
+        "时间",
+        "地点",
+        "人物",
+        "道具"
+      ],
+      "multiple": true,
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "真题录入：2024黑龙江艺术概论第24题。答案核对依据：教材常识（三一律情节时间地点一致）",
+      "source": {
+        "document": "2024黑龙江艺术概论真题",
+        "page": 3,
+        "number": 35,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c09-m19",
+      "chapter": 9,
+      "stem": "公元前八世纪左右的《荷马史诗》包括（",
+      "options": [
+        "《波里厄克特》",
+        "《费德尔》",
+        "《伊利亚特》",
+        "《奥德赛》",
+        "《奥赛罗》"
+      ],
+      "multiple": true,
+      "answers": [
+        2,
+        3
+      ],
+      "explanation": "真题录入：2024黑龙江艺术概论第25题。答案核对依据：教材常识（荷马史诗伊利亚特奥德赛）",
+      "source": {
+        "document": "2024黑龙江艺术概论真题",
+        "page": 3,
+        "number": 19,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c09-m20",
+      "chapter": 9,
+      "stem": "以下关于《红楼梦》说法正确的是（全书",
+      "options": [
+        "以贾宝玉林黛玉的爱情悲剧为主线",
+        "是一部长篇小说",
+        "反映出个性解放和人权平等的时代要求",
+        "暴露并批判了封建制度的腐朽黑暗",
+        "涉及社会生活方方面面可以说是中国封建社会晚期的一部大百科"
+      ],
+      "multiple": true,
+      "answers": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "explanation": "真题录入：2024黑龙江艺术概论第26题。答案核对依据：教材常识（红楼梦五项全选）",
+      "source": {
+        "document": "2024黑龙江艺术概论真题",
+        "page": 3,
+        "number": 20,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c05-m23",
+      "chapter": 5,
+      "stem": "建筑的艺术语言包括（",
+      "options": [
+        "空间",
+        "形体",
+        "比例",
+        "节奏",
+        "色彩"
+      ],
+      "multiple": true,
+      "answers": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "explanation": "真题录入：2024黑龙江艺术概论第27题。答案核对依据：教材常识（建筑艺术语言空间形体比例节奏色彩全选）",
+      "source": {
+        "document": "2024黑龙江艺术概论真题",
+        "page": 4,
+        "number": 23,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c11-m12",
+      "chapter": 11,
+      "stem": "从艺术作品的角度来讲，艺术形象可以分为（",
+      "options": [
+        "视觉形象",
+        "听觉形象",
+        "文学形象",
+        "语言形象",
+        "综合形象"
+      ],
+      "multiple": true,
+      "answers": [
+        0,
+        1,
+        2,
+        4
+      ],
+      "explanation": "真题录入：2024黑龙江艺术概论第28题。答案核对依据：识艺现有选择c11-m01（形象分视觉听觉文学综合，语言形象不选）",
+      "source": {
+        "document": "2024黑龙江艺术概论真题",
+        "page": 4,
+        "number": 12,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c04-m25",
+      "chapter": 4,
+      "stem": "下列属于西方现代派的流派有（",
+      "options": [
+        "象征主义",
+        "表现主义",
+        "抽象派",
+        "荒诞派",
+        "未来派"
+      ],
+      "multiple": true,
+      "answers": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "explanation": "真题录入：2024黑龙江艺术概论第29题。答案核对依据：识艺现有填空c04-f036（西方现代派各流派全选）",
+      "source": {
+        "document": "2024黑龙江艺术概论真题",
+        "page": 4,
+        "number": 25,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c01-m14",
+      "chapter": 1,
+      "stem": "由孔子提出的美学观点有（",
+      "options": [
+        "文质彬彬，然后君子",
+        "天地有大美而不言",
+        "一切法皆从心生",
+        "乐而不淫哀而不伤",
+        "兴于《诗》立于礼成于乐"
+      ],
+      "multiple": true,
+      "answers": [
+        0,
+        3,
+        4
+      ],
+      "explanation": "真题录入：2024黑龙江艺术概论第30题。答案核对依据：教材常识（孔子文质彬彬/乐而不淫/兴于诗，B庄子C佛家不选）",
+      "source": {
+        "document": "2024黑龙江艺术概论真题",
+        "page": 4,
+        "number": 14,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c01-s29",
+      "chapter": 1,
+      "stem": "认为艺术只能算作“墓本的墓本,影子的影子,和真实隔着三层\"的哲学家是（",
+      "options": [
+        "毕达哥拉斯",
+        "柏拉图",
+        "亚里士多德",
+        "康德"
+      ],
+      "multiple": false,
+      "answers": [
+        1
+      ],
+      "explanation": "真题录入：2025黑龙江艺术概论第1题。答案核对依据：识艺现有题（柏拉图摹本的摹本影子的影子）",
+      "source": {
+        "document": "2025黑龙江艺术概论真题",
+        "page": 1,
+        "number": 29,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c02-s17",
+      "chapter": 2,
+      "stem": "“情动于中而形于言，言之不足故嵯叹之，叹之不足，故咏歌之，咏歌之不足，不知手之舞之，足之蹈之也\"出自（",
+      "options": [
+        "《毛诗序》",
+        "《淮南子》",
+        "《典论·论文》",
+        "《诗品》"
+      ],
+      "multiple": false,
+      "answers": [
+        0
+      ],
+      "explanation": "真题录入：2025黑龙江艺术概论第2题。答案核对依据：识艺现有选择c02-s01（毛诗序情动于中）",
+      "source": {
+        "document": "2025黑龙江艺术概论真题",
+        "page": 1,
+        "number": 17,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c05-s49",
+      "chapter": 5,
+      "stem": "1973年，青海大通县孙家寨出土了（",
+      "options": [
+        "人面鱼纹盆",
+        "四羊方尊",
+        "花瓣纹彩陶盆",
+        "舞蹈纹彩陶盆"
+      ],
+      "multiple": false,
+      "answers": [
+        3
+      ],
+      "explanation": "真题录入：2025黑龙江艺术概论第3题。答案核对依据：教材常识（青海孙家寨舞蹈纹彩陶盆）",
+      "source": {
+        "document": "2025黑龙江艺术概论真题",
+        "page": 1,
+        "number": 49,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c03-s16",
+      "chapter": 3,
+      "stem": "提出“高峰体验\"的是美国著名人本主义心理学家（",
+      "options": [
+        "马斯洛",
+        "罗杰斯",
+        "弗洛伊德",
+        "荣格"
+      ],
+      "multiple": false,
+      "answers": [
+        0
+      ],
+      "explanation": "真题录入：2025黑龙江艺术概论第4题。答案核对依据：识艺现有选择c03-s03（马斯洛高峰体验）",
+      "source": {
+        "document": "2025黑龙江艺术概论真题",
+        "page": 1,
+        "number": 16,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c03-s17",
+      "chapter": 3,
+      "stem": "提出“以美育代宗教”主张的是（",
+      "options": [
+        "康德",
+        "尼采",
+        "席勒",
+        "蔡元培"
+      ],
+      "multiple": false,
+      "answers": [
+        3
+      ],
+      "explanation": "真题录入：2025黑龙江艺术概论第5题。答案核对依据：识艺现有填空c03-f026（蔡元培以美育代宗教）",
+      "source": {
+        "document": "2025黑龙江艺术概论真题",
+        "page": 1,
+        "number": 17,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c05-s50",
+      "chapter": 5,
+      "stem": "殷商时期的青铜器大多采用的纹饰是（",
+      "options": [
+        "饕餮",
+        "狩猎",
+        "采桑",
+        "宴乐"
+      ],
+      "multiple": false,
+      "answers": [
+        0
+      ],
+      "explanation": "真题录入：2025黑龙江艺术概论第6题。答案核对依据：识艺现有题（殷商青铜器饕餮纹）",
+      "source": {
+        "document": "2025黑龙江艺术概论真题",
+        "page": 1,
+        "number": 50,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c05-s51",
+      "chapter": 5,
+      "stem": "以下哪个学派标志着现代建筑的开始（",
+      "options": [
+        "维也纳分离派",
+        "新理性主义学派",
+        "芝加哥学派",
+        "包豪斯学派"
+      ],
+      "multiple": false,
+      "answers": [
+        3
+      ],
+      "explanation": "真题录入：2025黑龙江艺术概论第7题。答案核对依据：教材常识（包豪斯学派标志现代建筑开始）",
+      "source": {
+        "document": "2025黑龙江艺术概论真题",
+        "page": 1,
+        "number": 51,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c06-s104",
+      "chapter": 6,
+      "stem": "张择端的《清明上河图》的创作时期是",
+      "options": [
+        "唐代",
+        "北宋",
+        "南宋",
+        "明代"
+      ],
+      "multiple": false,
+      "answers": [
+        1
+      ],
+      "explanation": "真题录入：2025黑龙江艺术概论第8题。答案核对依据：识艺现有题（清明上河图北宋张择端）",
+      "source": {
+        "document": "2025黑龙江艺术概论真题",
+        "page": 1,
+        "number": 104,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c07-s92",
+      "chapter": 7,
+      "stem": "发现我国最早的乐器骨哨和陶的遗址是（",
+      "options": [
+        "河姆渡",
+        "仰韶",
+        "大汶口",
+        "红山"
+      ],
+      "multiple": false,
+      "answers": [
+        0
+      ],
+      "explanation": "真题录入：2025黑龙江艺术概论第9题。答案核对依据：教材常识（河姆渡骨哨陶埙最早乐器）",
+      "source": {
+        "document": "2025黑龙江艺术概论真题",
+        "page": 2,
+        "number": 92,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c07-s93",
+      "chapter": 7,
+      "stem": "孔雀舞是以下哪个民族的代表性舞蹈（",
+      "options": [
+        "瑶族",
+        "苗族",
+        "傣族",
+        "彝族"
+      ],
+      "multiple": false,
+      "answers": [
+        2
+      ],
+      "explanation": "真题录入：2025黑龙江艺术概论第10题。答案核对依据：教材常识（傣族孔雀舞）",
+      "source": {
+        "document": "2025黑龙江艺术概论真题",
+        "page": 2,
+        "number": 93,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c08-s87",
+      "chapter": 8,
+      "stem": "古希腊著名悲剧《俄狄浦斯王》作者是（",
+      "options": [
+        "埃斯库罗斯",
+        "阿里斯托芬",
+        "索福克勒斯",
+        "欧里庇得斯"
+      ],
+      "multiple": false,
+      "answers": [
+        2
+      ],
+      "explanation": "真题录入：2025黑龙江艺术概论第11题。答案核对依据：识艺现有填空c08-f015（俄狄浦斯王索福克勒斯）",
+      "source": {
+        "document": "2025黑龙江艺术概论真题",
+        "page": 2,
+        "number": 87,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c08-s88",
+      "chapter": 8,
+      "stem": "中国第一部彩色故事片（",
+      "options": [
+        "《渔光曲》",
+        "《生死恨》",
+        "《马路天使》",
+        "《难夫难妻》"
+      ],
+      "multiple": false,
+      "answers": [
+        1
+      ],
+      "explanation": "真题录入：2025黑龙江艺术概论第12题。答案核对依据：识艺现有填空c08-f054（第一部彩色故事片生死恨）",
+      "source": {
+        "document": "2025黑龙江艺术概论真题",
+        "page": 2,
+        "number": 88,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c08-s89",
+      "chapter": 8,
+      "stem": "《教父》三部曲的导演是（",
+      "options": [
+        "斯皮尔伯格",
+        "卡梅隆",
+        "科波拉",
+        "诺兰"
+      ],
+      "multiple": false,
+      "answers": [
+        2
+      ],
+      "explanation": "真题录入：2025黑龙江艺术概论第13题。答案核对依据：教材常识（教父科波拉）",
+      "source": {
+        "document": "2025黑龙江艺术概论真题",
+        "page": 2,
+        "number": 89,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c09-s46",
+      "chapter": 9,
+      "stem": "下列属于抒情散文的是（",
+      "options": [
+        "《包身工》",
+        "《荷塘月色》",
+        "《捕蛇者说》",
+        "《童区寄传》"
+      ],
+      "multiple": false,
+      "answers": [
+        1
+      ],
+      "explanation": "真题录入：2025黑龙江艺术概论第14题。答案核对依据：教材常识（荷塘月色抒情散文）",
+      "source": {
+        "document": "2025黑龙江艺术概论真题",
+        "page": 2,
+        "number": 46,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c01-s30",
+      "chapter": 1,
+      "stem": "中国传统文化的核心范畴，是一种人与自然关系的学说，也是一种关于人生理想、人生价值的学说，指的是（",
+      "options": [
+        "天人合一",
+        "无为而治",
+        "仁爱礼仪",
+        "主客分立"
+      ],
+      "multiple": false,
+      "answers": [
+        0
+      ],
+      "explanation": "真题录入：2025黑龙江艺术概论第16题。答案核对依据：教材常识（天人合一中国传统文化核心范畴）",
+      "source": {
+        "document": "2025黑龙江艺术概论真题",
+        "page": 2,
+        "number": 30,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c12-s34",
+      "chapter": 12,
+      "stem": "“登山则情满于山，观海则意溢于海”出自（",
+      "options": [
+        "《古画品录》",
+        "《文心雕龙》",
+        "《文赋》",
+        "《沧浪诗话》"
+      ],
+      "multiple": false,
+      "answers": [
+        1
+      ],
+      "explanation": "真题录入：2025黑龙江艺术概论第17题。答案核对依据：识艺现有填空c12-f059（文心雕龙登山则情满于山）",
+      "source": {
+        "document": "2025黑龙江艺术概论真题",
+        "page": 2,
+        "number": 34,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c06-s105",
+      "chapter": 6,
+      "stem": "线条、色彩、构图属于（",
+      "options": [
+        "诗歌语言",
+        "舞蹈语言",
+        "音乐语言",
+        "绘画语言"
+      ],
+      "multiple": false,
+      "answers": [
+        3
+      ],
+      "explanation": "真题录入：2025黑龙江艺术概论第18题。答案核对依据：教材常识（线条色彩构图为绘画语言）",
+      "source": {
+        "document": "2025黑龙江艺术概论真题",
+        "page": 2,
+        "number": 105,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c12-s35",
+      "chapter": 12,
+      "stem": "“由一事物想到另一事物的心理过程”指的是（",
+      "options": [
+        "感知",
+        "想象",
+        "联想",
+        "理解"
+      ],
+      "multiple": false,
+      "answers": [
+        2
+      ],
+      "explanation": "真题录入：2025黑龙江艺术概论第19题。答案核对依据：识艺现有题（联想由一事物想到另一事物）",
+      "source": {
+        "document": "2025黑龙江艺术概论真题",
+        "page": 3,
+        "number": 35,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c11-s28",
+      "chapter": 11,
+      "stem": "唐代书法家张怀把书法艺术分为（",
+      "options": [
+        "神、妙、巧",
+        "逸、能、具",
+        "神、妙、能",
+        "逸、妙、巧"
+      ],
+      "multiple": false,
+      "answers": [
+        2
+      ],
+      "explanation": "真题录入：2025黑龙江艺术概论第20题。答案核对依据：识艺现有填空c11-f030（张怀瓘书法神妙能三品）",
+      "source": {
+        "document": "2025黑龙江艺术概论真题",
+        "page": 3,
+        "number": 28,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c01-m15",
+      "chapter": 1,
+      "stem": "艺术基本特征包括（",
+      "options": [
+        "形象性",
+        "主体性",
+        "审美性",
+        "标准性",
+        "机械性"
+      ],
+      "multiple": true,
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "真题录入：2025黑龙江艺术概论第21题。答案核对依据：识艺现有题（艺术三特征形象性主体性审美性）",
+      "source": {
+        "document": "2025黑龙江艺术概论真题",
+        "page": 3,
+        "number": 15,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c04-m26",
+      "chapter": 4,
+      "stem": "下列属于象征主义（",
+      "options": [
+        "库尔贝《石工》",
+        "普鲁斯特《追忆逝水年华》",
+        "艾略特《荒原》",
+        "波德莱尔《恶之花》",
+        "达利《记忆的永恒》"
+      ],
+      "multiple": true,
+      "answers": [
+        1,
+        2,
+        3
+      ],
+      "explanation": "真题录入：2025黑龙江艺术概论第22题。答案核对依据：识艺现有题（象征主义普鲁斯特荒原恶之花，库尔贝现实/达利超现实不选）",
+      "source": {
+        "document": "2025黑龙江艺术概论真题",
+        "page": 3,
+        "number": 26,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c06-m58",
+      "chapter": 6,
+      "stem": "摄影艺术按题材划分，分为（",
+      "options": [
+        "肖像摄影",
+        "风光摄影",
+        "体育摄影",
+        "红外线摄影",
+        "黑白摄影"
+      ],
+      "multiple": true,
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "真题录入：2025黑龙江艺术概论第23题。答案核对依据：识艺现有填空c06-f066（摄影按题材肖像风光体育，红外线/黑白另分）",
+      "source": {
+        "document": "2025黑龙江艺术概论真题",
+        "page": 3,
+        "number": 58,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c05-m24",
+      "chapter": 5,
+      "stem": "下列关于北京故宫描述正确的是（",
+      "options": [
+        "我国现存规模最大、最完整宫殿式古建筑群",
+        "明清两朝皇宫",
+        "三大殿中以太和殿最为高大雄伟",
+        "总体色彩金碧辉煌、富丽堂皇",
+        "总体布局体现封建礼制"
+      ],
+      "multiple": true,
+      "answers": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "explanation": "真题录入：2025黑龙江艺术概论第24题。答案核对依据：教材常识（北京故宫五项全选）",
+      "source": {
+        "document": "2025黑龙江艺术概论真题",
+        "page": 3,
+        "number": 24,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c06-m59",
+      "chapter": 6,
+      "stem": "下列属于六朝三杰的有（",
+      "options": [
+        "顾恺之",
+        "陆探微",
+        "王蒙",
+        "张僧",
+        "杨惠之"
+      ],
+      "multiple": true,
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "真题录入：2025黑龙江艺术概论第25题。答案核对依据：识艺现有填空c06-f006（六朝三杰顾陆张，王蒙/杨惠之不选）",
+      "source": {
+        "document": "2025黑龙江艺术概论真题",
+        "page": 4,
+        "number": 59,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c06-m60",
+      "chapter": 6,
+      "stem": "书法艺术基本手法和表现方式（",
+      "options": [
+        "用笔",
+        "用墨",
+        "结构",
+        "章法",
+        "韵律"
+      ],
+      "multiple": true,
+      "answers": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "真题录入：2025黑龙江艺术概论第26题。答案核对依据：教材常识（书法用笔用墨结构章法，韵律不选）",
+      "source": {
+        "document": "2025黑龙江艺术概论真题",
+        "page": 4,
+        "number": 60,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c08-m36",
+      "chapter": 8,
+      "stem": "电视功能有（",
+      "options": [
+        "新闻信息功能",
+        "文艺娱乐功能",
+        "社教功能",
+        "服务功能",
+        "决策功能"
+      ],
+      "multiple": true,
+      "answers": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "真题录入：2025黑龙江艺术概论第27题。答案核对依据：教材常识（电视新闻文艺社教服务功能，决策不选）",
+      "source": {
+        "document": "2025黑龙江艺术概论真题",
+        "page": 4,
+        "number": 36,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c07-m29",
+      "chapter": 7,
+      "stem": "以下属于古典乐派（",
+      "options": [
+        "海顿",
+        "莫扎特",
+        "贝多芬",
+        "勋伯格",
+        "约翰凯奇"
+      ],
+      "multiple": true,
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "真题录入：2025黑龙江艺术概论第28题。答案核对依据：识艺现有填空c07-f004（古典乐派海顿莫扎特贝多芬）",
+      "source": {
+        "document": "2025黑龙江艺术概论真题",
+        "page": 4,
+        "number": 29,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c08-m37",
+      "chapter": 8,
+      "stem": "下列关于《哈姆雷特》描述正确的是（",
+      "options": [
+        "由丹麦的莎士比亚创作",
+        "取材于一个丹麦王子复仇故事",
+        "以写意的抒情风格和诗化语言著称",
+        "体现西方悲剧一悲到底的悲剧传统",
+        "哈姆雷特身上集中体现了文艺复兴运动中人文主义的优点和缺点"
+      ],
+      "multiple": true,
+      "answers": [
+        1,
+        3,
+        4
+      ],
+      "explanation": "真题录入：2025黑龙江艺术概论第29题。答案核对依据：识艺现有题（哈姆雷特丹麦王子/一悲到底/人文主义，A国籍错/C写意错）",
+      "source": {
+        "document": "2025黑龙江艺术概论真题",
+        "page": 4,
+        "number": 37,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c11-m13",
+      "chapter": 11,
+      "stem": "中国传统美学强调（",
+      "options": [
+        "表现",
+        "抒情",
+        "模仿",
+        "言志",
+        "写实"
+      ],
+      "multiple": true,
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explanation": "真题录入：2025黑龙江艺术概论第30题。答案核对依据：教材常识（中国传统美学表现抒情言志，模仿写实西方不选）",
+      "source": {
+        "document": "2025黑龙江艺术概论真题",
+        "page": 4,
+        "number": 13,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c01-s31",
+      "chapter": 1,
+      "stem": "认为“美就是理念的感性显现”的哲学家是（）",
+      "options": [
+        "柏拉图",
+        "黑格尔",
+        "康德",
+        "亚里士多德"
+      ],
+      "multiple": false,
+      "answers": [
+        1
+      ],
+      "explanation": "真题录入：2026黑龙江艺术概论第1题。答案核对依据：识艺现有题（黑格尔美是理念感性显现）",
+      "source": {
+        "document": "2026黑龙江艺术概论真题",
+        "page": 1,
+        "number": 31,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c01-s32",
+      "chapter": 1,
+      "stem": "德国哲学家尼采的代表著作是（）",
+      "options": [
+        "《美学》",
+        "《美育书简》",
+        "《悲剧的诞生》",
+        "《西方美学史》"
+      ],
+      "multiple": false,
+      "answers": [
+        2
+      ],
+      "explanation": "真题录入：2026黑龙江艺术概论第2题。答案核对依据：教材常识（尼采悲剧的诞生）",
+      "source": {
+        "document": "2026黑龙江艺术概论真题",
+        "page": 1,
+        "number": 32,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c01-s33",
+      "chapter": 1,
+      "stem": "20 世纪以来，西方艺术占据主导地位的理论观点是（）",
+      "options": [
+        "模仿",
+        "表现",
+        "解构",
+        "再现"
+      ],
+      "multiple": false,
+      "answers": [
+        1
+      ],
+      "explanation": "真题录入：2026黑龙江艺术概论第3题。答案核对依据：教材常识（20世纪西方主导表现论）",
+      "source": {
+        "document": "2026黑龙江艺术概论真题",
+        "page": 1,
+        "number": 33,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c01-s34",
+      "chapter": 1,
+      "stem": "明确提出“兴于诗，立于礼，成于乐”这一观点的古代著名思想家是（）",
+      "options": [
+        "老子",
+        "孔子",
+        "韩非子",
+        "孟子"
+      ],
+      "multiple": false,
+      "answers": [
+        1
+      ],
+      "explanation": "真题录入：2026黑龙江艺术概论第4题。答案核对依据：识艺现有题（孔子兴于诗立于礼成于乐）",
+      "source": {
+        "document": "2026黑龙江艺术概论真题",
+        "page": 1,
+        "number": 34,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c03-s18",
+      "chapter": 3,
+      "stem": "美育的核心是（）",
+      "options": [
+        "艺术教育",
+        "家庭教育",
+        "学校教育",
+        "社会教育"
+      ],
+      "multiple": false,
+      "answers": [
+        0
+      ],
+      "explanation": "真题录入：2026黑龙江艺术概论第5题。答案核对依据：识艺现有填空c03-f022（美育核心艺术教育）",
+      "source": {
+        "document": "2026黑龙江艺术概论真题",
+        "page": 1,
+        "number": 18,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c05-s52",
+      "chapter": 5,
+      "stem": "古埃及最古老的代表性建筑是（）",
+      "options": [
+        "万神庙",
+        "帕提农神庙",
+        "金字塔",
+        "米兰教堂"
+      ],
+      "multiple": false,
+      "answers": [
+        2
+      ],
+      "explanation": "真题录入：2026黑龙江艺术概论第6题。答案核对依据：教材常识（古埃及金字塔）",
+      "source": {
+        "document": "2026黑龙江艺术概论真题",
+        "page": 1,
+        "number": 52,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c05-s53",
+      "chapter": 5,
+      "stem": "包豪斯的创始人是（）",
+      "options": [
+        "格罗彼乌斯",
+        "贝聿铭",
+        "赖特",
+        "伍重"
+      ],
+      "multiple": false,
+      "answers": [
+        0
+      ],
+      "explanation": "真题录入：2026黑龙江艺术概论第7题。答案核对依据：识艺现有题（包豪斯创始人格罗皮乌斯）",
+      "source": {
+        "document": "2026黑龙江艺术概论真题",
+        "page": 1,
+        "number": 53,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c05-s54",
+      "chapter": 5,
+      "stem": "我国现存最大、最完整的宫殿式建筑群是（）",
+      "options": [
+        "天坛",
+        "拙政园",
+        "颐和园",
+        "北京故宫"
+      ],
+      "multiple": false,
+      "answers": [
+        3
+      ],
+      "explanation": "真题录入：2026黑龙江艺术概论第8题。答案核对依据：识艺现有题（北京故宫最大最完整宫殿群）",
+      "source": {
+        "document": "2026黑龙江艺术概论真题",
+        "page": 1,
+        "number": 54,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c06-s106",
+      "chapter": 6,
+      "stem": "五代绘画名作《韩熙载夜宴图》的作者是（）",
+      "options": [
+        "顾恺之",
+        "顾闳中",
+        "吴道子",
+        "郑法"
+      ],
+      "multiple": false,
+      "answers": [
+        1
+      ],
+      "explanation": "真题录入：2026黑龙江艺术概论第9题。答案核对依据：识艺现有题（韩熙载夜宴图顾闳中）",
+      "source": {
+        "document": "2026黑龙江艺术概论真题",
+        "page": 1,
+        "number": 106,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c06-s107",
+      "chapter": 6,
+      "stem": "摄影作品《沉思中的周恩来》作者是（）",
+      "options": [
+        "卡希",
+        "乔·洛蒂",
+        "陈复礼",
+        "达盖尔"
+      ],
+      "multiple": false,
+      "answers": [
+        1
+      ],
+      "explanation": "真题录入：2026黑龙江艺术概论第10题。答案核对依据：识艺现有选择c06-s32-1（沉思周恩来乔·洛蒂）",
+      "source": {
+        "document": "2026黑龙江艺术概论真题",
+        "page": 1,
+        "number": 107,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c06-s108",
+      "chapter": 6,
+      "stem": "被称为“天下第一行书”的作品是（）",
+      "options": [
+        "《兰亭集序》",
+        "《祭侄文稿》",
+        "《寒食帖》",
+        "《玄秘塔碑》"
+      ],
+      "multiple": false,
+      "answers": [
+        0
+      ],
+      "explanation": "真题录入：2026黑龙江艺术概论第11题。答案核对依据：识艺现有题（兰亭集序天下第一行书）",
+      "source": {
+        "document": "2026黑龙江艺术概论真题",
+        "page": 1,
+        "number": 108,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c06-s109",
+      "chapter": 6,
+      "stem": "被后代学者称为“文艺复兴时代最完美的代表”的艺术家是（）",
+      "options": [
+        "米开朗基罗",
+        "马萨乔",
+        "达·芬奇",
+        "拉斐尔"
+      ],
+      "multiple": false,
+      "answers": [
+        2
+      ],
+      "explanation": "真题录入：2026黑龙江艺术概论第12题。答案核对依据：识艺现有题（达芬奇文艺复兴最完美代表）",
+      "source": {
+        "document": "2026黑龙江艺术概论真题",
+        "page": 1,
+        "number": 109,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c07-s94",
+      "chapter": 7,
+      "stem": "《命运交响曲》《英雄交响曲》的创作者是（）",
+      "options": [
+        "德沃夏克",
+        "莫扎特",
+        "海顿",
+        "贝多芬"
+      ],
+      "multiple": false,
+      "answers": [
+        3
+      ],
+      "explanation": "真题录入：2026黑龙江艺术概论第13题。答案核对依据：识艺现有题（命运英雄交响曲贝多芬）",
+      "source": {
+        "document": "2026黑龙江艺术概论真题",
+        "page": 2,
+        "number": 94,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c08-s90",
+      "chapter": 8,
+      "stem": "一般认为，有声电影诞生的标志是（）",
+      "options": [
+        "《爵士歌王》",
+        "《难夫难妻》",
+        "《定军山》",
+        "《生死恨》"
+      ],
+      "multiple": false,
+      "answers": [
+        0
+      ],
+      "explanation": "真题录入：2026黑龙江艺术概论第14题。答案核对依据：识艺现有填空c08-f037（爵士歌王1927有声电影标志）",
+      "source": {
+        "document": "2026黑龙江艺术概论真题",
+        "page": 2,
+        "number": 90,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c09-s47",
+      "chapter": 9,
+      "stem": "19 世纪俄国批判现实主义列夫·托尔斯泰的经典小说是（）",
+      "options": [
+        "《罪与罚》",
+        "《战争与和平》",
+        "《醉翁亭记》",
+        "《红与黑》"
+      ],
+      "multiple": false,
+      "answers": [
+        1
+      ],
+      "explanation": "真题录入：2026黑龙江艺术概论第15题。答案核对依据：识艺现有题（战争与和平托尔斯泰）",
+      "source": {
+        "document": "2026黑龙江艺术概论真题",
+        "page": 2,
+        "number": 47,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c08-s91",
+      "chapter": 8,
+      "stem": "以《俄狄浦斯王》为代表的古希腊戏剧属于悲剧类型中的（）",
+      "options": [
+        "命运悲剧",
+        "性格悲剧",
+        "社会悲剧",
+        "理念悲剧"
+      ],
+      "multiple": false,
+      "answers": [
+        0
+      ],
+      "explanation": "真题录入：2026黑龙江艺术概论第16题。答案核对依据：识艺现有填空c08-f047（俄狄浦斯王命运悲剧）",
+      "source": {
+        "document": "2026黑龙江艺术概论真题",
+        "page": 2,
+        "number": 91,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c11-s29",
+      "chapter": 11,
+      "stem": "中华民族在长期艺术实践中形成的一种审美理想境界是（）",
+      "options": [
+        "格调",
+        "意蕴",
+        "意境",
+        "风格"
+      ],
+      "multiple": false,
+      "answers": [
+        2
+      ],
+      "explanation": "真题录入：2026黑龙江艺术概论第17题。答案核对依据：识艺现有选择c11-s03（意境审美理想境界）",
+      "source": {
+        "document": "2026黑龙江艺术概论真题",
+        "page": 2,
+        "number": 29,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c11-s30",
+      "chapter": 11,
+      "stem": "张岱年认为中国古代哲学的最高范畴是（）",
+      "options": [
+        "气",
+        "道",
+        "心",
+        "和"
+      ],
+      "multiple": false,
+      "answers": [
+        1
+      ],
+      "explanation": "真题录入：2026黑龙江艺术概论第18题。答案核对依据：张岱年《中国哲学大纲》（老子道为最高范畴）",
+      "source": {
+        "document": "2026黑龙江艺术概论真题",
+        "page": 2,
+        "number": 30,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c12-s36",
+      "chapter": 12,
+      "stem": "在艺术鉴赏过程中，人脑对已有表象进行加工改造创造新形象的过程是（）",
+      "options": [
+        "注意",
+        "感知",
+        "联想",
+        "想象"
+      ],
+      "multiple": false,
+      "answers": [
+        3
+      ],
+      "explanation": "真题录入：2026黑龙江艺术概论第19题。答案核对依据：识艺现有题（想象加工表象创造新形象）",
+      "source": {
+        "document": "2026黑龙江艺术概论真题",
+        "page": 2,
+        "number": 36,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c06-s110",
+      "chapter": 6,
+      "stem": "属于中华民族特有的传统艺术形式的是（）",
+      "options": [
+        "绘画",
+        "舞蹈",
+        "雕塑",
+        "书法"
+      ],
+      "multiple": false,
+      "answers": [
+        3
+      ],
+      "explanation": "真题录入：2026黑龙江艺术概论第20题。答案核对依据：识艺现有题（书法中华民族特有传统艺术）",
+      "source": {
+        "document": "2026黑龙江艺术概论真题",
+        "page": 2,
+        "number": 110,
+        "kind": "s",
+        "part": null
+      }
+    },
+    {
+      "id": "c03-m14",
+      "chapter": 3,
+      "stem": "艺术教育的主要任务（）",
+      "options": [
+        "普及艺术基本知识",
+        "提高人的艺术修养",
+        "健全审美心理结构",
+        "发挥人的想象力和创造力",
+        "陶冶人的情操，培养完美人格"
+      ],
+      "multiple": true,
+      "answers": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "explanation": "真题录入：2026黑龙江艺术概论第21题。答案核对依据：识艺现有选择c03-m02（艺术教育任务全选）",
+      "source": {
+        "document": "2026黑龙江艺术概论真题",
+        "page": 2,
+        "number": 14,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c05-m25",
+      "chapter": 5,
+      "stem": "以艺术形象的存在方式为依据，艺术可分为（）",
+      "options": [
+        "时间艺术",
+        "听觉艺术",
+        "空间艺术",
+        "时空艺术",
+        "视觉艺术"
+      ],
+      "multiple": true,
+      "answers": [
+        0,
+        2,
+        3
+      ],
+      "explanation": "真题录入：2026黑龙江艺术概论第22题。答案核对依据：识艺现有选择w26-c05-m01（存在方式分时间空间时空）",
+      "source": {
+        "document": "2026黑龙江艺术概论真题",
+        "page": 2,
+        "number": 25,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c07-m30",
+      "chapter": 7,
+      "stem": "表情艺术的审美特征（）",
+      "options": [
+        "造型性与直观性",
+        "抒情性与表现性",
+        "表演性与形象性",
+        "瞬间性与永固性",
+        "节奏性与韵律美"
+      ],
+      "multiple": true,
+      "answers": [
+        1,
+        2,
+        4
+      ],
+      "explanation": "真题录入：2026黑龙江艺术概论第23题。答案核对依据：教材常识（表情艺术抒情表现/表演形象/节奏韵律，造型直观瞬间永固属造型艺术）",
+      "source": {
+        "document": "2026黑龙江艺术概论真题",
+        "page": 2,
+        "number": 30,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c09-m21",
+      "chapter": 9,
+      "stem": "小说不可或缺的基本要素（）",
+      "options": [
+        "人物",
+        "情节",
+        "色彩",
+        "意味",
+        "环境"
+      ],
+      "multiple": true,
+      "answers": [
+        0,
+        1,
+        4
+      ],
+      "explanation": "真题录入：2026黑龙江艺术概论第24题。答案核对依据：识艺现有题（小说人物情节环境三要素）",
+      "source": {
+        "document": "2026黑龙江艺术概论真题",
+        "page": 3,
+        "number": 21,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c06-m61",
+      "chapter": 6,
+      "stem": "西方后印象派画家（）",
+      "options": [
+        "透纳",
+        "梵高",
+        "塞尚",
+        "高更",
+        "伦勃朗"
+      ],
+      "multiple": true,
+      "answers": [
+        1,
+        2,
+        3
+      ],
+      "explanation": "真题录入：2026黑龙江艺术概论第25题。答案核对依据：识艺现有填空c06-f016（后印象梵高塞尚高更）",
+      "source": {
+        "document": "2026黑龙江艺术概论真题",
+        "page": 3,
+        "number": 61,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c08-m38",
+      "chapter": 8,
+      "stem": "按作品样式分类，戏剧可分为（）",
+      "options": [
+        "历史剧",
+        "现代剧",
+        "悲剧",
+        "喜剧",
+        "正剧"
+      ],
+      "multiple": true,
+      "answers": [
+        2,
+        3,
+        4
+      ],
+      "explanation": "真题录入：2026黑龙江艺术概论第27题。答案核对依据：识艺现有选择c08-s05（按样式分悲剧喜剧正剧，历史现代剧属题材）",
+      "source": {
+        "document": "2026黑龙江艺术概论真题",
+        "page": 3,
+        "number": 38,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c09-m22",
+      "chapter": 9,
+      "stem": "下列文学属于散文的有（）",
+      "options": [
+        "《离骚》",
+        "《小石潭记》",
+        "《荷塘月色》",
+        "《红楼梦》",
+        "《雷雨》"
+      ],
+      "multiple": true,
+      "answers": [
+        1,
+        2
+      ],
+      "explanation": "真题录入：2026黑龙江艺术概论第28题。答案核对依据：教材常识（小石潭记荷塘月色属散文，离骚诗歌/红楼梦小说/雷雨戏剧）",
+      "source": {
+        "document": "2026黑龙江艺术概论真题",
+        "page": 3,
+        "number": 22,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c07-m31",
+      "chapter": 7,
+      "stem": "音乐的艺术语言有（）",
+      "options": [
+        "线条",
+        "旋律",
+        "和声",
+        "构图",
+        "节奏"
+      ],
+      "multiple": true,
+      "answers": [
+        1,
+        2,
+        4
+      ],
+      "explanation": "真题录入：2026黑龙江艺术概论第29题。答案核对依据：教材常识（音乐旋律和声节奏，线条构图属绘画）",
+      "source": {
+        "document": "2026黑龙江艺术概论真题",
+        "page": 3,
+        "number": 31,
+        "kind": "m",
+        "part": null
+      }
+    },
+    {
+      "id": "c11-m14",
+      "chapter": 11,
+      "stem": "体现儒家美学观点（）",
+      "options": [
+        "“入世”",
+        "一切法皆由心生",
+        "“遁世”",
+        "修身齐家治国平天下",
+        "“先天下之忧而忧，后天下之乐而乐”"
+      ],
+      "multiple": true,
+      "answers": [
+        0,
+        3,
+        4
+      ],
+      "explanation": "真题录入：2026黑龙江艺术概论第30题。答案核对依据：识艺现有题（儒家入世/修身齐家/先天下忧，B佛家/C遁世不选）",
+      "source": {
+        "document": "2026黑龙江艺术概论真题",
+        "page": 3,
+        "number": 14,
+        "kind": "m",
+        "part": null
+      }
     }
   ],
   "pending": [
