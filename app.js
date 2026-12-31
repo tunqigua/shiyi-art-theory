@@ -17,7 +17,7 @@
   var STORAGE_KEY = "shiyi-art-theory-progress-v1";
   var REVIEW_DAYS = [1, 3, 7, 14, 30, 60, 90];
   var state = loadState();
-  var session = { queue: [], index: 0, answered: false, startedAt: 0, timer: null, mode: "chapter", selected: null, intro: false };
+  var session = { queue: [], index: 0, answered: false, startedAt: 0, timer: null, mode: "chapter", selected: null, intro: false, chapterId: null, chapterKind: null, lastAnswer: null, restoreAnswer: null };
   var lastOptionOrders = {};
   var studyStartedAt = null;
   var calendarMonth = null;
@@ -38,9 +38,11 @@
   function loadState() {
     try {
       var parsed = JSON.parse(localStorage.getItem(STORAGE_KEY));
-      return Object.assign({ attempts: [], questionStats: {}, favorites: [] }, parsed || {});
+      var loaded = Object.assign({ attempts: [], questionStats: {}, favorites: [], chapterSessions: {} }, parsed || {});
+      if (!loaded.chapterSessions || typeof loaded.chapterSessions !== "object" || Array.isArray(loaded.chapterSessions)) loaded.chapterSessions = {};
+      return loaded;
     } catch (error) {
-      return { attempts: [], questionStats: {}, favorites: [] };
+      return { attempts: [], questionStats: {}, favorites: [], chapterSessions: {} };
     }
   }
 
@@ -269,6 +271,91 @@
     return singles.concat(multiples, fills);
   }
 
+  function chapterSessionKey(chapterId, kind) {
+    return chapterId + ":" + kind;
+  }
+
+  function isValidAnswerSelection(question, selected) {
+    if (!question || !Array.isArray(selected) || !selected.length) return false;
+    if (question.type === "fill") {
+      return selected.length === question.answers.length && selected.every(function (value) { return typeof value === "string"; });
+    }
+    return selected.every(function (value) { return Number.isInteger(value) && value >= 0 && value < question.options.length; });
+  }
+
+  function resolveChapterQueue(chapterId, kind, saved) {
+    var current = getChapterQuestions(chapterId, kind);
+    var fresh = { queue: orderQuestions(current), index: 0, answer: null, restored: false };
+    if (!saved || !Array.isArray(saved.ids) || !current.length) return fresh;
+    var questionMap = new Map(current.map(function (q) { return [q.id, q]; }));
+    var seen = {};
+    var ids = [];
+    saved.ids.forEach(function (id) {
+      var canonicalId = duplicateCanonicalId(id);
+      if (!questionMap.has(canonicalId) || seen[canonicalId]) return;
+      seen[canonicalId] = true;
+      ids.push(canonicalId);
+    });
+    if (ids.length !== current.length || current.some(function (q) { return !seen[q.id]; })) return fresh;
+    var index = Math.max(0, Math.min(Number(saved.index) || 0, ids.length - 1));
+    var answerQuestion = questionMap.get(ids[index]);
+    var answer = saved.answer && saved.answer.questionId === ids[index] && isValidAnswerSelection(answerQuestion, saved.answer.selected)
+      ? { questionId: ids[index], selected: saved.answer.selected.slice(), correct: Boolean(saved.answer.correct) }
+      : null;
+    return { queue: ids.map(function (id) { return questionMap.get(id); }), index: index, answer: answer, restored: true };
+  }
+
+  function persistChapterSession() {
+    if (session.mode !== "chapter" || session.chapterId == null || !session.chapterKind) return;
+    var question = session.queue[session.index];
+    if (!question) return;
+    var key = chapterSessionKey(session.chapterId, session.chapterKind);
+    state.chapterSessions = state.chapterSessions || {};
+    state.chapterSessions[key] = {
+      chapterId: session.chapterId,
+      kind: session.chapterKind,
+      ids: session.queue.map(function (q) { return q.id; }),
+      index: session.index,
+      updatedAt: new Date().toISOString(),
+      answer: session.answered && session.lastAnswer ? {
+        questionId: question.id,
+        selected: session.lastAnswer.selected.slice(),
+        correct: session.lastAnswer.correct
+      } : null
+    };
+    saveState();
+  }
+
+  function clearChapterSession(chapterId, kind) {
+    if (chapterId == null || !kind) return;
+    state.chapterSessions = state.chapterSessions || {};
+    delete state.chapterSessions[chapterSessionKey(chapterId, kind)];
+    saveState();
+  }
+
+  function beginChapterQueue(chapterId, kind, queue, index, answer) {
+    session.queue = queue;
+    session.index = index || 0;
+    session.mode = "chapter";
+    session.chapterId = chapterId;
+    session.chapterKind = kind;
+    session.lastAnswer = null;
+    session.restoreAnswer = answer || null;
+    beginQuestion();
+  }
+
+  function restartChapterFromBeginning() {
+    if (session.mode !== "chapter" || session.chapterId == null || !session.chapterKind) return;
+    var questions = getChapterQuestions(session.chapterId, session.chapterKind);
+    if (!questions.length) return showToast("本章暂无题目");
+    var queue = orderQuestions(questions);
+    session.lastAnswer = null;
+    session.restoreAnswer = null;
+    beginChapterQueue(session.chapterId, session.chapterKind, queue, 0, null);
+    persistChapterSession();
+    showToast("已从第一题重新开始，答题记录和错题不会清空");
+  }
+
   function setView(name) {
     if (views.mistakes.classList.contains("is-visible") && name !== "mistakes") mistakeScrollTop = window.scrollY;
     flushStudyTime();
@@ -348,16 +435,51 @@
     });
   }
 
+  var pendingChapterStart = null;
+
   function startChapter(chapterId, kind) {
-    var questions = getChapterQuestions(chapterId, kind || "choice");
+    kind = kind || "choice";
+    var questions = getChapterQuestions(chapterId, kind);
     if (!questions.length) {
       showToast("第" + chapterId + "章等待你提供正式题库");
       return;
     }
-    session.queue = orderQuestions(questions);
-    session.index = 0;
-    session.mode = "chapter";
-    beginQuestion();
+    var saved = (state.chapterSessions || {})[chapterSessionKey(chapterId, kind)];
+    var resolved = resolveChapterQueue(chapterId, kind, saved);
+    if (resolved.restored && saved && resolved.index < resolved.queue.length) {
+      pendingChapterStart = { chapterId: chapterId, kind: kind, resolved: resolved };
+      var chapter = BANK.chapters.find(function (item) { return item.id === chapterId; });
+      var kindName = kind === "fill" ? "填空" : "选择";
+      byId("chapterResumeTitle").textContent = "继续第" + chapterId + "章" + kindName + "练习？";
+      byId("chapterResumeText").textContent = "上次练到第 " + (resolved.index + 1) + " / " + resolved.queue.length + " 题。继续会回到这一题；重新开始会从第 1 题顺序练起，不会清空错题、统计和收藏。";
+      byId("chapterResumeDialog").showModal();
+      return;
+    }
+    beginChapterQueue(chapterId, kind, resolved.queue, 0, null);
+    persistChapterSession();
+  }
+
+  function continuePendingChapter() {
+    if (!pendingChapterStart) return;
+    var pending = pendingChapterStart;
+    pendingChapterStart = null;
+    byId("chapterResumeDialog").close();
+    beginChapterQueue(pending.chapterId, pending.kind, pending.resolved.queue, pending.resolved.index, pending.resolved.answer);
+  }
+
+  function restartPendingChapter() {
+    if (!pendingChapterStart) return;
+    var pending = pendingChapterStart;
+    pendingChapterStart = null;
+    byId("chapterResumeDialog").close();
+    var queue = orderQuestions(getChapterQuestions(pending.chapterId, pending.kind));
+    beginChapterQueue(pending.chapterId, pending.kind, queue, 0, null);
+    persistChapterSession();
+  }
+
+  function cancelPendingChapter() {
+    pendingChapterStart = null;
+    byId("chapterResumeDialog").close();
   }
 
   var mixKind = "fill";
@@ -403,7 +525,12 @@
     }
     session.startedAt = Date.now();
     renderQuestion();
-    startTimer();
+    var restoredAnswer = false;
+    if (session.restoreAnswer && session.restoreAnswer.questionId === question.id) {
+      restoredAnswer = restoreAnsweredState(session.restoreAnswer);
+    }
+    if (!restoredAnswer) startTimer();
+    session.restoreAnswer = null;
     if (enterStage || session.mode === "review") byId("questionText").focus();
   }
 
@@ -428,6 +555,7 @@
     byId("answerPanel").classList.remove("is-wrong");
     byId("nextButton").disabled = true;
     byId("nextButton").innerHTML = session.index === session.queue.length - 1 ? "完成本组" : "下一题";
+    byId("restartChapterButton").hidden = session.mode !== "chapter";
     renderFavorite(question.id);
 
     var options = byId("optionsList");
@@ -493,28 +621,27 @@
     answerQuestion(values);
   }
 
-  function answerQuestion(selectedIndices) {
-    if (session.intro || session.answered) return;
-    if (!selectedIndices.length) return;
-    session.answered = true;
-    session.selected = selectedIndices.slice();
-    if (session.queue[session.index].type !== "fill") session.selected.sort();
-    stopTimer();
-    var question = session.queue[session.index];
+  function gradeCurrentAnswer(question, selected) {
     var expected = question.answers || [question.answer];
-    var correct = question.type === "fill" ? window.SHIYI_FILL_UTILS.grade(question, session.selected).every(Boolean) : JSON.stringify(session.selected) === JSON.stringify(expected.slice().sort());
+    if (question.type === "fill") return window.SHIYI_FILL_UTILS.grade(question, selected).every(Boolean);
+    return JSON.stringify(selected.slice().sort()) === JSON.stringify(expected.slice().sort());
+  }
+
+  function paintAnswerResult(question, selectedIndices, correct) {
+    var expected = question.answers || [question.answer];
     if (question.type === "fill") {
-      var results = window.SHIYI_FILL_UTILS.grade(question, session.selected);
+      var results = window.SHIYI_FILL_UTILS.grade(question, selectedIndices);
       Array.from(byId("optionsList").querySelectorAll("input")).forEach(function (input, i) {
-        input.readOnly = true; input.classList.add(results[i] ? "is-correct" : "is-wrong");
+        input.readOnly = true;
+        input.value = selectedIndices[i] == null ? "" : selectedIndices[i];
+        input.classList.add(results[i] ? "is-correct" : "is-wrong");
         input.setAttribute("aria-invalid", String(!results[i]));
       });
     }
     byId("submitButton").hidden = true;
-    var durationMs = Math.max(300, Date.now() - session.startedAt);
     var buttons = Array.from(document.querySelectorAll(".option-button"));
     buttons.forEach(function (button, displayIndex) {
-      var index = session.optionOrder[displayIndex];
+      var index = session.optionOrder ? session.optionOrder[displayIndex] : Number(button.dataset.optionIndex);
       button.disabled = true;
       button.classList.remove("is-selected");
       if (expected.indexOf(index) !== -1) button.classList.add("is-correct");
@@ -525,9 +652,43 @@
     panel.classList.toggle("is-wrong", !correct);
     byId("answerStatus").textContent = correct ? "✓" : "✕";
     byId("answerStatus").setAttribute("aria-label", correct ? "正确" : "错误");
-    renderExplanation(question, null, session.selected, session.optionOrder);
+    renderExplanation(question, null, selectedIndices, session.optionOrder);
     byId("nextButton").disabled = false;
+  }
+
+  function restoreAnsweredState(snapshot) {
+    var question = session.queue[session.index];
+    if (!question || snapshot.questionId !== question.id) return false;
+    var selected = Array.isArray(snapshot.selected) ? snapshot.selected.slice() : [];
+    if (question.type !== "fill") selected = selected.map(Number).filter(Number.isInteger).sort();
+    if (!isValidAnswerSelection(question, selected)) return false;
+    var correct = typeof snapshot.correct === "boolean" ? snapshot.correct : gradeCurrentAnswer(question, selected);
+    session.answered = true;
+    session.selected = selected;
+    session.lastAnswer = { selected: selected.slice(), correct: correct };
+    stopTimer();
+    paintAnswerResult(question, selected, correct);
+    return true;
+  }
+
+  function answerQuestion(selectedIndices) {
+    if (session.intro || session.answered) return;
+    if (!selectedIndices.length) return;
+    var question = session.queue[session.index];
+    session.answered = true;
+    session.selected = selectedIndices.slice();
+    if (question.type !== "fill") session.selected.sort();
+    stopTimer();
+    var correct = gradeCurrentAnswer(question, session.selected);
+    paintAnswerResult(question, session.selected, correct);
+    var durationMs = Math.max(300, Date.now() - session.startedAt);
+    session.lastAnswer = { selected: session.selected.slice(), correct: correct };
     recordAttempt(question, correct, durationMs, session.selected.slice());
+    if (session.mode === "chapter" && session.index === session.queue.length - 1) {
+      clearChapterSession(session.chapterId, session.chapterKind);
+    } else {
+      persistChapterSession();
+    }
     refreshSummary();
   }
 
@@ -717,13 +878,17 @@
   function nextQuestion() {
     if (session.intro || !session.answered) return;
     if (session.index >= session.queue.length - 1) {
+      if (session.mode === "chapter") clearChapterSession(session.chapterId, session.chapterKind);
       showToast(session.mode === "review" ? "本轮错题已全部答对，下次到期再见" : "本组完成，记录已保存");
       setView(session.mode === "review" ? "mistakes" : "overview");
       refreshAll();
       return;
     }
     session.index += 1;
+    session.lastAnswer = null;
+    session.restoreAnswer = null;
     beginQuestion();
+    persistChapterSession();
   }
 
   function startTimer() {
@@ -1042,6 +1207,11 @@
     byId("nextButton").addEventListener("click", nextQuestion);
     byId("submitButton").addEventListener("click", submitCurrent);
     byId("favoriteButton").addEventListener("click", toggleFavorite);
+    byId("restartChapterButton").addEventListener("click", restartChapterFromBeginning);
+    byId("chapterResumeContinueButton").addEventListener("click", continuePendingChapter);
+    byId("chapterResumeRestartButton").addEventListener("click", restartPendingChapter);
+    byId("chapterResumeCancelButton").addEventListener("click", cancelPendingChapter);
+    byId("chapterResumeDialog").addEventListener("cancel", function (event) { event.preventDefault(); cancelPendingChapter(); });
     document.querySelectorAll("[data-review-kind]").forEach(function (button) {
       button.addEventListener("click", function () { startReview(button.dataset.reviewKind); });
     });

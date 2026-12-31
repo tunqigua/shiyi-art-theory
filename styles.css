@@ -590,3 +590,19 @@ main { margin-left: var(--rail); min-height: 100vh; }
 .custom-mix-fields select { font: inherit; padding: 10px; }
 #mixRangeError { color: var(--red); margin-bottom: 0; }
 @media(max-width:480px) { .custom-mix-fields button { width: 100%; } }
+
+.practice-action-buttons { display: flex; align-items: center; gap: 10px; }
+#restartChapterButton { min-height: 48px; padding: 0 16px; font-size: 16px; }
+#chapterResumeDialog { max-width: 520px; width: calc(100% - 40px); border: 1px solid #000; padding: 28px; border-radius: 4px; background: #fff; color: #000; }
+#chapterResumeDialog::backdrop { background: rgba(0, 0, 0, .45); }
+#chapterResumeDialog h2 { margin: 0 0 12px; }
+#chapterResumeDialog p { margin: 0; line-height: 1.8; }
+.resume-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
+.resume-actions .primary-button, .resume-actions .secondary-button { flex: 1 1 140px; }
+.resume-actions .text-button { flex: 0 0 auto; align-self: center; }
+@media(max-width:680px) {
+  .practice-actions { gap: 12px; }
+  .practice-action-buttons { width: 100%; justify-content: flex-end; }
+  #restartChapterButton { padding: 0 12px; }
+  .resume-actions .primary-button, .resume-actions .secondary-button { flex-basis: 100%; }
+}

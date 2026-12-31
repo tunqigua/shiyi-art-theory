@@ -9,7 +9,7 @@
     <link rel="manifest" href="./manifest.webmanifest" />
     <link rel="icon" type="image/svg+xml" href="./icon.svg" />
     <meta name="apple-mobile-web-app-title" content="识艺" />
-    <link rel="stylesheet" href="./styles.css?v=20261110-custom-mix" />
+    <link rel="stylesheet" href="./styles.css?v=20261231-resume" />
   </head>
   <body>
     <div class="app-shell">
@@ -142,7 +142,10 @@
 
             <div class="practice-actions">
               <span>选择题用数字键 · 填空逐空打字 · Enter 提交 / 下一题</span>
-              <button class="primary-button" id="nextButton" disabled>下一题</button>
+              <div class="practice-action-buttons">
+                <button class="secondary-button" id="restartChapterButton" hidden>重新答题</button>
+                <button class="primary-button" id="nextButton" disabled>下一题</button>
+              </div>
             </div>
           </div>
         </section>
@@ -257,6 +260,15 @@
       <button id="enterStageButton">单选题</button>
     </section>
     <dialog id="mixScope" aria-labelledby="mixScopeTitle"><h2 id="mixScopeTitle">选择混练范围</h2><p>从所选范围随机抽题，本轮不重复。</p><div class="mix-scope-actions"><button data-mix-range="first">1—6章</button><button data-mix-range="last">7—12章</button><button data-mix-range="all">全部章节</button></div><form id="customMixRange"><fieldset><legend>自选章节范围</legend><div class="custom-mix-fields"><label>从 <select id="mixFromChapter" aria-label="起始章节"></select></label><label>到 <select id="mixToChapter" aria-label="结束章节"></select></label><button type="submit" class="primary-button">开始混练</button></div><p id="mixRangeError" role="alert"></p></fieldset></form><button id="closeMixScope" class="text-button">取消</button></dialog>
+    <dialog id="chapterResumeDialog" aria-labelledby="chapterResumeTitle">
+      <h2 id="chapterResumeTitle">继续本章练习？</h2>
+      <p id="chapterResumeText"></p>
+      <div class="resume-actions">
+        <button class="primary-button" id="chapterResumeContinueButton">继续答题</button>
+        <button class="secondary-button" id="chapterResumeRestartButton">重新开始</button>
+        <button class="text-button" id="chapterResumeCancelButton">取消</button>
+      </div>
+    </dialog>
     <div class="toast" id="toast" role="status" aria-live="polite"></div>
     <script src="./questions.js?v=20261231-dedupe"></script>
     <script src="./explanations.js?v=20261109-audit"></script>
@@ -265,7 +277,7 @@
     <script src="./fill-feedback.js?v=20261106-library"></script>
     <script src="./terms-bank.js?v=20261107"></script>
     <script src="./terms.js?v=20261110-custom-mix"></script>
-    <script src="./app.js?v=20261231-dedupe"></script>
+    <script src="./app.js?v=20261231-resume"></script>
   </body>
 </html>
 
