@@ -1,0 +1,2643 @@
+{
+  "version": "2026-12-30-practice-dedupe-v1",
+  "policy": "仅在章节练习、混练、错题和复习队列隐藏同题异版的重复练习项；不删除题库记录、来源、解析、备份和真题元数据。",
+  "totalQuestions": 1736,
+  "groupCount": 63,
+  "hiddenCount": 69,
+  "edgeCount": 73,
+  "groups": [
+    {
+      "groupId": "D001",
+      "bank": "fill",
+      "chapter": 1,
+      "canonicalId": "c01-f019",
+      "hiddenIds": [
+        "c01-f035"
+      ],
+      "allIds": [
+        "c01-f019",
+        "c01-f035"
+      ],
+      "answer": [
+        "张彦远"
+      ],
+      "canonicalStem": "《历代名画记》的作者是唐代的____。",
+      "members": [
+        {
+          "id": "c01-f019",
+          "role": "canonical",
+          "year": 0,
+          "source": "旧题库",
+          "stem": "《历代名画记》的作者是唐代的____。",
+          "answers": [
+            "张彦远"
+          ]
+        },
+        {
+          "id": "c01-f035",
+          "role": "hidden-from-chapter-practice",
+          "year": 2025,
+          "source": "旧题库",
+          "stem": "《历代名画记》的作者是唐代美术理论家____（2025年真题）",
+          "answers": [
+            "张彦远"
+          ]
+        }
+      ]
+    },
+    {
+      "groupId": "D002",
+      "bank": "choice",
+      "chapter": 1,
+      "canonicalId": "c01-m09",
+      "hiddenIds": [
+        "c01-m15",
+        "c01-m10"
+      ],
+      "allIds": [
+        "c01-m09",
+        "c01-m15",
+        "c01-m10"
+      ],
+      "answer": [
+        "主体性",
+        "审美性",
+        "形象性"
+      ],
+      "canonicalStem": "艺术的基本特征是（2014年真题）",
+      "members": [
+        {
+          "id": "c01-m09",
+          "role": "canonical",
+          "year": 2014,
+          "source": "2014黑龙江艺术概论真题",
+          "stem": "艺术的基本特征是（2014年真题）",
+          "answers": [
+            1,
+            3,
+            4
+          ]
+        },
+        {
+          "id": "c01-m15",
+          "role": "hidden-from-chapter-practice",
+          "year": 2025,
+          "source": "2025黑龙江艺术概论真题",
+          "stem": "艺术基本特征包括（ ）（2025年真题）",
+          "answers": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "id": "c01-m10",
+          "role": "hidden-from-chapter-practice",
+          "year": 2017,
+          "source": "2017黑龙江艺术概论真题",
+          "stem": "艺术的基本特征（ ）（2017年真题）",
+          "answers": [
+            0,
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "groupId": "D003",
+      "bank": "choice",
+      "chapter": 1,
+      "canonicalId": "c01-s02",
+      "hiddenIds": [
+        "c01-s31",
+        "c01-s26"
+      ],
+      "allIds": [
+        "c01-s02",
+        "c01-s31",
+        "c01-s26"
+      ],
+      "answer": [
+        "黑格尔"
+      ],
+      "canonicalStem": "“美就是理念的感性显现”，该美学思想的提出者是（ ）。",
+      "members": [
+        {
+          "id": "c01-s02",
+          "role": "canonical",
+          "year": 0,
+          "source": "旧题库",
+          "stem": "“美就是理念的感性显现”，该美学思想的提出者是（ ）。",
+          "answers": [
+            2
+          ]
+        },
+        {
+          "id": "c01-s31",
+          "role": "hidden-from-chapter-practice",
+          "year": 2026,
+          "source": "2026黑龙江艺术概论真题",
+          "stem": "认为“美就是理念的感性显现”的哲学家是（）（2026年真题）",
+          "answers": [
+            1
+          ]
+        },
+        {
+          "id": "c01-s26",
+          "role": "hidden-from-chapter-practice",
+          "year": 2024,
+          "source": "2024黑龙江艺术概论真题",
+          "stem": "以“美是理念的感性显现\"为美学思想核心的哲学家是（ ）（2024年真题）",
+          "answers": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "groupId": "D004",
+      "bank": "choice",
+      "chapter": 1,
+      "canonicalId": "c01-s07",
+      "hiddenIds": [
+        "c01-s23"
+      ],
+      "allIds": [
+        "c01-s07",
+        "c01-s23"
+      ],
+      "answer": [
+        "亚里士多德"
+      ],
+      "canonicalStem": "在人类思想史上第一个以独立体系来阐明美学概念的是（ ）。",
+      "members": [
+        {
+          "id": "c01-s07",
+          "role": "canonical",
+          "year": 0,
+          "source": "旧题库",
+          "stem": "在人类思想史上第一个以独立体系来阐明美学概念的是（ ）。",
+          "answers": [
+            1
+          ]
+        },
+        {
+          "id": "c01-s23",
+          "role": "hidden-from-chapter-practice",
+          "year": 2022,
+          "source": "2022黑龙江艺术概论真题",
+          "stem": "第一个以独立体系阐明美学概念的是古希腊美学家的（ ）（2022年真题）",
+          "answers": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "groupId": "D005",
+      "bank": "fill",
+      "chapter": 2,
+      "canonicalId": "c02-f027",
+      "hiddenIds": [
+        "c02-f006"
+      ],
+      "allIds": [
+        "c02-f027",
+        "c02-f006"
+      ],
+      "answer": [
+        "巫术"
+      ],
+      "canonicalStem": "艺术起源于____的理论，成为西方在艺术起源问题上影响最大的一种理论。",
+      "members": [
+        {
+          "id": "c02-f027",
+          "role": "canonical",
+          "year": 0,
+          "source": "旧题库",
+          "stem": "艺术起源于____的理论，成为西方在艺术起源问题上影响最大的一种理论。",
+          "answers": [
+            "巫术"
+          ]
+        },
+        {
+          "id": "c02-f006",
+          "role": "hidden-from-chapter-practice",
+          "year": 0,
+          "source": "旧题库",
+          "stem": "艺术起源于____的理论，成为西方在艺术起源问题上影响最大的一种理论。",
+          "answers": [
+            "巫术"
+          ]
+        }
+      ]
+    },
+    {
+      "groupId": "D006",
+      "bank": "choice",
+      "chapter": 2,
+      "canonicalId": "w26-c02-m01",
+      "hiddenIds": [
+        "c02-m01"
+      ],
+      "allIds": [
+        "w26-c02-m01",
+        "c02-m01"
+      ],
+      "answer": [
+        "亚里士多德",
+        "德谟克利特",
+        "管子"
+      ],
+      "canonicalStem": "下列主张艺术起源于模仿的有（ ）。",
+      "members": [
+        {
+          "id": "w26-c02-m01",
+          "role": "canonical",
+          "year": 0,
+          "source": "艺术概论第二章周测",
+          "stem": "下列主张艺术起源于模仿的有（ ）。",
+          "answers": [
+            0,
+            1,
+            3
+          ]
+        },
+        {
+          "id": "c02-m01",
+          "role": "hidden-from-chapter-practice",
+          "year": 0,
+          "source": "旧题库",
+          "stem": "下列主张艺术起源于模仿的有（ ）。",
+          "answers": [
+            0,
+            1,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "groupId": "D007",
+      "bank": "choice",
+      "chapter": 2,
+      "canonicalId": "w26-c02-m02",
+      "hiddenIds": [
+        "c02-m03"
+      ],
+      "allIds": [
+        "w26-c02-m02",
+        "c02-m03"
+      ],
+      "answer": [
+        "克罗齐",
+        "托尔斯泰",
+        "科林伍德",
+        "苏珊朗格"
+      ],
+      "canonicalStem": "下列主张艺术起源于表现的有（ ）。",
+      "members": [
+        {
+          "id": "w26-c02-m02",
+          "role": "canonical",
+          "year": 0,
+          "source": "艺术概论第二章周测",
+          "stem": "下列主张艺术起源于表现的有（ ）。",
+          "answers": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "id": "c02-m03",
+          "role": "hidden-from-chapter-practice",
+          "year": 0,
+          "source": "旧题库",
+          "stem": "下列主张艺术起源于表现的有（ ）。",
+          "answers": [
+            0,
+            1,
+            2,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "groupId": "D008",
+      "bank": "fill",
+      "chapter": 3,
+      "canonicalId": "c03-f008",
+      "hiddenIds": [
+        "w26-c03-f07"
+      ],
+      "allIds": [
+        "c03-f008",
+        "w26-c03-f07"
+      ],
+      "answer": [
+        "木兰诗"
+      ],
+      "canonicalStem": "北朝民歌____中“万里赴戎机，关山度若飞”。",
+      "members": [
+        {
+          "id": "c03-f008",
+          "role": "canonical",
+          "year": 0,
+          "source": "旧题库",
+          "stem": "北朝民歌____中“万里赴戎机，关山度若飞”。",
+          "answers": [
+            "木兰诗"
+          ]
+        },
+        {
+          "id": "w26-c03-f07",
+          "role": "hidden-from-chapter-practice",
+          "year": 0,
+          "source": "艺术概论第三章周测",
+          "stem": "“万里赴戎机，关山度若飞”出自（____）。",
+          "answers": [
+            "木兰诗"
+          ]
+        }
+      ]
+    },
+    {
+      "groupId": "D009",
+      "bank": "fill",
+      "chapter": 3,
+      "canonicalId": "c03-f012",
+      "hiddenIds": [
+        "w26-c03-f05"
+      ],
+      "allIds": [
+        "c03-f012",
+        "w26-c03-f05"
+      ],
+      "answer": [
+        "王国维"
+      ],
+      "canonicalStem": "我国近代最早公开将美育与德育、智育相提并论的是清末学者____。",
+      "members": [
+        {
+          "id": "c03-f012",
+          "role": "canonical",
+          "year": 0,
+          "source": "旧题库",
+          "stem": "我国近代最早公开将美育与德育、智育相提并论的是清末学者____。",
+          "answers": [
+            "王国维"
+          ]
+        },
+        {
+          "id": "w26-c03-f05",
+          "role": "hidden-from-chapter-practice",
+          "year": 0,
+          "source": "艺术概论第三章周测",
+          "stem": "我国近代最早将美育与德育、智育相提并论来提倡的是清末学者____。",
+          "answers": [
+            "王国维"
+          ]
+        }
+      ]
+    },
+    {
+      "groupId": "D010",
+      "bank": "fill",
+      "chapter": 3,
+      "canonicalId": "c03-f013",
+      "hiddenIds": [
+        "c03-f033",
+        "c03-f032"
+      ],
+      "allIds": [
+        "c03-f013",
+        "c03-f033",
+        "c03-f032"
+      ],
+      "answer": [
+        "席勒"
+      ],
+      "canonicalStem": "“美育”这个概念，由18世纪德国美学家____正式提出来。",
+      "members": [
+        {
+          "id": "c03-f013",
+          "role": "canonical",
+          "year": 0,
+          "source": "旧题库",
+          "stem": "“美育”这个概念，由18世纪德国美学家____正式提出来。",
+          "answers": [
+            "席勒"
+          ]
+        },
+        {
+          "id": "c03-f033",
+          "role": "hidden-from-chapter-practice",
+          "year": 2026,
+          "source": "旧题库",
+          "stem": "最早提出“美育”概念的是18 世纪德国美学家____。（2026年真题）",
+          "answers": [
+            "席勒"
+          ]
+        },
+        {
+          "id": "c03-f032",
+          "role": "hidden-from-chapter-practice",
+          "year": 2022,
+          "source": "旧题库",
+          "stem": "最早提出“美育\"概念的是德国的____（2022年真题）",
+          "answers": [
+            "席勒"
+          ]
+        }
+      ]
+    },
+    {
+      "groupId": "D011",
+      "bank": "choice",
+      "chapter": 3,
+      "canonicalId": "c03-m05",
+      "hiddenIds": [
+        "c03-m10"
+      ],
+      "allIds": [
+        "c03-m05",
+        "c03-m10"
+      ],
+      "answer": [
+        "净化",
+        "快感",
+        "教育"
+      ],
+      "canonicalStem": "亚里士多德认为，艺术应当具有三种功能，分别是（ ）。",
+      "members": [
+        {
+          "id": "c03-m05",
+          "role": "canonical",
+          "year": 0,
+          "source": "旧题库",
+          "stem": "亚里士多德认为，艺术应当具有三种功能，分别是（ ）。",
+          "answers": [
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "id": "c03-m10",
+          "role": "hidden-from-chapter-practice",
+          "year": 2020,
+          "source": "2020黑龙江艺术概论真题",
+          "stem": "亚里士多德认为艺术应具有的功能包括（ ）（2020年真题）",
+          "answers": [
+            1,
+            2,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "groupId": "D012",
+      "bank": "choice",
+      "chapter": 3,
+      "canonicalId": "c03-m06",
+      "hiddenIds": [
+        "c03-m11"
+      ],
+      "allIds": [
+        "c03-m06",
+        "c03-m11"
+      ],
+      "answer": [
+        "以情感人",
+        "寓教于乐",
+        "潜移默化"
+      ],
+      "canonicalStem": "下列属于艺术的审美教育作用的特点的有（ ）。",
+      "members": [
+        {
+          "id": "c03-m06",
+          "role": "canonical",
+          "year": 0,
+          "source": "旧题库",
+          "stem": "下列属于艺术的审美教育作用的特点的有（ ）。",
+          "answers": [
+            0,
+            2,
+            4
+          ]
+        },
+        {
+          "id": "c03-m11",
+          "role": "hidden-from-chapter-practice",
+          "year": 2020,
+          "source": "2020黑龙江艺术概论真题",
+          "stem": "艺术审美教育作用的特点包括（ ）（2020年真题）",
+          "answers": [
+            0,
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "groupId": "D013",
+      "bank": "fill",
+      "chapter": 4,
+      "canonicalId": "c04-f031",
+      "hiddenIds": [
+        "w26-c04-f01"
+      ],
+      "allIds": [
+        "c04-f031",
+        "w26-c04-f01"
+      ],
+      "answer": [
+        "拉斐尔"
+      ],
+      "canonicalStem": "祭坛画《西斯廷圣母》的作者是____。",
+      "members": [
+        {
+          "id": "c04-f031",
+          "role": "canonical",
+          "year": 0,
+          "source": "旧题库",
+          "stem": "祭坛画《西斯廷圣母》的作者是____。",
+          "answers": [
+            "拉斐尔"
+          ]
+        },
+        {
+          "id": "w26-c04-f01",
+          "role": "hidden-from-chapter-practice",
+          "year": 0,
+          "source": "金航艺术概论第四章综合测试",
+          "stem": "祭坛画《西斯廷圣母》的作者为____。",
+          "answers": [
+            "拉斐尔"
+          ]
+        }
+      ]
+    },
+    {
+      "groupId": "D014",
+      "bank": "choice",
+      "chapter": 4,
+      "canonicalId": "c04-m04",
+      "hiddenIds": [
+        "w26-c04-m03"
+      ],
+      "allIds": [
+        "c04-m04",
+        "w26-c04-m03"
+      ],
+      "answer": [
+        "哲学",
+        "宗教",
+        "艺术"
+      ],
+      "canonicalStem": "在黑格尔的客观唯心主义体系里，人类认识绝对真理的方式包括（ ）。",
+      "members": [
+        {
+          "id": "c04-m04",
+          "role": "canonical",
+          "year": 0,
+          "source": "旧题库",
+          "stem": "在黑格尔的客观唯心主义体系里，人类认识绝对真理的方式包括（ ）。",
+          "answers": [
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "id": "w26-c04-m03",
+          "role": "hidden-from-chapter-practice",
+          "year": 0,
+          "source": "金航艺术概论第四章综合测试",
+          "stem": "在黑格尔的客观唯心主义体系里，人类认识绝对真理的方式包括（ ）。",
+          "answers": [
+            1,
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "groupId": "D015",
+      "bank": "choice",
+      "chapter": 4,
+      "canonicalId": "c04-s29",
+      "hiddenIds": [
+        "c04-s25"
+      ],
+      "allIds": [
+        "c04-s29",
+        "c04-s25"
+      ],
+      "answer": [
+        "威廉·詹姆斯"
+      ],
+      "canonicalStem": "最早提出“意识流\"这一概念的人是（ ）（2023年真题）",
+      "members": [
+        {
+          "id": "c04-s29",
+          "role": "canonical",
+          "year": 2023,
+          "source": "2023黑龙江艺术概论真题",
+          "stem": "最早提出“意识流\"这一概念的人是（ ）（2023年真题）",
+          "answers": [
+            0
+          ]
+        },
+        {
+          "id": "c04-s25",
+          "role": "hidden-from-chapter-practice",
+          "year": 2017,
+          "source": "2017黑龙江艺术概论真题",
+          "stem": "最早提出“意识流\"这一概念的人是（ ）（2017年真题）",
+          "answers": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "groupId": "D016",
+      "bank": "choice",
+      "chapter": 4,
+      "canonicalId": "w26-c04-s01",
+      "hiddenIds": [
+        "c04-s02"
+      ],
+      "allIds": [
+        "w26-c04-s01",
+        "c04-s02"
+      ],
+      "answer": [
+        "儒家"
+      ],
+      "canonicalStem": "杜甫的审美理想，深受（ ）家美学的影响。",
+      "members": [
+        {
+          "id": "w26-c04-s01",
+          "role": "canonical",
+          "year": 0,
+          "source": "金航艺术概论第四章综合测试",
+          "stem": "杜甫的审美理想，深受（ ）家美学的影响。",
+          "answers": [
+            0
+          ]
+        },
+        {
+          "id": "c04-s02",
+          "role": "hidden-from-chapter-practice",
+          "year": 0,
+          "source": "旧题库",
+          "stem": "杜甫的美学理想，深受（ ）家美学的影响。",
+          "answers": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "groupId": "D017",
+      "bank": "fill",
+      "chapter": 5,
+      "canonicalId": "c05-f030",
+      "hiddenIds": [
+        "w26-c05-f02"
+      ],
+      "allIds": [
+        "c05-f030",
+        "w26-c05-f02"
+      ],
+      "answer": [
+        "诗情画意"
+      ],
+      "canonicalStem": "中国古典园林最突出的特点，是追求一种____的审美境界。",
+      "members": [
+        {
+          "id": "c05-f030",
+          "role": "canonical",
+          "year": 0,
+          "source": "旧题库",
+          "stem": "中国古典园林最突出的特点，是追求一种____的审美境界。",
+          "answers": [
+            "诗情画意"
+          ]
+        },
+        {
+          "id": "w26-c05-f02",
+          "role": "hidden-from-chapter-practice",
+          "year": 0,
+          "source": "艺术概论第五章综合测试",
+          "stem": "总的来看，中国古典园林最突出的特点是追求一种____的审美境界。",
+          "answers": [
+            "诗情画意"
+          ]
+        }
+      ]
+    },
+    {
+      "groupId": "D018",
+      "bank": "fill",
+      "chapter": 5,
+      "canonicalId": "c05-f034",
+      "hiddenIds": [
+        "w26-c05-f04"
+      ],
+      "allIds": [
+        "c05-f034",
+        "w26-c05-f04"
+      ],
+      "answer": [
+        "考工记"
+      ],
+      "canonicalStem": "我国先秦古籍____，强调制作工艺品必须“材美工巧”，认为只有优质的材料结合精湛的工艺，才能创造出美的工艺品。",
+      "members": [
+        {
+          "id": "c05-f034",
+          "role": "canonical",
+          "year": 0,
+          "source": "旧题库",
+          "stem": "我国先秦古籍____，强调制作工艺品必须“材美工巧”，认为只有优质的材料结合精湛的工艺，才能创造出美的工艺品。",
+          "answers": [
+            "考工记"
+          ]
+        },
+        {
+          "id": "w26-c05-f04",
+          "role": "hidden-from-chapter-practice",
+          "year": 0,
+          "source": "艺术概论第五章综合测试",
+          "stem": "我国先秦古籍中科学文献____，就强调制作工艺品必须“材美工巧”。",
+          "answers": [
+            "考工记"
+          ]
+        }
+      ]
+    },
+    {
+      "groupId": "D019",
+      "bank": "fill",
+      "chapter": 5,
+      "canonicalId": "c05-f053",
+      "hiddenIds": [
+        "c05-f050"
+      ],
+      "allIds": [
+        "c05-f053",
+        "c05-f050"
+      ],
+      "answer": [
+        "美观"
+      ],
+      "canonicalStem": "现代建筑遵循三个原则实用、坚固和____。（2021年真题）",
+      "members": [
+        {
+          "id": "c05-f053",
+          "role": "canonical",
+          "year": 2021,
+          "source": "旧题库",
+          "stem": "现代建筑遵循三个原则实用、坚固和____。（2021年真题）",
+          "answers": [
+            "美观"
+          ]
+        },
+        {
+          "id": "c05-f050",
+          "role": "hidden-from-chapter-practice",
+          "year": 2018,
+          "source": "旧题库",
+          "stem": "建筑的三个基本原则为实用、坚固和____（2018年真题）",
+          "answers": [
+            "美观"
+          ]
+        }
+      ]
+    },
+    {
+      "groupId": "D020",
+      "bank": "choice",
+      "chapter": 5,
+      "canonicalId": "w26-c05-m01",
+      "hiddenIds": [
+        "c05-m25"
+      ],
+      "allIds": [
+        "w26-c05-m01",
+        "c05-m25"
+      ],
+      "answer": [
+        "时空艺术",
+        "时间艺术",
+        "空间艺术"
+      ],
+      "canonicalStem": "以艺术形象的存在方式分类（ ）。",
+      "members": [
+        {
+          "id": "w26-c05-m01",
+          "role": "canonical",
+          "year": 0,
+          "source": "艺术概论第五章综合测试",
+          "stem": "以艺术形象的存在方式分类（ ）。",
+          "answers": [
+            0,
+            2,
+            3
+          ]
+        },
+        {
+          "id": "c05-m25",
+          "role": "hidden-from-chapter-practice",
+          "year": 2026,
+          "source": "2026黑龙江艺术概论真题",
+          "stem": "以艺术形象的存在方式为依据，艺术可分为（）（2026年真题）",
+          "answers": [
+            0,
+            2,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "groupId": "D021",
+      "bank": "choice",
+      "chapter": 5,
+      "canonicalId": "w26-c05-s02",
+      "hiddenIds": [
+        "c05-s04"
+      ],
+      "allIds": [
+        "w26-c05-s02",
+        "c05-s04"
+      ],
+      "answer": [
+        "建筑"
+      ],
+      "canonicalStem": "（ ）在拉丁文原意是“巨大的工艺”。",
+      "members": [
+        {
+          "id": "w26-c05-s02",
+          "role": "canonical",
+          "year": 0,
+          "source": "艺术概论第五章综合测试",
+          "stem": "（ ）在拉丁文原意是“巨大的工艺”。",
+          "answers": [
+            2
+          ]
+        },
+        {
+          "id": "c05-s04",
+          "role": "hidden-from-chapter-practice",
+          "year": 0,
+          "source": "旧题库",
+          "stem": "拉丁文“巨大的工艺”指的是（ ）。",
+          "answers": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "groupId": "D022",
+      "bank": "fill",
+      "chapter": 6,
+      "canonicalId": "c06-f030",
+      "hiddenIds": [
+        "c06-f110"
+      ],
+      "allIds": [
+        "c06-f030",
+        "c06-f110"
+      ],
+      "answer": [
+        "造型性"
+      ],
+      "canonicalStem": "造型艺术最基本的特征就是____。",
+      "members": [
+        {
+          "id": "c06-f030",
+          "role": "canonical",
+          "year": 0,
+          "source": "旧题库",
+          "stem": "造型艺术最基本的特征就是____。",
+          "answers": [
+            "造型性"
+          ]
+        },
+        {
+          "id": "c06-f110",
+          "role": "hidden-from-chapter-practice",
+          "year": 2022,
+          "source": "旧题库",
+          "stem": "造型艺术的基本特征是____（2022年真题）",
+          "answers": [
+            "造型性"
+          ]
+        }
+      ]
+    },
+    {
+      "groupId": "D023",
+      "bank": "fill",
+      "chapter": 6,
+      "canonicalId": "c06-f060",
+      "hiddenIds": [
+        "w26-c06-f06"
+      ],
+      "allIds": [
+        "c06-f060",
+        "w26-c06-f06"
+      ],
+      "answer": [
+        "卡希"
+      ],
+      "canonicalStem": "《二次大战时的邱吉尔》，加拿大摄影大师____最著名的摄影作品，拍摄于1941年12月30日。",
+      "members": [
+        {
+          "id": "c06-f060",
+          "role": "canonical",
+          "year": 0,
+          "source": "旧题库",
+          "stem": "《二次大战时的邱吉尔》，加拿大摄影大师____最著名的摄影作品，拍摄于1941年12月30日。",
+          "answers": [
+            "卡希"
+          ]
+        },
+        {
+          "id": "w26-c06-f06",
+          "role": "hidden-from-chapter-practice",
+          "year": 0,
+          "source": "艺术概论第六章综合测试",
+          "stem": "《二次大战时的邱吉尔》是加拿大摄影师____最著名的摄影作品，拍摄于1941年12月30日。",
+          "answers": [
+            "卡希"
+          ]
+        }
+      ]
+    },
+    {
+      "groupId": "D024",
+      "bank": "fill",
+      "chapter": 6,
+      "canonicalId": "c06-f064",
+      "hiddenIds": [
+        "w26-c06-f16"
+      ],
+      "allIds": [
+        "c06-f064",
+        "w26-c06-f16"
+      ],
+      "answer": [
+        "张璪"
+      ],
+      "canonicalStem": "唐代画家____精练而深刻地概括了绘画创作中的主客体关系，就是“外师造化，中得心源”。",
+      "members": [
+        {
+          "id": "c06-f064",
+          "role": "canonical",
+          "year": 0,
+          "source": "旧题库",
+          "stem": "唐代画家____精练而深刻地概括了绘画创作中的主客体关系，就是“外师造化，中得心源”。",
+          "answers": [
+            "张璪"
+          ]
+        },
+        {
+          "id": "w26-c06-f16",
+          "role": "hidden-from-chapter-practice",
+          "year": 0,
+          "source": "艺术概论第六章综合测试",
+          "stem": "唐代画家____精准概括绘画创作的主客体关系，就是“外师造化，中得心源”。",
+          "answers": [
+            "张璪"
+          ]
+        }
+      ]
+    },
+    {
+      "groupId": "D025",
+      "bank": "choice",
+      "chapter": 6,
+      "canonicalId": "c06-m08",
+      "hiddenIds": [
+        "c06-m53"
+      ],
+      "allIds": [
+        "c06-m08",
+        "c06-m53"
+      ],
+      "answer": [
+        "仇英",
+        "唐寅",
+        "文徵明",
+        "沈周"
+      ],
+      "canonicalStem": "下列属于明代四大家的是（ ）。",
+      "members": [
+        {
+          "id": "c06-m08",
+          "role": "canonical",
+          "year": 0,
+          "source": "旧题库",
+          "stem": "下列属于明代四大家的是（ ）。",
+          "answers": [
+            0,
+            1,
+            2,
+            4
+          ]
+        },
+        {
+          "id": "c06-m53",
+          "role": "hidden-from-chapter-practice",
+          "year": 2022,
+          "source": "2022黑龙江艺术概论真题",
+          "stem": "下列属于“吴门四家\"的是（ ）（2022年真题）",
+          "answers": [
+            1,
+            2,
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "groupId": "D026",
+      "bank": "choice",
+      "chapter": 6,
+      "canonicalId": "c06-s55",
+      "hiddenIds": [
+        "c06-s103"
+      ],
+      "allIds": [
+        "c06-s55",
+        "c06-s103"
+      ],
+      "answer": [
+        "张璪"
+      ],
+      "canonicalStem": "提出“外师造化，中得心源”的画家是（ ）。",
+      "members": [
+        {
+          "id": "c06-s55",
+          "role": "canonical",
+          "year": 0,
+          "source": "旧题库",
+          "stem": "提出“外师造化，中得心源”的画家是（ ）。",
+          "answers": [
+            1
+          ]
+        },
+        {
+          "id": "c06-s103",
+          "role": "hidden-from-chapter-practice",
+          "year": 2024,
+          "source": "2024黑龙江艺术概论真题",
+          "stem": "提出了“外师造化，中得心源\"的创作理论的画家是（ ）（2024年真题）",
+          "answers": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "groupId": "D027",
+      "bank": "choice",
+      "chapter": 6,
+      "canonicalId": "c06-s60",
+      "hiddenIds": [
+        "c06-s72",
+        "c06-s106"
+      ],
+      "allIds": [
+        "c06-s60",
+        "c06-s72",
+        "c06-s106"
+      ],
+      "answer": [
+        "顾闳中"
+      ],
+      "canonicalStem": "《韩熙载夜宴图》的作者是五代画家（2014年真题）",
+      "members": [
+        {
+          "id": "c06-s60",
+          "role": "canonical",
+          "year": 2014,
+          "source": "2014黑龙江艺术概论真题",
+          "stem": "《韩熙载夜宴图》的作者是五代画家（2014年真题）",
+          "answers": [
+            2
+          ]
+        },
+        {
+          "id": "c06-s72",
+          "role": "hidden-from-chapter-practice",
+          "year": 2018,
+          "source": "2018黑龙江艺术概论真题",
+          "stem": "《韩熙载夜宴图》的作者是五代南唐画家（ ）（2018年真题）",
+          "answers": [
+            3
+          ]
+        },
+        {
+          "id": "c06-s106",
+          "role": "hidden-from-chapter-practice",
+          "year": 2026,
+          "source": "2026黑龙江艺术概论真题",
+          "stem": "五代绘画名作《韩熙载夜宴图》的作者是（）（2026年真题）",
+          "answers": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "groupId": "D028",
+      "bank": "choice",
+      "chapter": 6,
+      "canonicalId": "c06-s65",
+      "hiddenIds": [
+        "c06-s74"
+      ],
+      "allIds": [
+        "c06-s65",
+        "c06-s74"
+      ],
+      "answer": [
+        "罗丹"
+      ],
+      "canonicalStem": "举世闻名的雕塑作品《思想者》的创作者是法国著名雕塑家（2016年真题）",
+      "members": [
+        {
+          "id": "c06-s65",
+          "role": "canonical",
+          "year": 2016,
+          "source": "2016黑龙江艺术概论真题",
+          "stem": "举世闻名的雕塑作品《思想者》的创作者是法国著名雕塑家（2016年真题）",
+          "answers": [
+            1
+          ]
+        },
+        {
+          "id": "c06-s74",
+          "role": "hidden-from-chapter-practice",
+          "year": 2019,
+          "source": "2019黑龙江艺术概论真题",
+          "stem": "雕塑《思想者》的作者是（2019年真题）",
+          "answers": [
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "groupId": "D029",
+      "bank": "choice",
+      "chapter": 6,
+      "canonicalId": "c06-s87",
+      "hiddenIds": [
+        "c06-s76",
+        "c06-s63"
+      ],
+      "allIds": [
+        "c06-s87",
+        "c06-s76",
+        "c06-s63"
+      ],
+      "answer": [
+        "张择端"
+      ],
+      "canonicalStem": "巨型长卷风俗画《清明上河图》的作者是（ ）（2022年真题）",
+      "members": [
+        {
+          "id": "c06-s87",
+          "role": "canonical",
+          "year": 2022,
+          "source": "2022黑龙江艺术概论真题",
+          "stem": "巨型长卷风俗画《清明上河图》的作者是（ ）（2022年真题）",
+          "answers": [
+            1
+          ]
+        },
+        {
+          "id": "c06-s76",
+          "role": "hidden-from-chapter-practice",
+          "year": 2019,
+          "source": "2019黑龙江艺术概论真题",
+          "stem": "《清明上河图》的作者是（2019年真题）",
+          "answers": [
+            0
+          ]
+        },
+        {
+          "id": "c06-s63",
+          "role": "hidden-from-chapter-practice",
+          "year": 2015,
+          "source": "2015黑龙江艺术概论真题",
+          "stem": "《清明上河图》的作者是北宋画家（ ）（2015年真题）",
+          "answers": [
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "groupId": "D030",
+      "bank": "choice",
+      "chapter": 6,
+      "canonicalId": "c06-s93",
+      "hiddenIds": [
+        "c06-s64",
+        "c06-s108"
+      ],
+      "allIds": [
+        "c06-s93",
+        "c06-s64",
+        "c06-s108"
+      ],
+      "answer": [
+        "兰亭集序"
+      ],
+      "canonicalStem": "享有天下第一行书的作品有（ ）（2022年真题）",
+      "members": [
+        {
+          "id": "c06-s93",
+          "role": "canonical",
+          "year": 2022,
+          "source": "2022黑龙江艺术概论真题",
+          "stem": "享有天下第一行书的作品有（ ）（2022年真题）",
+          "answers": [
+            1
+          ]
+        },
+        {
+          "id": "c06-s64",
+          "role": "hidden-from-chapter-practice",
+          "year": 2016,
+          "source": "2016黑龙江艺术概论真题",
+          "stem": "享有“天下第一行书\"盛誉的书法作品是（2016年真题）",
+          "answers": [
+            3
+          ]
+        },
+        {
+          "id": "c06-s108",
+          "role": "hidden-from-chapter-practice",
+          "year": 2026,
+          "source": "2026黑龙江艺术概论真题",
+          "stem": "被称为“天下第一行书”的作品是（）（2026年真题）",
+          "answers": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "groupId": "D031",
+      "bank": "fill",
+      "chapter": 6,
+      "canonicalId": "w26-c06-f04",
+      "hiddenIds": [
+        "c06-f106"
+      ],
+      "allIds": [
+        "w26-c06-f04",
+        "c06-f106"
+      ],
+      "answer": [
+        "乔托"
+      ],
+      "canonicalStem": "著名画家、雕塑家____被认为是欧洲绘画之父和现实主义画派的鼻祖。",
+      "members": [
+        {
+          "id": "w26-c06-f04",
+          "role": "canonical",
+          "year": 0,
+          "source": "艺术概论第六章综合测试",
+          "stem": "著名画家、雕塑家____被认为是欧洲绘画之父和现实主义画派的鼻祖。",
+          "answers": [
+            "乔托"
+          ]
+        },
+        {
+          "id": "c06-f106",
+          "role": "hidden-from-chapter-practice",
+          "year": 2018,
+          "source": "旧题库",
+          "stem": "被认为是欧洲绘画之父和现实主义绘画鼻祖的是意大利画家____（2018年真题）",
+          "answers": [
+            "乔托"
+          ]
+        }
+      ]
+    },
+    {
+      "groupId": "D032",
+      "bank": "fill",
+      "chapter": 6,
+      "canonicalId": "w26-c06-f15",
+      "hiddenIds": [
+        "c06-f092"
+      ],
+      "allIds": [
+        "w26-c06-f15",
+        "c06-f092"
+      ],
+      "answer": [
+        "柳公权"
+      ],
+      "canonicalStem": "“颜筋柳骨”，就是对唐代著名书法家颜真卿和____书法作品不同风格的评价。",
+      "members": [
+        {
+          "id": "w26-c06-f15",
+          "role": "canonical",
+          "year": 0,
+          "source": "艺术概论第六章综合测试",
+          "stem": "“颜筋柳骨”，就是对唐代著名书法家颜真卿和____书法作品不同风格的评价。",
+          "answers": [
+            "柳公权"
+          ]
+        },
+        {
+          "id": "c06-f092",
+          "role": "hidden-from-chapter-practice",
+          "year": 0,
+          "source": "旧题库",
+          "stem": "“颜筋柳骨”指唐代书法家颜真卿和____。",
+          "answers": [
+            "柳公权"
+          ]
+        }
+      ]
+    },
+    {
+      "groupId": "D033",
+      "bank": "choice",
+      "chapter": 6,
+      "canonicalId": "w26-c06-m13",
+      "hiddenIds": [
+        "c06-m54"
+      ],
+      "allIds": [
+        "w26-c06-m13",
+        "c06-m54"
+      ],
+      "answer": [
+        "持兽角杯的女巫",
+        "维伦多夫的维纳斯"
+      ],
+      "canonicalStem": "下列选项中属于史前时代的雕塑作品的（ ）",
+      "members": [
+        {
+          "id": "w26-c06-m13",
+          "role": "canonical",
+          "year": 0,
+          "source": "艺术概论第六章综合测试",
+          "stem": "下列选项中属于史前时代的雕塑作品的（ ）",
+          "answers": [
+            1,
+            2
+          ]
+        },
+        {
+          "id": "c06-m54",
+          "role": "hidden-from-chapter-practice",
+          "year": 2023,
+          "source": "2023黑龙江艺术概论真题",
+          "stem": "下列属于史前时代的雕刻作品是（ ）（2023年真题）",
+          "answers": [
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "groupId": "D034",
+      "bank": "choice",
+      "chapter": 6,
+      "canonicalId": "w26-c06-s07",
+      "hiddenIds": [
+        "c06-s20"
+      ],
+      "allIds": [
+        "w26-c06-s07",
+        "c06-s20"
+      ],
+      "answer": [
+        "夏尔丹"
+      ],
+      "canonicalStem": "《饭前祈祷》法国的（ ）的绘画作品。",
+      "members": [
+        {
+          "id": "w26-c06-s07",
+          "role": "canonical",
+          "year": 0,
+          "source": "艺术概论第六章综合测试",
+          "stem": "《饭前祈祷》法国的（ ）的绘画作品。",
+          "answers": [
+            2
+          ]
+        },
+        {
+          "id": "c06-s20",
+          "role": "hidden-from-chapter-practice",
+          "year": 0,
+          "source": "旧题库",
+          "stem": "《饭前祈祷》的作者是（ ）。",
+          "answers": [
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "groupId": "D035",
+      "bank": "choice",
+      "chapter": 6,
+      "canonicalId": "w26-c06-s10",
+      "hiddenIds": [
+        "c06-s07"
+      ],
+      "allIds": [
+        "w26-c06-s10",
+        "c06-s07"
+      ],
+      "answer": [
+        "分段式空间"
+      ],
+      "canonicalStem": "《清明上河图》属于中国画营造空间的（ ）",
+      "members": [
+        {
+          "id": "w26-c06-s10",
+          "role": "canonical",
+          "year": 0,
+          "source": "艺术概论第六章综合测试",
+          "stem": "《清明上河图》属于中国画营造空间的（ ）",
+          "answers": [
+            3
+          ]
+        },
+        {
+          "id": "c06-s07",
+          "role": "hidden-from-chapter-practice",
+          "year": 0,
+          "source": "旧题库",
+          "stem": "《韩熙载夜宴图》、《清明上河图》属于中国画营造空间中的（ ）。",
+          "answers": [
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "groupId": "D036",
+      "bank": "choice",
+      "chapter": 6,
+      "canonicalId": "w26-c06-s15",
+      "hiddenIds": [
+        "c06-s97"
+      ],
+      "allIds": [
+        "w26-c06-s15",
+        "c06-s97"
+      ],
+      "answer": [
+        "米隆"
+      ],
+      "canonicalStem": "《掷铁饼者》是（ ）的雕塑作品。",
+      "members": [
+        {
+          "id": "w26-c06-s15",
+          "role": "canonical",
+          "year": 0,
+          "source": "艺术概论第六章综合测试",
+          "stem": "《掷铁饼者》是（ ）的雕塑作品。",
+          "answers": [
+            0
+          ]
+        },
+        {
+          "id": "c06-s97",
+          "role": "hidden-from-chapter-practice",
+          "year": 2023,
+          "source": "2023黑龙江艺术概论真题",
+          "stem": "《掷铁饼者》的作者是雕家（ ）（2023年真题）",
+          "answers": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "groupId": "D037",
+      "bank": "choice",
+      "chapter": 6,
+      "canonicalId": "w26-c06-s20",
+      "hiddenIds": [
+        "c06-s34"
+      ],
+      "allIds": [
+        "w26-c06-s20",
+        "c06-s34"
+      ],
+      "answer": [
+        "英国"
+      ],
+      "canonicalStem": "绘画主义摄影起源（ ）",
+      "members": [
+        {
+          "id": "w26-c06-s20",
+          "role": "canonical",
+          "year": 0,
+          "source": "艺术概论第六章综合测试",
+          "stem": "绘画主义摄影起源（ ）",
+          "answers": [
+            1
+          ]
+        },
+        {
+          "id": "c06-s34",
+          "role": "hidden-from-chapter-practice",
+          "year": 0,
+          "source": "旧题库",
+          "stem": "绘画主义摄影，起源于（ ）。",
+          "answers": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "groupId": "D038",
+      "bank": "choice",
+      "chapter": 6,
+      "canonicalId": "w26-c06-s21",
+      "hiddenIds": [
+        "c06-s68"
+      ],
+      "allIds": [
+        "w26-c06-s21",
+        "c06-s68"
+      ],
+      "answer": [
+        "颜真卿"
+      ],
+      "canonicalStem": "（ ）的行书《祭侄文稿》，是他为追祭以身殉国的侄子所写的一篇祭文。",
+      "members": [
+        {
+          "id": "w26-c06-s21",
+          "role": "canonical",
+          "year": 0,
+          "source": "艺术概论第六章综合测试",
+          "stem": "（ ）的行书《祭侄文稿》，是他为追祭以身殉国的侄子所写的一篇祭文。",
+          "answers": [
+            1
+          ]
+        },
+        {
+          "id": "c06-s68",
+          "role": "hidden-from-chapter-practice",
+          "year": 2017,
+          "source": "2017黑龙江艺术概论真题",
+          "stem": "写出《祭侄文稿》追祭以身殉国的侄子的唐代书法家是（ ）（2017年真题）",
+          "answers": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "groupId": "D039",
+      "bank": "choice",
+      "chapter": 6,
+      "canonicalId": "w26-c06-s22",
+      "hiddenIds": [
+        "c06-s04"
+      ],
+      "allIds": [
+        "w26-c06-s22",
+        "c06-s04"
+      ],
+      "answer": [
+        "造型性"
+      ],
+      "canonicalStem": "造型艺术最基本的特征就是（ ）",
+      "members": [
+        {
+          "id": "w26-c06-s22",
+          "role": "canonical",
+          "year": 0,
+          "source": "艺术概论第六章综合测试",
+          "stem": "造型艺术最基本的特征就是（ ）",
+          "answers": [
+            1
+          ]
+        },
+        {
+          "id": "c06-s04",
+          "role": "hidden-from-chapter-practice",
+          "year": 0,
+          "source": "旧题库",
+          "stem": "造型艺术的基本特征是（ ）。",
+          "answers": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "groupId": "D040",
+      "bank": "fill",
+      "chapter": 7,
+      "canonicalId": "c07-f016",
+      "hiddenIds": [
+        "c07-f061"
+      ],
+      "allIds": [
+        "c07-f016",
+        "c07-f061"
+      ],
+      "answer": [
+        "邓肯"
+      ],
+      "canonicalStem": "____被称为“现代舞蹈之母”。",
+      "members": [
+        {
+          "id": "c07-f016",
+          "role": "canonical",
+          "year": 0,
+          "source": "旧题库",
+          "stem": "____被称为“现代舞蹈之母”。",
+          "answers": [
+            "邓肯"
+          ]
+        },
+        {
+          "id": "c07-f061",
+          "role": "hidden-from-chapter-practice",
+          "year": 2016,
+          "source": "旧题库",
+          "stem": "被称为“现代舞蹈之母\"的是美国著名舞蹈家____（2016年真题）",
+          "answers": [
+            "邓肯"
+          ]
+        }
+      ]
+    },
+    {
+      "groupId": "D041",
+      "bank": "fill",
+      "chapter": 7,
+      "canonicalId": "c07-f065",
+      "hiddenIds": [
+        "c07-f059"
+      ],
+      "allIds": [
+        "c07-f065",
+        "c07-f059"
+      ],
+      "answer": [
+        "贝多芬"
+      ],
+      "canonicalStem": "维也纳古典乐派的集大成者____被人尊称为“乐圣\"。（2023年真题）",
+      "members": [
+        {
+          "id": "c07-f065",
+          "role": "canonical",
+          "year": 2023,
+          "source": "旧题库",
+          "stem": "维也纳古典乐派的集大成者____被人尊称为“乐圣\"。（2023年真题）",
+          "answers": [
+            "贝多芬"
+          ]
+        },
+        {
+          "id": "c07-f059",
+          "role": "hidden-from-chapter-practice",
+          "year": 2014,
+          "source": "旧题库",
+          "stem": "维也纳古典乐派的集大成者____被人尊称为“乐圣\"（2014年真题）",
+          "answers": [
+            "贝多芬"
+          ]
+        }
+      ]
+    },
+    {
+      "groupId": "D042",
+      "bank": "choice",
+      "chapter": 7,
+      "canonicalId": "c07-m01",
+      "hiddenIds": [
+        "c07-m22"
+      ],
+      "allIds": [
+        "c07-m01",
+        "c07-m22"
+      ],
+      "answer": [
+        "舞蹈",
+        "音乐"
+      ],
+      "canonicalStem": "表情艺术主要包括（ ）。",
+      "members": [
+        {
+          "id": "c07-m01",
+          "role": "canonical",
+          "year": 0,
+          "source": "旧题库",
+          "stem": "表情艺术主要包括（ ）。",
+          "answers": [
+            0,
+            1
+          ]
+        },
+        {
+          "id": "c07-m22",
+          "role": "hidden-from-chapter-practice",
+          "year": 2014,
+          "source": "2014黑龙江艺术概论真题",
+          "stem": "表情艺术的主要种类是（2014年真题）",
+          "answers": [
+            0,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "groupId": "D043",
+      "bank": "choice",
+      "chapter": 7,
+      "canonicalId": "c07-m04",
+      "hiddenIds": [
+        "c07-m29"
+      ],
+      "allIds": [
+        "c07-m04",
+        "c07-m29"
+      ],
+      "answer": [
+        "海顿",
+        "莫扎特",
+        "贝多芬"
+      ],
+      "canonicalStem": "下列属于维也纳古典乐派的是（ ）。",
+      "members": [
+        {
+          "id": "c07-m04",
+          "role": "canonical",
+          "year": 0,
+          "source": "旧题库",
+          "stem": "下列属于维也纳古典乐派的是（ ）。",
+          "answers": [
+            0,
+            3,
+            4
+          ]
+        },
+        {
+          "id": "c07-m29",
+          "role": "hidden-from-chapter-practice",
+          "year": 2025,
+          "source": "2025黑龙江艺术概论真题",
+          "stem": "以下属于古典乐派（ ）（2025年真题）",
+          "answers": [
+            0,
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "groupId": "D044",
+      "bank": "choice",
+      "chapter": 7,
+      "canonicalId": "c07-s37",
+      "hiddenIds": [
+        "c07-s11"
+      ],
+      "allIds": [
+        "c07-s37",
+        "c07-s11"
+      ],
+      "answer": [
+        "穆索尔斯基"
+      ],
+      "canonicalStem": "交响音画《荒山之夜》的作者是（ ）。",
+      "members": [
+        {
+          "id": "c07-s37",
+          "role": "canonical",
+          "year": 0,
+          "source": "旧题库",
+          "stem": "交响音画《荒山之夜》的作者是（ ）。",
+          "answers": [
+            3
+          ]
+        },
+        {
+          "id": "c07-s11",
+          "role": "hidden-from-chapter-practice",
+          "year": 0,
+          "source": "旧题库",
+          "stem": "交响音画《荒山之夜》的作者是（ ）。",
+          "answers": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "groupId": "D045",
+      "bank": "choice",
+      "chapter": 7,
+      "canonicalId": "c07-s45",
+      "hiddenIds": [
+        "c07-s78"
+      ],
+      "allIds": [
+        "c07-s45",
+        "c07-s78"
+      ],
+      "answer": [
+        "王后喜剧芭蕾"
+      ],
+      "canonicalStem": "第一部真正的芭蕾舞作品是（ ）。",
+      "members": [
+        {
+          "id": "c07-s45",
+          "role": "canonical",
+          "year": 0,
+          "source": "旧题库",
+          "stem": "第一部真正的芭蕾舞作品是（ ）。",
+          "answers": [
+            3
+          ]
+        },
+        {
+          "id": "c07-s78",
+          "role": "hidden-from-chapter-practice",
+          "year": 2019,
+          "source": "2019黑龙江艺术概论真题",
+          "stem": "第一部真正的芭蕾舞作品是（2019年真题）",
+          "answers": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "groupId": "D046",
+      "bank": "choice",
+      "chapter": 7,
+      "canonicalId": "c07-s74",
+      "hiddenIds": [
+        "c07-s86"
+      ],
+      "allIds": [
+        "c07-s74",
+        "c07-s86"
+      ],
+      "answer": [
+        "肖邦"
+      ],
+      "canonicalStem": "下列人物中，不属于古典乐派的是（ ）（2018年真题）",
+      "members": [
+        {
+          "id": "c07-s74",
+          "role": "canonical",
+          "year": 2018,
+          "source": "2018黑龙江艺术概论真题",
+          "stem": "下列人物中，不属于古典乐派的是（ ）（2018年真题）",
+          "answers": [
+            0
+          ]
+        },
+        {
+          "id": "c07-s86",
+          "role": "hidden-from-chapter-practice",
+          "year": 2021,
+          "source": "2021黑龙江艺术概论真题",
+          "stem": "下列选项中不属于古典乐派作曲家的是（ ）（2021年真题）",
+          "answers": [
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "groupId": "D047",
+      "bank": "choice",
+      "chapter": 7,
+      "canonicalId": "c07-s75",
+      "hiddenIds": [
+        "c07-s85"
+      ],
+      "allIds": [
+        "c07-s75",
+        "c07-s85"
+      ],
+      "answer": [
+        "节奏"
+      ],
+      "canonicalStem": "在音乐中，最基本和最重要的表现手段是（ ）（2018年真题）",
+      "members": [
+        {
+          "id": "c07-s75",
+          "role": "canonical",
+          "year": 2018,
+          "source": "2018黑龙江艺术概论真题",
+          "stem": "在音乐中，最基本和最重要的表现手段是（ ）（2018年真题）",
+          "answers": [
+            3
+          ]
+        },
+        {
+          "id": "c07-s85",
+          "role": "hidden-from-chapter-practice",
+          "year": 2021,
+          "source": "2021黑龙江艺术概论真题",
+          "stem": "在音乐中最基本最主要的表现手段是（ ）（2021年真题）",
+          "answers": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "groupId": "D048",
+      "bank": "choice",
+      "chapter": 7,
+      "canonicalId": "c07-s89",
+      "hiddenIds": [
+        "c07-s79"
+      ],
+      "allIds": [
+        "c07-s89",
+        "c07-s79"
+      ],
+      "answer": [
+        "莫扎特"
+      ],
+      "canonicalStem": "歌剧《费加罗的婚礼》的作曲家是（ ）（2022年真题）",
+      "members": [
+        {
+          "id": "c07-s89",
+          "role": "canonical",
+          "year": 2022,
+          "source": "2022黑龙江艺术概论真题",
+          "stem": "歌剧《费加罗的婚礼》的作曲家是（ ）（2022年真题）",
+          "answers": [
+            2
+          ]
+        },
+        {
+          "id": "c07-s79",
+          "role": "hidden-from-chapter-practice",
+          "year": 2019,
+          "source": "2019黑龙江艺术概论真题",
+          "stem": "歌剧《费加罗的婚礼》的作者是（2019年真题）",
+          "answers": [
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "groupId": "D049",
+      "bank": "fill",
+      "chapter": 8,
+      "canonicalId": "c08-f063",
+      "hiddenIds": [
+        "c08-f060"
+      ],
+      "allIds": [
+        "c08-f063",
+        "c08-f060"
+      ],
+      "answer": [
+        "曹禺"
+      ],
+      "canonicalStem": "中国话剧艺术经典《雷雨》的作者是____（2019年真题）",
+      "members": [
+        {
+          "id": "c08-f063",
+          "role": "canonical",
+          "year": 2019,
+          "source": "旧题库",
+          "stem": "中国话剧艺术经典《雷雨》的作者是____（2019年真题）",
+          "answers": [
+            "曹禺"
+          ]
+        },
+        {
+          "id": "c08-f060",
+          "role": "hidden-from-chapter-practice",
+          "year": 2017,
+          "source": "旧题库",
+          "stem": "中国话剧艺术经典剧本《雷雨》的作者是____（2017年真题）",
+          "answers": [
+            "曹禺"
+          ]
+        }
+      ]
+    },
+    {
+      "groupId": "D050",
+      "bank": "choice",
+      "chapter": 8,
+      "canonicalId": "c08-m33",
+      "hiddenIds": [
+        "c08-m27"
+      ],
+      "allIds": [
+        "c08-m33",
+        "c08-m27"
+      ],
+      "answer": [
+        "哈姆雷特",
+        "奥赛罗",
+        "李尔王",
+        "麦克白"
+      ],
+      "canonicalStem": "戏剧家莎士比亚的“四大悲剧\"有（ ）（2023年真题）",
+      "members": [
+        {
+          "id": "c08-m33",
+          "role": "canonical",
+          "year": 2023,
+          "source": "2023黑龙江艺术概论真题",
+          "stem": "戏剧家莎士比亚的“四大悲剧\"有（ ）（2023年真题）",
+          "answers": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "id": "c08-m27",
+          "role": "hidden-from-chapter-practice",
+          "year": 2017,
+          "source": "2017黑龙江艺术概论真题",
+          "stem": "戏剧家莎士比亚的“四大悲剧\"有（ ）（2017年真题）",
+          "answers": [
+            1,
+            2,
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "groupId": "D051",
+      "bank": "choice",
+      "chapter": 8,
+      "canonicalId": "c08-m34",
+      "hiddenIds": [
+        "c08-m30"
+      ],
+      "allIds": [
+        "c08-m34",
+        "c08-m30"
+      ],
+      "answer": [
+        "程式化",
+        "综合性",
+        "虚拟性"
+      ],
+      "canonicalStem": "中国戏曲的审美特征（ ）（2023年真题）",
+      "members": [
+        {
+          "id": "c08-m34",
+          "role": "canonical",
+          "year": 2023,
+          "source": "2023黑龙江艺术概论真题",
+          "stem": "中国戏曲的审美特征（ ）（2023年真题）",
+          "answers": [
+            0,
+            2,
+            3
+          ]
+        },
+        {
+          "id": "c08-m30",
+          "role": "hidden-from-chapter-practice",
+          "year": 2020,
+          "source": "2020黑龙江艺术概论真题",
+          "stem": "中国戏曲的审美特征有（ ）（2020年真题）",
+          "answers": [
+            0,
+            2,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "groupId": "D052",
+      "bank": "choice",
+      "chapter": 8,
+      "canonicalId": "c08-s46",
+      "hiddenIds": [
+        "c08-s01"
+      ],
+      "allIds": [
+        "c08-s46",
+        "c08-s01"
+      ],
+      "answer": [
+        "综合性"
+      ],
+      "canonicalStem": "综合艺术的首要审美特征是（ ）。",
+      "members": [
+        {
+          "id": "c08-s46",
+          "role": "canonical",
+          "year": 0,
+          "source": "旧题库",
+          "stem": "综合艺术的首要审美特征是（ ）。",
+          "answers": [
+            0
+          ]
+        },
+        {
+          "id": "c08-s01",
+          "role": "hidden-from-chapter-practice",
+          "year": 0,
+          "source": "旧题库",
+          "stem": "综合艺术最基本的审美特征是（ ）。",
+          "answers": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "groupId": "D053",
+      "bank": "choice",
+      "chapter": 8,
+      "canonicalId": "c08-s54",
+      "hiddenIds": [
+        "c08-s58"
+      ],
+      "allIds": [
+        "c08-s54",
+        "c08-s58"
+      ],
+      "answer": [
+        "李安"
+      ],
+      "canonicalStem": "电影《卧虎藏龙》的导演是（2014年真题）",
+      "members": [
+        {
+          "id": "c08-s54",
+          "role": "canonical",
+          "year": 2014,
+          "source": "2014黑龙江艺术概论真题",
+          "stem": "电影《卧虎藏龙》的导演是（2014年真题）",
+          "answers": [
+            1
+          ]
+        },
+        {
+          "id": "c08-s58",
+          "role": "hidden-from-chapter-practice",
+          "year": 2015,
+          "source": "2015黑龙江艺术概论真题",
+          "stem": "电影《卧虎藏龙》的导演是（ ）（2015年真题）",
+          "answers": [
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "groupId": "D054",
+      "bank": "choice",
+      "chapter": 8,
+      "canonicalId": "c08-s91",
+      "hiddenIds": [
+        "c08-s83"
+      ],
+      "allIds": [
+        "c08-s91",
+        "c08-s83"
+      ],
+      "answer": [
+        "命运悲剧"
+      ],
+      "canonicalStem": "以《俄狄浦斯王》为代表的古希腊戏剧属于悲剧类型中的（）（2026年真题）",
+      "members": [
+        {
+          "id": "c08-s91",
+          "role": "canonical",
+          "year": 2026,
+          "source": "2026黑龙江艺术概论真题",
+          "stem": "以《俄狄浦斯王》为代表的古希腊戏剧属于悲剧类型中的（）（2026年真题）",
+          "answers": [
+            0
+          ]
+        },
+        {
+          "id": "c08-s83",
+          "role": "hidden-from-chapter-practice",
+          "year": 2024,
+          "source": "2024黑龙江艺术概论真题",
+          "stem": "《俄狄浦斯王》属于什么悲剧（ ）（2024年真题）",
+          "answers": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "groupId": "D055",
+      "bank": "choice",
+      "chapter": 9,
+      "canonicalId": "c09-m14",
+      "hiddenIds": [
+        "c09-m21"
+      ],
+      "allIds": [
+        "c09-m14",
+        "c09-m21"
+      ],
+      "answer": [
+        "人物",
+        "情节",
+        "环境"
+      ],
+      "canonicalStem": "小说的基本要素是（2014年真题）",
+      "members": [
+        {
+          "id": "c09-m14",
+          "role": "canonical",
+          "year": 2014,
+          "source": "2014黑龙江艺术概论真题",
+          "stem": "小说的基本要素是（2014年真题）",
+          "answers": [
+            0,
+            3,
+            4
+          ]
+        },
+        {
+          "id": "c09-m21",
+          "role": "hidden-from-chapter-practice",
+          "year": 2026,
+          "source": "2026黑龙江艺术概论真题",
+          "stem": "小说不可或缺的基本要素（）（2026年真题）",
+          "answers": [
+            0,
+            1,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "groupId": "D056",
+      "bank": "choice",
+      "chapter": 9,
+      "canonicalId": "c09-m17",
+      "hiddenIds": [
+        "c09-m15"
+      ],
+      "allIds": [
+        "c09-m17",
+        "c09-m15"
+      ],
+      "answer": [
+        "复活",
+        "安娜卡列尼娜",
+        "战争与和平"
+      ],
+      "canonicalStem": "托尔斯泰所创作的“三部曲”包括（ ）（2017年真题）",
+      "members": [
+        {
+          "id": "c09-m17",
+          "role": "canonical",
+          "year": 2017,
+          "source": "2017黑龙江艺术概论真题",
+          "stem": "托尔斯泰所创作的“三部曲”包括（ ）（2017年真题）",
+          "answers": [
+            1,
+            3,
+            4
+          ]
+        },
+        {
+          "id": "c09-m15",
+          "role": "hidden-from-chapter-practice",
+          "year": 2014,
+          "source": "2014黑龙江艺术概论真题",
+          "stem": "“托尔斯泰三部曲\"包括（2014年真题）",
+          "answers": [
+            1,
+            2,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "groupId": "D057",
+      "bank": "choice",
+      "chapter": 9,
+      "canonicalId": "c09-s12",
+      "hiddenIds": [
+        "w26-c09-s06"
+      ],
+      "allIds": [
+        "c09-s12",
+        "w26-c09-s06"
+      ],
+      "answer": [
+        "诗歌"
+      ],
+      "canonicalStem": "（ ）的语言，可以说是一切文学作品中最凝练、最优美、最富音乐感的语言。",
+      "members": [
+        {
+          "id": "c09-s12",
+          "role": "canonical",
+          "year": 0,
+          "source": "旧题库",
+          "stem": "（ ）的语言，可以说是一切文学作品中最凝练、最优美、最富音乐感的语言。",
+          "answers": [
+            0
+          ]
+        },
+        {
+          "id": "w26-c09-s06",
+          "role": "hidden-from-chapter-practice",
+          "year": 0,
+          "source": "第九章语言艺术综合测试",
+          "stem": "（ ）的语言，可以说是一切文学作品中最凝练、最优美、最富音乐感的语言。",
+          "answers": [
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "groupId": "D058",
+      "bank": "fill",
+      "chapter": 10,
+      "canonicalId": "c10-f027",
+      "hiddenIds": [
+        "c10-f069"
+      ],
+      "allIds": [
+        "c10-f027",
+        "c10-f069"
+      ],
+      "answer": [
+        "艺术风格"
+      ],
+      "canonicalStem": "____指艺术家的创作总体表现出的独特创作个性与鲜明艺术特色。",
+      "members": [
+        {
+          "id": "c10-f027",
+          "role": "canonical",
+          "year": 0,
+          "source": "旧题库",
+          "stem": "____指艺术家的创作总体表现出的独特创作个性与鲜明艺术特色。",
+          "answers": [
+            "艺术风格"
+          ]
+        },
+        {
+          "id": "c10-f069",
+          "role": "hidden-from-chapter-practice",
+          "year": 2024,
+          "source": "旧题库",
+          "stem": "艺术家的创作在总体上表现出来的独特创作个性和鲜明的艺术特色指的是____（2024年真题）",
+          "answers": [
+            "艺术风格"
+          ]
+        }
+      ]
+    },
+    {
+      "groupId": "D059",
+      "bank": "fill",
+      "chapter": 10,
+      "canonicalId": "c10-f042",
+      "hiddenIds": [
+        "c10-f021"
+      ],
+      "allIds": [
+        "c10-f042",
+        "c10-f021"
+      ],
+      "answer": [
+        "形象思维"
+      ],
+      "canonicalStem": "____是艺术创作基本的和主要的思维方式。",
+      "members": [
+        {
+          "id": "c10-f042",
+          "role": "canonical",
+          "year": 0,
+          "source": "旧题库",
+          "stem": "____是艺术创作基本的和主要的思维方式。",
+          "answers": [
+            "形象思维"
+          ]
+        },
+        {
+          "id": "c10-f021",
+          "role": "hidden-from-chapter-practice",
+          "year": 0,
+          "source": "旧题库",
+          "stem": "____是艺术创作的主要思维方式。",
+          "answers": [
+            "形象思维"
+          ]
+        }
+      ]
+    },
+    {
+      "groupId": "D060",
+      "bank": "choice",
+      "chapter": 10,
+      "canonicalId": "c10-s08",
+      "hiddenIds": [
+        "c10-s21"
+      ],
+      "allIds": [
+        "c10-s08",
+        "c10-s21"
+      ],
+      "answer": [
+        "形象思维"
+      ],
+      "canonicalStem": "艺术创作的主要思维方式是（ ）。",
+      "members": [
+        {
+          "id": "c10-s08",
+          "role": "canonical",
+          "year": 0,
+          "source": "旧题库",
+          "stem": "艺术创作的主要思维方式是（ ）。",
+          "answers": [
+            0
+          ]
+        },
+        {
+          "id": "c10-s21",
+          "role": "hidden-from-chapter-practice",
+          "year": 2017,
+          "source": "2017黑龙江艺术概论真题",
+          "stem": "艺术家的思维方式主要是（ ）（2017年真题）",
+          "answers": [
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "groupId": "D061",
+      "bank": "choice",
+      "chapter": 11,
+      "canonicalId": "c11-m12",
+      "hiddenIds": [
+        "c11-m09"
+      ],
+      "allIds": [
+        "c11-m12",
+        "c11-m09"
+      ],
+      "answer": [
+        "听觉形象",
+        "文学形象",
+        "综合形象",
+        "视觉形象"
+      ],
+      "canonicalStem": "从艺术作品的角度来讲，艺术形象可以分为（ ）（2024年真题）",
+      "members": [
+        {
+          "id": "c11-m12",
+          "role": "canonical",
+          "year": 2024,
+          "source": "2024黑龙江艺术概论真题",
+          "stem": "从艺术作品的角度来讲，艺术形象可以分为（ ）（2024年真题）",
+          "answers": [
+            0,
+            1,
+            2,
+            4
+          ]
+        },
+        {
+          "id": "c11-m09",
+          "role": "hidden-from-chapter-practice",
+          "year": 2017,
+          "source": "2017黑龙江艺术概论真题",
+          "stem": "从艺术作品的角度来看，艺术形象可以分为（ ）（2017年真题）",
+          "answers": [
+            0,
+            1,
+            2,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "groupId": "D062",
+      "bank": "choice",
+      "chapter": 11,
+      "canonicalId": "c11-s10",
+      "hiddenIds": [
+        "c11-s18"
+      ],
+      "allIds": [
+        "c11-s10",
+        "c11-s18"
+      ],
+      "answer": [
+        "和"
+      ],
+      "canonicalStem": "中国传统艺术的辩证思维指的是（ ）。",
+      "members": [
+        {
+          "id": "c11-s10",
+          "role": "canonical",
+          "year": 0,
+          "source": "旧题库",
+          "stem": "中国传统艺术的辩证思维指的是（ ）。",
+          "answers": [
+            3
+          ]
+        },
+        {
+          "id": "c11-s18",
+          "role": "hidden-from-chapter-practice",
+          "year": 2014,
+          "source": "2014黑龙江艺术概论真题",
+          "stem": "中国传统艺术的辩证思维是指（2014年真题）",
+          "answers": [
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "groupId": "D063",
+      "bank": "choice",
+      "chapter": 12,
+      "canonicalId": "c12-s13",
+      "hiddenIds": [
+        "c12-s36"
+      ],
+      "allIds": [
+        "c12-s13",
+        "c12-s36"
+      ],
+      "answer": [
+        "想象"
+      ],
+      "canonicalStem": "人脑对已有表象进行加工改造而创造新形象的过程是指（ ）。",
+      "members": [
+        {
+          "id": "c12-s13",
+          "role": "canonical",
+          "year": 0,
+          "source": "旧题库",
+          "stem": "人脑对已有表象进行加工改造而创造新形象的过程是指（ ）。",
+          "answers": [
+            2
+          ]
+        },
+        {
+          "id": "c12-s36",
+          "role": "hidden-from-chapter-practice",
+          "year": 2026,
+          "source": "2026黑龙江艺术概论真题",
+          "stem": "在艺术鉴赏过程中，人脑对已有表象进行加工改造创造新形象的过程是（）（2026年真题）",
+          "answers": [
+            3
+          ]
+        }
+      ]
+    }
+  ]
+}
