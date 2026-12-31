@@ -761,7 +761,9 @@ window.SHIYI_FILL_BANK = {
         "answerNumber": 6,
         "answerPdfPage": 46
       },
-      "explanation": "用户提供扫描题集 · PDF第3页 · 第2章填空第6题；答案见PDF第46页文档后附第2章第6项。按文档参考答案录入；未作全题库独立学术审定。"
+      "explanation": "用户提供扫描题集 · PDF第3页 · 第2章填空第6题；答案见PDF第46页文档后附第2章第6项。按文档参考答案录入；未作全题库独立学术审定。",
+      "practiceDuplicateOf": "c02-f027",
+      "practiceDuplicateGroup": "D005"
     },
     {
       "id": "c02-f007",
@@ -6175,7 +6177,9 @@ window.SHIYI_FILL_BANK = {
         "answerNumber": 92,
         "answerPdfPage": 49
       },
-      "explanation": "用户提供扫描题集 · PDF第19页 · 第6章填空第92题；答案见PDF第49页文档后附第6章第92项。按文档参考答案录入；未作全题库独立学术审定。"
+      "explanation": "用户提供扫描题集 · PDF第19页 · 第6章填空第92题；答案见PDF第49页文档后附第6章第92项。按文档参考答案录入；未作全题库独立学术审定。",
+      "practiceDuplicateOf": "w26-c06-f15",
+      "practiceDuplicateGroup": "D032"
     },
     {
       "id": "c06-f099",
@@ -9435,7 +9439,9 @@ window.SHIYI_FILL_BANK = {
         "answerNumber": 21,
         "answerPdfPage": 52
       },
-      "explanation": "用户提供扫描题集 · PDF第32页 · 第10章填空第21题；答案见PDF第52页文档后附第10章第21项。按文档参考答案录入；未作全题库独立学术审定。"
+      "explanation": "用户提供扫描题集 · PDF第32页 · 第10章填空第21题；答案见PDF第52页文档后附第10章第21项。按文档参考答案录入；未作全题库独立学术审定。",
+      "practiceDuplicateOf": "c10-f042",
+      "practiceDuplicateGroup": "D059"
     },
     {
       "id": "c10-f022",
@@ -13937,7 +13943,9 @@ window.SHIYI_FILL_BANK = {
       "study": {
         "point": "王国维在近代中国倡导把美育与德育、智育相提并论；蔡元培则以“以美育代宗教”主张著称，二者的具体命题要区分。",
         "sources": []
-      }
+      },
+      "practiceDuplicateOf": "c03-f012",
+      "practiceDuplicateGroup": "D009"
     },
     {
       "id": "w26-c03-f06",
@@ -13989,7 +13997,9 @@ window.SHIYI_FILL_BANK = {
       "study": {
         "point": "“万里赴戎机，关山度若飞”出自北朝民歌《木兰诗》，描写木兰奔赴战场的情景；本空问篇名。",
         "sources": []
-      }
+      },
+      "practiceDuplicateOf": "c03-f008",
+      "practiceDuplicateGroup": "D008"
     },
     {
       "id": "w26-c04-f01",
@@ -14023,7 +14033,9 @@ window.SHIYI_FILL_BANK = {
         ]
       },
       "note": "原题误称该画为西斯廷教堂祭坛画；原为皮亚琴察圣西斯托教堂所绘，现藏德累斯顿，作者仍为拉斐尔。",
-      "originalStem": "意大利西斯廷教堂祭坛画《西斯廷圣母》的作者为____。"
+      "originalStem": "意大利西斯廷教堂祭坛画《西斯廷圣母》的作者为____。",
+      "practiceDuplicateOf": "c04-f031",
+      "practiceDuplicateGroup": "D013"
     },
     {
       "id": "w26-c04-f02",
@@ -14165,7 +14177,9 @@ window.SHIYI_FILL_BANK = {
       "study": {
         "point": "中国古典园林常通过山水、建筑、植物、题咏等的组织追求诗情画意，审美体验不只依靠单个景物的外观。",
         "sources": []
-      }
+      },
+      "practiceDuplicateOf": "c05-f030",
+      "practiceDuplicateGroup": "D017"
     },
     {
       "id": "w26-c05-f03",
@@ -14217,7 +14231,9 @@ window.SHIYI_FILL_BANK = {
       "study": {
         "point": "《考工记》重视材料与工艺的配合，“材美工巧”说明美的器物既依赖优质材料，也依赖精良制作。",
         "sources": []
-      }
+      },
+      "practiceDuplicateOf": "c05-f034",
+      "practiceDuplicateGroup": "D018"
     },
     {
       "id": "w26-c05-f10",
@@ -14303,7 +14319,9 @@ window.SHIYI_FILL_BANK = {
           "尤瑟夫·卡什",
           "尤素福卡什"
         ]
-      ]
+      ],
+      "practiceDuplicateOf": "c06-f060",
+      "practiceDuplicateGroup": "D023"
     },
     {
       "id": "w26-c06-f07",
@@ -14393,7 +14411,9 @@ window.SHIYI_FILL_BANK = {
       "note": "参考答案图“张造”规范为张璪，不能接受把规范姓名错写为张造。",
       "originalAnswers": [
         "张造"
-      ]
+      ],
+      "practiceDuplicateOf": "c06-f064",
+      "practiceDuplicateGroup": "D024"
     },
     {
       "id": "w26-c06-f18",
@@ -14779,7 +14799,9 @@ window.SHIYI_FILL_BANK = {
       "explanation": "真题录入：2014黑龙江艺术概论第38题。答案核对依据：识艺现有填空c07-f004（维也纳古典乐派）",
       "aliases": [
         []
-      ]
+      ],
+      "practiceDuplicateOf": "c07-f065",
+      "practiceDuplicateGroup": "D041"
     },
     {
       "id": "c08-f058",
@@ -15059,7 +15081,9 @@ window.SHIYI_FILL_BANK = {
       "explanation": "真题录入：2016黑龙江艺术概论第40题。答案核对依据：识艺现有填空c07-f016（现代舞蹈之母邓肯）",
       "aliases": [
         []
-      ]
+      ],
+      "practiceDuplicateOf": "c07-f016",
+      "practiceDuplicateGroup": "D040"
     },
     {
       "id": "c09-f025",
@@ -15139,7 +15163,9 @@ window.SHIYI_FILL_BANK = {
       "explanation": "真题录入：2017黑龙江艺术概论第35题。答案核对依据：识艺现有选择c08-m16（雷雨曹禺）",
       "aliases": [
         []
-      ]
+      ],
+      "practiceDuplicateOf": "c08-f063",
+      "practiceDuplicateGroup": "D049"
     },
     {
       "id": "c01-f034",
@@ -15239,7 +15265,9 @@ window.SHIYI_FILL_BANK = {
       "explanation": "真题录入：2018黑龙江艺术概论第33题。答案核对依据：识艺现有填空c05-f020（建筑三原则）",
       "aliases": [
         []
-      ]
+      ],
+      "practiceDuplicateOf": "c05-f053",
+      "practiceDuplicateGroup": "D019"
     },
     {
       "id": "c05-f051",
@@ -15319,7 +15347,9 @@ window.SHIYI_FILL_BANK = {
       "explanation": "真题录入：2018黑龙江艺术概论第37题。答案核对依据：识艺现有填空c06-f020（欧洲绘画之父乔托）",
       "aliases": [
         []
-      ]
+      ],
+      "practiceDuplicateOf": "w26-c06-f04",
+      "practiceDuplicateGroup": "D031"
     },
     {
       "id": "c06-f107",
@@ -15799,7 +15829,9 @@ window.SHIYI_FILL_BANK = {
       "explanation": "真题录入：2022黑龙江艺术概论第31题。答案核对依据：识艺现有填空c03-f013（席勒首提美育）",
       "aliases": [
         []
-      ]
+      ],
+      "practiceDuplicateOf": "c03-f013",
+      "practiceDuplicateGroup": "D010"
     },
     {
       "id": "c08-f069",
@@ -15839,7 +15871,9 @@ window.SHIYI_FILL_BANK = {
       "explanation": "真题录入：2022黑龙江艺术概论第33题。答案核对依据：识艺现有填空c06-f030（造型艺术造型性）",
       "aliases": [
         []
-      ]
+      ],
+      "practiceDuplicateOf": "c06-f030",
+      "practiceDuplicateGroup": "D022"
     },
     {
       "id": "c06-f111",
@@ -16219,7 +16253,9 @@ window.SHIYI_FILL_BANK = {
       "explanation": "真题录入：2024黑龙江艺术概论第36题。答案核对依据：识艺现有填空c10-f027（艺术风格独特创作个性）",
       "aliases": [
         []
-      ]
+      ],
+      "practiceDuplicateOf": "c10-f027",
+      "practiceDuplicateGroup": "D058"
     },
     {
       "id": "c11-f088",
@@ -16319,7 +16355,9 @@ window.SHIYI_FILL_BANK = {
       "explanation": "真题录入：2025黑龙江艺术概论第31题。答案核对依据：识艺现有填空c01-f019（历代名画记张彦远）",
       "aliases": [
         []
-      ]
+      ],
+      "practiceDuplicateOf": "c01-f019",
+      "practiceDuplicateGroup": "D001"
     },
     {
       "id": "c02-f042",
@@ -16479,7 +16517,9 @@ window.SHIYI_FILL_BANK = {
       "explanation": "真题录入：2026黑龙江艺术概论第31题。答案核对依据：识艺现有填空c03-f013（席勒首提美育）",
       "aliases": [
         []
-      ]
+      ],
+      "practiceDuplicateOf": "c03-f013",
+      "practiceDuplicateGroup": "D010"
     },
     {
       "id": "c04-f063",

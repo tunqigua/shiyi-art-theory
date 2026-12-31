@@ -768,7 +768,9 @@ window.SHIYI_QUESTION_BANK = {
           "answerDocument": "艺术概论第二章周测答案",
           "referenceKey": "ABD"
         }
-      ]
+      ],
+      "practiceDuplicateOf": "w26-c02-m01",
+      "practiceDuplicateGroup": "D006"
     },
     {
       "id": "c02-m02",
@@ -829,7 +831,9 @@ window.SHIYI_QUESTION_BANK = {
           "answerDocument": "艺术概论第二章周测答案",
           "referenceKey": "ABCD"
         }
-      ]
+      ],
+      "practiceDuplicateOf": "w26-c02-m02",
+      "practiceDuplicateGroup": "D007"
     },
     {
       "id": "c02-s01",
@@ -2406,7 +2410,9 @@ window.SHIYI_QUESTION_BANK = {
           "answerDocument": "金航艺术概论第四章综合测试答案",
           "referenceKey": "A"
         }
-      ]
+      ],
+      "practiceDuplicateOf": "w26-c04-s01",
+      "practiceDuplicateGroup": "D016"
     },
     {
       "id": "c04-s03",
@@ -3570,7 +3576,9 @@ window.SHIYI_QUESTION_BANK = {
           "answerDocument": "艺术概论第五章综合测试答案",
           "referenceKey": "C"
         }
-      ]
+      ],
+      "practiceDuplicateOf": "w26-c05-s02",
+      "practiceDuplicateGroup": "D021"
     },
     {
       "id": "c05-s05",
@@ -5996,7 +6004,9 @@ window.SHIYI_QUESTION_BANK = {
           "answerDocument": "艺术概论第六章综合测试答案",
           "referenceKey": "B"
         }
-      ]
+      ],
+      "practiceDuplicateOf": "w26-c06-s22",
+      "practiceDuplicateGroup": "D039"
     },
     {
       "id": "c06-s05",
@@ -6074,7 +6084,9 @@ window.SHIYI_QUESTION_BANK = {
           "answerDocument": "艺术概论第六章综合测试答案",
           "referenceKey": "D"
         }
-      ]
+      ],
+      "practiceDuplicateOf": "w26-c06-s10",
+      "practiceDuplicateGroup": "D035"
     },
     {
       "id": "c06-s08",
@@ -6384,7 +6396,9 @@ window.SHIYI_QUESTION_BANK = {
           "answerDocument": "艺术概论第六章综合测试答案",
           "referenceKey": "C"
         }
-      ]
+      ],
+      "practiceDuplicateOf": "w26-c06-s07",
+      "practiceDuplicateGroup": "D034"
     },
     {
       "id": "c06-s21",
@@ -6746,7 +6760,9 @@ window.SHIYI_QUESTION_BANK = {
           "answerDocument": "艺术概论第六章综合测试答案",
           "referenceKey": "B"
         }
-      ]
+      ],
+      "practiceDuplicateOf": "w26-c06-s20",
+      "practiceDuplicateGroup": "D037"
     },
     {
       "id": "c06-s35",
@@ -8872,7 +8888,9 @@ window.SHIYI_QUESTION_BANK = {
         "number": 11,
         "kind": "s",
         "part": null
-      }
+      },
+      "practiceDuplicateOf": "c07-s37",
+      "practiceDuplicateGroup": "D044"
     },
     {
       "id": "c07-s12",
@@ -10846,7 +10864,9 @@ window.SHIYI_QUESTION_BANK = {
         "number": 1,
         "kind": "s",
         "part": null
-      }
+      },
+      "practiceDuplicateOf": "c08-s46",
+      "practiceDuplicateGroup": "D052"
     },
     {
       "id": "c08-s02",
@@ -15808,7 +15828,9 @@ window.SHIYI_QUESTION_BANK = {
         "answerDocument": "金航艺术概论第四章综合测试答案",
         "referenceKey": "BDE"
       },
-      "explanation": "用户提供《金航艺术概论第四章综合测试》PDF第1页 · 多选第3题。复核答案：BDE。"
+      "explanation": "用户提供《金航艺术概论第四章综合测试》PDF第1页 · 多选第3题。复核答案：BDE。",
+      "practiceDuplicateOf": "c04-m04",
+      "practiceDuplicateGroup": "D014"
     },
     {
       "id": "w26-c05-s02",
@@ -16498,7 +16520,9 @@ window.SHIYI_QUESTION_BANK = {
           "kind": "typo",
           "text": "校正重复字、漏字、标点或姓名译写：可是说→可以说"
         }
-      ]
+      ],
+      "practiceDuplicateOf": "c09-s12",
+      "practiceDuplicateGroup": "D057"
     },
     {
       "id": "w26-c09-s07",
@@ -17081,7 +17105,9 @@ window.SHIYI_QUESTION_BANK = {
         "number": 18,
         "kind": "s",
         "part": null
-      }
+      },
+      "practiceDuplicateOf": "c11-s10",
+      "practiceDuplicateGroup": "D062"
     },
     {
       "id": "c01-m09",
@@ -17158,7 +17184,9 @@ window.SHIYI_QUESTION_BANK = {
         "number": 22,
         "kind": "m",
         "part": null
-      }
+      },
+      "practiceDuplicateOf": "c07-m01",
+      "practiceDuplicateGroup": "D042"
     },
     {
       "id": "c08-m21",
@@ -17263,7 +17291,9 @@ window.SHIYI_QUESTION_BANK = {
         "number": 15,
         "kind": "m",
         "part": null
-      }
+      },
+      "practiceDuplicateOf": "c09-m17",
+      "practiceDuplicateGroup": "D056"
     },
     {
       "id": "c06-m35",
@@ -17360,7 +17390,9 @@ window.SHIYI_QUESTION_BANK = {
         "number": 63,
         "kind": "s",
         "part": null
-      }
+      },
+      "practiceDuplicateOf": "c06-s87",
+      "practiceDuplicateGroup": "D029"
     },
     {
       "id": "c07-s70",
@@ -17521,7 +17553,9 @@ window.SHIYI_QUESTION_BANK = {
         "number": 58,
         "kind": "s",
         "part": null
-      }
+      },
+      "practiceDuplicateOf": "c08-s54",
+      "practiceDuplicateGroup": "D053"
     },
     {
       "id": "c08-s59",
@@ -17939,7 +17973,9 @@ window.SHIYI_QUESTION_BANK = {
         "number": 64,
         "kind": "s",
         "part": null
-      }
+      },
+      "practiceDuplicateOf": "c06-s93",
+      "practiceDuplicateGroup": "D030"
     },
     {
       "id": "c07-s71",
@@ -18446,7 +18482,9 @@ window.SHIYI_QUESTION_BANK = {
         "number": 25,
         "kind": "s",
         "part": null
-      }
+      },
+      "practiceDuplicateOf": "c04-s29",
+      "practiceDuplicateGroup": "D015"
     },
     {
       "id": "c05-s34",
@@ -18492,7 +18530,9 @@ window.SHIYI_QUESTION_BANK = {
         "number": 68,
         "kind": "s",
         "part": null
-      }
+      },
+      "practiceDuplicateOf": "w26-c06-s21",
+      "practiceDuplicateGroup": "D038"
     },
     {
       "id": "c09-s28",
@@ -18722,7 +18762,9 @@ window.SHIYI_QUESTION_BANK = {
         "number": 21,
         "kind": "s",
         "part": null
-      }
+      },
+      "practiceDuplicateOf": "c10-s08",
+      "practiceDuplicateGroup": "D060"
     },
     {
       "id": "c09-s33",
@@ -18794,7 +18836,9 @@ window.SHIYI_QUESTION_BANK = {
         "number": 10,
         "kind": "m",
         "part": null
-      }
+      },
+      "practiceDuplicateOf": "c01-m09",
+      "practiceDuplicateGroup": "D002"
     },
     {
       "id": "c09-m17",
@@ -18979,7 +19023,9 @@ window.SHIYI_QUESTION_BANK = {
         "number": 27,
         "kind": "m",
         "part": null
-      }
+      },
+      "practiceDuplicateOf": "c08-m33",
+      "practiceDuplicateGroup": "D050"
     },
     {
       "id": "c10-m19",
@@ -19032,7 +19078,9 @@ window.SHIYI_QUESTION_BANK = {
         "number": 9,
         "kind": "m",
         "part": null
-      }
+      },
+      "practiceDuplicateOf": "c11-m12",
+      "practiceDuplicateGroup": "D061"
     },
     {
       "id": "c02-s12",
@@ -19285,7 +19333,9 @@ window.SHIYI_QUESTION_BANK = {
         "number": 72,
         "kind": "s",
         "part": null
-      }
+      },
+      "practiceDuplicateOf": "c06-s60",
+      "practiceDuplicateGroup": "D027"
     },
     {
       "id": "c07-s74",
@@ -19781,7 +19831,9 @@ window.SHIYI_QUESTION_BANK = {
         "number": 78,
         "kind": "s",
         "part": null
-      }
+      },
+      "practiceDuplicateOf": "c07-s45",
+      "practiceDuplicateGroup": "D045"
     },
     {
       "id": "c06-s73",
@@ -19896,7 +19948,9 @@ window.SHIYI_QUESTION_BANK = {
         "number": 74,
         "kind": "s",
         "part": null
-      }
+      },
+      "practiceDuplicateOf": "c06-s65",
+      "practiceDuplicateGroup": "D028"
     },
     {
       "id": "c09-s37",
@@ -20057,7 +20111,9 @@ window.SHIYI_QUESTION_BANK = {
         "number": 76,
         "kind": "s",
         "part": null
-      }
+      },
+      "practiceDuplicateOf": "c06-s87",
+      "practiceDuplicateGroup": "D029"
     },
     {
       "id": "c08-s67",
@@ -20126,7 +20182,9 @@ window.SHIYI_QUESTION_BANK = {
         "number": 79,
         "kind": "s",
         "part": null
-      }
+      },
+      "practiceDuplicateOf": "c07-s89",
+      "practiceDuplicateGroup": "D048"
     },
     {
       "id": "c06-m44",
@@ -20907,7 +20965,9 @@ window.SHIYI_QUESTION_BANK = {
         "number": 10,
         "kind": "m",
         "part": null
-      }
+      },
+      "practiceDuplicateOf": "c03-m05",
+      "practiceDuplicateGroup": "D011"
     },
     {
       "id": "c03-m11",
@@ -20933,7 +20993,9 @@ window.SHIYI_QUESTION_BANK = {
         "number": 11,
         "kind": "m",
         "part": null
-      }
+      },
+      "practiceDuplicateOf": "c03-m06",
+      "practiceDuplicateGroup": "D012"
     },
     {
       "id": "c08-m30",
@@ -20959,7 +21021,9 @@ window.SHIYI_QUESTION_BANK = {
         "number": 30,
         "kind": "m",
         "part": null
-      }
+      },
+      "practiceDuplicateOf": "c08-m34",
+      "practiceDuplicateGroup": "D051"
     },
     {
       "id": "c06-m47",
@@ -21389,7 +21453,9 @@ window.SHIYI_QUESTION_BANK = {
         "number": 85,
         "kind": "s",
         "part": null
-      }
+      },
+      "practiceDuplicateOf": "c07-s75",
+      "practiceDuplicateGroup": "D047"
     },
     {
       "id": "c07-s86",
@@ -21412,7 +21478,9 @@ window.SHIYI_QUESTION_BANK = {
         "number": 86,
         "kind": "s",
         "part": null
-      }
+      },
+      "practiceDuplicateOf": "c07-s74",
+      "practiceDuplicateGroup": "D046"
     },
     {
       "id": "c07-s87",
@@ -21748,7 +21816,9 @@ window.SHIYI_QUESTION_BANK = {
         "number": 23,
         "kind": "s",
         "part": null
-      }
+      },
+      "practiceDuplicateOf": "c01-s07",
+      "practiceDuplicateGroup": "D004"
     },
     {
       "id": "c07-s88",
@@ -21914,7 +21984,7 @@ window.SHIYI_QUESTION_BANK = {
     {
       "id": "c06-s88",
       "chapter": 6,
-      "stem": "下列作品中，梵高创作的是（>B．《蒙娜·丽莎》（2022年真题）",
+      "stem": "下列作品中，梵高创作的是（　）（2022年真题）",
       "options": [
         "《向日葵》",
         "《蒙娜丽莎》",
@@ -22374,7 +22444,9 @@ window.SHIYI_QUESTION_BANK = {
         "number": 53,
         "kind": "m",
         "part": null
-      }
+      },
+      "practiceDuplicateOf": "c06-m08",
+      "practiceDuplicateGroup": "D025"
     },
     {
       "id": "c06-s94",
@@ -22604,7 +22676,9 @@ window.SHIYI_QUESTION_BANK = {
         "number": 97,
         "kind": "s",
         "part": null
-      }
+      },
+      "practiceDuplicateOf": "w26-c06-s15",
+      "practiceDuplicateGroup": "D036"
     },
     {
       "id": "c05-s42",
@@ -22943,7 +23017,9 @@ window.SHIYI_QUESTION_BANK = {
         "number": 54,
         "kind": "m",
         "part": null
-      }
+      },
+      "practiceDuplicateOf": "w26-c06-m13",
+      "practiceDuplicateGroup": "D033"
     },
     {
       "id": "c06-m55",
@@ -23044,7 +23120,9 @@ window.SHIYI_QUESTION_BANK = {
         "number": 26,
         "kind": "s",
         "part": null
-      }
+      },
+      "practiceDuplicateOf": "c01-s02",
+      "practiceDuplicateGroup": "D003"
     },
     {
       "id": "c06-s99",
@@ -23205,7 +23283,9 @@ window.SHIYI_QUESTION_BANK = {
         "number": 83,
         "kind": "s",
         "part": null
-      }
+      },
+      "practiceDuplicateOf": "c08-s91",
+      "practiceDuplicateGroup": "D054"
     },
     {
       "id": "c08-s84",
@@ -23458,7 +23538,9 @@ window.SHIYI_QUESTION_BANK = {
         "number": 103,
         "kind": "s",
         "part": null
-      }
+      },
+      "practiceDuplicateOf": "c06-s55",
+      "practiceDuplicateGroup": "D026"
     },
     {
       "id": "c05-m21",
@@ -24188,7 +24270,9 @@ window.SHIYI_QUESTION_BANK = {
         "number": 15,
         "kind": "m",
         "part": null
-      }
+      },
+      "practiceDuplicateOf": "c01-m09",
+      "practiceDuplicateGroup": "D002"
     },
     {
       "id": "c04-m26",
@@ -24374,7 +24458,9 @@ window.SHIYI_QUESTION_BANK = {
         "number": 29,
         "kind": "m",
         "part": null
-      }
+      },
+      "practiceDuplicateOf": "c07-m04",
+      "practiceDuplicateGroup": "D043"
     },
     {
       "id": "c08-m37",
@@ -24449,7 +24535,9 @@ window.SHIYI_QUESTION_BANK = {
         "number": 31,
         "kind": "s",
         "part": null
-      }
+      },
+      "practiceDuplicateOf": "c01-s02",
+      "practiceDuplicateGroup": "D003"
     },
     {
       "id": "c01-s32",
@@ -24633,7 +24721,9 @@ window.SHIYI_QUESTION_BANK = {
         "number": 106,
         "kind": "s",
         "part": null
-      }
+      },
+      "practiceDuplicateOf": "c06-s60",
+      "practiceDuplicateGroup": "D027"
     },
     {
       "id": "c06-s107",
@@ -24679,7 +24769,9 @@ window.SHIYI_QUESTION_BANK = {
         "number": 108,
         "kind": "s",
         "part": null
-      }
+      },
+      "practiceDuplicateOf": "c06-s93",
+      "practiceDuplicateGroup": "D030"
     },
     {
       "id": "c06-s109",
@@ -24863,7 +24955,9 @@ window.SHIYI_QUESTION_BANK = {
         "number": 36,
         "kind": "s",
         "part": null
-      }
+      },
+      "practiceDuplicateOf": "c12-s13",
+      "practiceDuplicateGroup": "D063"
     },
     {
       "id": "c06-s110",
@@ -24940,7 +25034,9 @@ window.SHIYI_QUESTION_BANK = {
         "number": 25,
         "kind": "m",
         "part": null
-      }
+      },
+      "practiceDuplicateOf": "w26-c05-m01",
+      "practiceDuplicateGroup": "D020"
     },
     {
       "id": "c07-m30",
@@ -24992,7 +25088,9 @@ window.SHIYI_QUESTION_BANK = {
         "number": 21,
         "kind": "m",
         "part": null
-      }
+      },
+      "practiceDuplicateOf": "c09-m14",
+      "practiceDuplicateGroup": "D055"
     },
     {
       "id": "c06-m61",

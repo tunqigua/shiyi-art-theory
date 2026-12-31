@@ -4,6 +4,16 @@
   var BANK = window.SHIYI_QUESTION_BANK;
   BANK.questions = BANK.questions.concat(window.SHIYI_FILL_BANK.questions);
   var fillFeedback = window.SHIYI_FILL_FEEDBACK.create(BANK.questions, window.SHIYI_EXPLANATIONS || {});
+  var DUPLICATE_MIGRATION_VERSION = "2026-12-30-practice-dedupe-v1";
+  var duplicateMap = {};
+  BANK.questions.forEach(function (q) {
+    if (q.practiceDuplicateOf) duplicateMap[q.id] = q.practiceDuplicateOf;
+  });
+  function practiceQuestions(filter) {
+    return BANK.questions.filter(function (q) {
+      return !q.practiceDuplicateOf && (!filter || filter(q));
+    });
+  }
   var STORAGE_KEY = "shiyi-art-theory-progress-v1";
   var REVIEW_DAYS = [1, 3, 7, 14, 30, 60, 90];
   var state = loadState();
@@ -54,6 +64,70 @@
 
   function getQuestion(id) {
     return BANK.questions.find(function (q) { return q.id === id; });
+  }
+
+  function duplicateCanonicalId(id) {
+    var current = id;
+    var seen = {};
+    while (duplicateMap[current] && !seen[current]) {
+      seen[current] = true;
+      current = duplicateMap[current];
+    }
+    return current;
+  }
+
+  function mergeReviewState(target, source) {
+    var reviews = [target && target.review, source && source.review].filter(Boolean);
+    if (!reviews.length) return undefined;
+    reviews.sort(function (a, b) { return String(a.due).localeCompare(String(b.due)); });
+    var passedDays = reviews.map(function (r) { return r.passedDay; }).filter(Boolean).sort();
+    return {
+      step: Math.max.apply(null, reviews.map(function (r) { return Number(r.step) || 0; })),
+      due: reviews[0].due,
+      passedDay: passedDays.length ? passedDays[passedDays.length - 1] : null
+    };
+  }
+
+  function mergeDuplicateStats() {
+    if (state.duplicateStatsMigrationVersion === DUPLICATE_MIGRATION_VERSION) return;
+    state.questionStats = state.questionStats || {};
+    state.favorites = Array.isArray(state.favorites) ? state.favorites : [];
+
+    Object.keys(duplicateMap).forEach(function (oldId) {
+      var targetId = duplicateCanonicalId(oldId);
+      if (targetId === oldId || !state.questionStats[oldId]) return;
+      var source = state.questionStats[oldId];
+      var target = state.questionStats[targetId];
+      if (!target) {
+        state.questionStats[targetId] = JSON.parse(JSON.stringify(source));
+        return;
+      }
+      var sourceTime = Date.parse(source.lastAt || "") || 0;
+      var targetTime = Date.parse(target.lastAt || "") || 0;
+      var latest = sourceTime > targetTime ? source : target;
+      var bestMs = [target.bestMs, source.bestMs].filter(function (value) {
+        return Number.isFinite(value);
+      });
+      target.attempts = (Number(target.attempts) || 0) + (Number(source.attempts) || 0);
+      target.wrongCount = (Number(target.wrongCount) || 0) + (Number(source.wrongCount) || 0);
+      target.lastCorrect = latest.lastCorrect;
+      target.lastDurationMs = latest.lastDurationMs;
+      target.bestMs = bestMs.length ? Math.min.apply(null, bestMs) : null;
+      target.lastAt = latest.lastAt;
+      var review = mergeReviewState(target, source);
+      if (review) target.review = review;
+      else delete target.review;
+    });
+
+    state.favorites = Array.from(new Set(state.favorites.map(duplicateCanonicalId)));
+    if (state.dailyQuestionIds) {
+      Object.keys(state.dailyQuestionIds).forEach(function (day) {
+        var ids = Array.isArray(state.dailyQuestionIds[day]) ? state.dailyQuestionIds[day] : [];
+        state.dailyQuestionIds[day] = Array.from(new Set(ids.map(duplicateCanonicalId)));
+      });
+    }
+    state.duplicateStatsMigrationVersion = DUPLICATE_MIGRATION_VERSION;
+    saveState();
   }
 
   function migrateRecords() {
@@ -166,7 +240,7 @@
   }
 
   function getChapterQuestions(chapterId, kind) {
-    return BANK.questions.filter(function (q) { return q.chapter === chapterId && (!kind || (kind === "fill" ? q.type === "fill" : q.type !== "fill")); });
+    return practiceQuestions(function (q) { return q.chapter === chapterId && (!kind || (kind === "fill" ? q.type === "fill" : q.type !== "fill")); });
   }
 
   function shuffle(items) {
@@ -296,7 +370,7 @@
   function startMix(range) {
     byId("mixScope").close();
     if (mixKind === "terms") return window.SHIYI_TERMS.mix(range);
-    var questions = BANK.questions.filter(function (q) {
+    var questions = practiceQuestions(function (q) {
       return (q.type === "fill") === (mixKind === "fill") && window.SHIYI_TERMS.inRange(q.chapter, range);
     });
     if (!questions.length) return showToast("该范围暂无题目");
@@ -699,7 +773,7 @@
   }
 
   function mistakeQuestions(kind) {
-    return BANK.questions.filter(function (question) {
+    return practiceQuestions(function (question) {
       return (!kind || questionKind(question) === kind) && state.questionStats[question.id] && state.questionStats[question.id].wrongCount > 0;
     }).sort(function (a, b) {
       return state.questionStats[a.id].review.due.localeCompare(state.questionStats[b.id].review.due) || state.questionStats[b.id].wrongCount - state.questionStats[a.id].wrongCount;
@@ -936,10 +1010,11 @@
     byId("progressRing").style.setProperty("--percent", Math.min(100, total / (state.dailyGoal || 20) * 100));
     var learned = new Set(state.attempts.map(function (attempt) { return attempt.questionId; }));
     Object.keys(state.questionStats).forEach(function (id) { if (state.questionStats[id].attempts > 0) learned.add(id); });
-    var learnedCount = BANK.questions.filter(function (q) { return learned.has(q.id); }).length;
-    byId("bankStatus").textContent = learnedCount + " / " + BANK.questions.length;
-    byId("bankStatus").title = "已学 / 总题量（提交过答案即计为已学，重复作答不重复计数）";
-    byId("bankStatus").setAttribute("aria-label", "已学 " + learnedCount + " 题 / 共 " + BANK.questions.length + " 题");
+    var activeBankQuestions = practiceQuestions();
+    var learnedCount = activeBankQuestions.filter(function (q) { return learned.has(q.id); }).length;
+    byId("bankStatus").textContent = learnedCount + " / " + activeBankQuestions.length;
+    byId("bankStatus").title = "已学 / 章节练习题量（重复题已在练习队列隐藏，原始题库仍完整保留）";
+    byId("bankStatus").setAttribute("aria-label", "已学 " + learnedCount + " 题 / 共 " + activeBankQuestions.length + " 题");
   }
 
   function refreshAll() {
@@ -1025,7 +1100,8 @@
   }
 
   function renderAudit() {
-    byId("bankSummary").textContent = "填空题 " + window.SHIYI_FILL_BANK.questions.length + " 道（按题逐空填写） · 另有 " + window.SHIYI_FILL_BANK.pending.length + " 项待核对；选择题已保留 " + BANK.sourceQuestionCount + " 道原题 · " + BANK.gradedSourceCount + " 道进入判分 · 多空题逐空练习";
+    var practiceDuplicateCount = BANK.questions.filter(function (q) { return q.practiceDuplicateOf; }).length;
+    byId("bankSummary").textContent = "填空题 " + window.SHIYI_FILL_BANK.questions.length + " 道（按题逐空填写） · 另有 " + window.SHIYI_FILL_BANK.pending.length + " 项待核对；选择题已保留 " + BANK.sourceQuestionCount + " 道原题 · " + BANK.gradedSourceCount + " 道进入判分 · 多空题逐空练习 · 练习队列隐藏 " + practiceDuplicateCount + " 条同题重复项（原始记录保留）";
     byId("auditSummary").textContent = "题库核对说明 · " + (BANK.pending.length + window.SHIYI_FILL_BANK.pending.length) + " 项待核对（不参与判分）";
     byId("answerPolicy").textContent = BANK.answerPolicy;
     (BANK.corrections || []).forEach(function (q) {
@@ -1142,6 +1218,7 @@
     finally { this.value = ""; }
   });
 
+  mergeDuplicateStats();
   migrateRecords();
   document.addEventListener("visibilitychange", function () {
     flushStudyTime();
