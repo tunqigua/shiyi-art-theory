@@ -305,6 +305,70 @@
     return { queue: ids.map(function (id) { return questionMap.get(id); }), index: index, answer: answer, restored: true };
   }
 
+  function chapterTypeGroup(question) {
+    if (question.type === "fill") return "fill";
+    return question.multiple ? "multiple" : "single";
+  }
+
+  function buildLegacyChapterResume(chapterId, kind) {
+    var current = getChapterQuestions(chapterId, kind);
+    if (current.length < 20) return null;
+    var activeMap = new Map(current.map(function (q) { return [q.id, q]; }));
+    var attemptedAt = new Map();
+    function remember(rawId, at) {
+      var id = duplicateCanonicalId(rawId);
+      var time = Date.parse(at);
+      if (!activeMap.has(id) || !Number.isFinite(time)) return;
+      var previous = attemptedAt.get(id) || 0;
+      if (time > previous) attemptedAt.set(id, time);
+    }
+    Object.keys(state.questionStats || {}).forEach(function (id) {
+      var stat = state.questionStats[id];
+      if (stat && stat.lastAt) remember(id, stat.lastAt);
+    });
+    (state.attempts || []).forEach(function (attempt) {
+      if (attempt && attempt.questionId && attempt.at) remember(attempt.questionId, attempt.at);
+    });
+    var attemptedCount = attemptedAt.size;
+    if (attemptedCount < 10 || attemptedCount >= current.length) return null;
+
+    var groupNames = kind === "fill" ? ["fill"] : ["single", "multiple"];
+    var groups = groupNames.map(function (name) {
+      var items = current.filter(function (q) { return chapterTypeGroup(q) === name; });
+      var done = items.filter(function (q) { return attemptedAt.has(q.id); })
+        .sort(function (a, b) { return attemptedAt.get(a.id) - attemptedAt.get(b.id); });
+      var rest = shuffle(items.filter(function (q) { return !attemptedAt.has(q.id); }));
+      return { name: name, items: done.concat(rest), doneCount: done.length, restCount: rest.length };
+    }).filter(function (group) { return group.items.length; });
+
+    var latestId = null;
+    var latestTime = 0;
+    attemptedAt.forEach(function (time, id) {
+      if (time > latestTime) { latestTime = time; latestId = id; }
+    });
+    var latestQuestion = current.find(function (q) { return q.id === latestId; });
+    var latestGroupName = latestQuestion ? chapterTypeGroup(latestQuestion) : groups[0].name;
+    var targetIndex = groups.findIndex(function (group) { return group.name === latestGroupName; });
+    if (targetIndex < 0) targetIndex = 0;
+    while (targetIndex < groups.length && groups[targetIndex].restCount === 0) targetIndex += 1;
+    if (targetIndex >= groups.length) return null;
+
+    var index = 0;
+    for (var i = 0; i < targetIndex; i += 1) index += groups[i].items.length;
+    index += groups[targetIndex].doneCount;
+    if (index >= current.length) return null;
+    var queue = groups.reduce(function (all, group) { return all.concat(group.items); }, []);
+    return {
+      queue: queue,
+      index: index,
+      answer: null,
+      restored: true,
+      legacy: true,
+      attemptedCount: attemptedCount,
+      totalCount: current.length
+    };
+  }
+
   function persistChapterSession() {
     if (session.mode !== "chapter" || session.chapterId == null || !session.chapterKind) return;
     var question = session.queue[session.index];
@@ -317,6 +381,7 @@
       ids: session.queue.map(function (q) { return q.id; }),
       index: session.index,
       updatedAt: new Date().toISOString(),
+      manual: Boolean(session.manualStart),
       answer: session.answered && session.lastAnswer ? {
         questionId: question.id,
         selected: session.lastAnswer.selected.slice(),
@@ -333,7 +398,7 @@
     saveState();
   }
 
-  function beginChapterQueue(chapterId, kind, queue, index, answer) {
+  function beginChapterQueue(chapterId, kind, queue, index, answer, manual) {
     session.queue = queue;
     session.index = index || 0;
     session.mode = "chapter";
@@ -341,6 +406,7 @@
     session.chapterKind = kind;
     session.lastAnswer = null;
     session.restoreAnswer = answer || null;
+    session.manualStart = Boolean(manual);
     beginQuestion();
   }
 
@@ -351,7 +417,7 @@
     var queue = orderQuestions(questions);
     session.lastAnswer = null;
     session.restoreAnswer = null;
-    beginChapterQueue(session.chapterId, session.chapterKind, queue, 0, null);
+    beginChapterQueue(session.chapterId, session.chapterKind, queue, 0, null, true);
     persistChapterSession();
     showToast("已从第一题重新开始，答题记录和错题不会清空");
   }
@@ -446,16 +512,31 @@
     }
     var saved = (state.chapterSessions || {})[chapterSessionKey(chapterId, kind)];
     var resolved = resolveChapterQueue(chapterId, kind, saved);
-    if (resolved.restored && saved && resolved.index < resolved.queue.length) {
-      pendingChapterStart = { chapterId: chapterId, kind: kind, resolved: resolved };
-      var chapter = BANK.chapters.find(function (item) { return item.id === chapterId; });
-      var kindName = kind === "fill" ? "填空" : "选择";
+    var kindName = kind === "fill" ? "填空" : "选择";
+    var hasUsableSession = resolved.restored && saved && resolved.index < resolved.queue.length;
+    var hasStartedSession = hasUsableSession && (resolved.index > 0 || Boolean(resolved.answer) || Boolean(saved.manual));
+    var legacy = !hasStartedSession ? buildLegacyChapterResume(chapterId, kind) : null;
+
+    if (hasStartedSession) {
+      pendingChapterStart = { chapterId: chapterId, kind: kind, mode: "session", resolved: resolved, manual: Boolean(saved.manual) };
       byId("chapterResumeTitle").textContent = "继续第" + chapterId + "章" + kindName + "练习？";
       byId("chapterResumeText").textContent = "上次练到第 " + (resolved.index + 1) + " / " + resolved.queue.length + " 题。继续会回到这一题；重新开始会从第 1 题顺序练起，不会清空错题、统计和收藏。";
+      byId("chapterResumeContinueButton").textContent = "继续答题";
       byId("chapterResumeDialog").showModal();
       return;
     }
-    beginChapterQueue(chapterId, kind, resolved.queue, 0, null);
+
+    if (legacy) {
+      pendingChapterStart = { chapterId: chapterId, kind: kind, mode: "legacy", resolved: legacy };
+      byId("chapterResumeTitle").textContent = "接着更新前的第" + chapterId + "章" + kindName + "进度？";
+      byId("chapterResumeText").textContent = "本机记录显示约练过 " + legacy.attemptedCount + " / " + legacy.totalCount + " 道不同题。旧版本没有保存当时的随机顺序，无法精确还原原来的题号排列；继续后会优先进入尚未练过的题，剩余顺序重新生成。也可以从第 1 题重新开始，错题、统计和收藏不会清空。";
+      byId("chapterResumeContinueButton").textContent = "从未做题继续";
+      byId("chapterResumeDialog").showModal();
+      return;
+    }
+
+    var startIndex = hasUsableSession ? resolved.index : 0;
+    beginChapterQueue(chapterId, kind, resolved.queue, startIndex, hasUsableSession ? resolved.answer : null, hasUsableSession && saved.manual);
     persistChapterSession();
   }
 
@@ -464,7 +545,16 @@
     var pending = pendingChapterStart;
     pendingChapterStart = null;
     byId("chapterResumeDialog").close();
-    beginChapterQueue(pending.chapterId, pending.kind, pending.resolved.queue, pending.resolved.index, pending.resolved.answer);
+    beginChapterQueue(
+      pending.chapterId,
+      pending.kind,
+      pending.resolved.queue,
+      pending.resolved.index,
+      pending.resolved.answer,
+      pending.mode === "session" ? pending.manual : false
+    );
+    if (pending.mode === "legacy") showToast("已按历史答题记录定位到未做题；旧随机顺序无法完全还原");
+    persistChapterSession();
   }
 
   function restartPendingChapter() {
@@ -473,7 +563,7 @@
     pendingChapterStart = null;
     byId("chapterResumeDialog").close();
     var queue = orderQuestions(getChapterQuestions(pending.chapterId, pending.kind));
-    beginChapterQueue(pending.chapterId, pending.kind, queue, 0, null);
+    beginChapterQueue(pending.chapterId, pending.kind, queue, 0, null, true);
     persistChapterSession();
   }
 
