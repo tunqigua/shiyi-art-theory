@@ -17,7 +17,7 @@
   var STORAGE_KEY = "shiyi-art-theory-progress-v1";
   var REVIEW_DAYS = [1, 3, 7, 14, 30, 60, 90];
   var state = loadState();
-  var session = { queue: [], index: 0, answered: false, startedAt: 0, timer: null, mode: "chapter", selected: null, intro: false, chapterId: null, chapterKind: null, lastAnswer: null, restoreAnswer: null };
+  var session = { queue: [], index: 0, answered: false, startedAt: 0, timer: null, mode: "chapter", selected: null, intro: false, chapterId: null, chapterKind: null, lastAnswer: null, restoreAnswer: null, baseIds: [], loopIds: [] };
   var lastOptionOrders = {};
   var studyStartedAt = null;
   var calendarMonth = null;
@@ -285,24 +285,37 @@
 
   function resolveChapterQueue(chapterId, kind, saved) {
     var current = getChapterQuestions(chapterId, kind);
-    var fresh = { queue: orderQuestions(current), index: 0, answer: null, restored: false };
+    var fresh = { queue: orderQuestions(current), index: 0, answer: null, restored: false, loopIds: [] };
     if (!saved || !Array.isArray(saved.ids) || !current.length) return fresh;
     var questionMap = new Map(current.map(function (q) { return [q.id, q]; }));
     var seen = {};
+    var invalid = false;
     var ids = [];
-    saved.ids.forEach(function (id) {
-      var canonicalId = duplicateCanonicalId(id);
-      if (!questionMap.has(canonicalId) || seen[canonicalId]) return;
+    saved.ids.forEach(function (rawId) {
+      var canonicalId = duplicateCanonicalId(rawId);
+      if (!questionMap.has(canonicalId)) {
+        invalid = true;
+        return;
+      }
       seen[canonicalId] = true;
       ids.push(canonicalId);
     });
-    if (ids.length !== current.length || current.some(function (q) { return !seen[q.id]; })) return fresh;
+    if (invalid || !ids.length || current.some(function (q) { return !seen[q.id]; })) return fresh;
     var index = Math.max(0, Math.min(Number(saved.index) || 0, ids.length - 1));
     var answerQuestion = questionMap.get(ids[index]);
     var answer = saved.answer && saved.answer.questionId === ids[index] && isValidAnswerSelection(answerQuestion, saved.answer.selected)
       ? { questionId: ids[index], selected: saved.answer.selected.slice(), correct: Boolean(saved.answer.correct) }
       : null;
-    return { queue: ids.map(function (id) { return questionMap.get(id); }), index: index, answer: answer, restored: true };
+    var loopIds = Array.isArray(saved.loopIds)
+      ? Array.from(new Set(saved.loopIds.map(duplicateCanonicalId).filter(function (id) { return questionMap.has(id); })))
+      : [];
+    return {
+      queue: ids.map(function (id) { return questionMap.get(id); }),
+      index: index,
+      answer: answer,
+      restored: true,
+      loopIds: loopIds
+    };
   }
 
   function chapterTypeGroup(question) {
@@ -382,6 +395,7 @@
       index: session.index,
       updatedAt: new Date().toISOString(),
       manual: Boolean(session.manualStart),
+      loopIds: Array.isArray(session.loopIds) ? Array.from(new Set(session.loopIds)) : [],
       answer: session.answered && session.lastAnswer ? {
         questionId: question.id,
         selected: session.lastAnswer.selected.slice(),
@@ -398,7 +412,7 @@
     saveState();
   }
 
-  function beginChapterQueue(chapterId, kind, queue, index, answer, manual) {
+  function beginChapterQueue(chapterId, kind, queue, index, answer, manual, loopIds) {
     session.queue = queue;
     session.index = index || 0;
     session.mode = "chapter";
@@ -407,6 +421,7 @@
     session.lastAnswer = null;
     session.restoreAnswer = answer || null;
     session.manualStart = Boolean(manual);
+    session.loopIds = Array.isArray(loopIds) ? loopIds.slice() : [];
     beginQuestion();
   }
 
@@ -536,7 +551,15 @@
     }
 
     var startIndex = hasUsableSession ? resolved.index : 0;
-    beginChapterQueue(chapterId, kind, resolved.queue, startIndex, hasUsableSession ? resolved.answer : null, hasUsableSession && saved.manual);
+    beginChapterQueue(
+      chapterId,
+      kind,
+      resolved.queue,
+      startIndex,
+      hasUsableSession ? resolved.answer : null,
+      hasUsableSession && saved.manual,
+      hasUsableSession ? resolved.loopIds : []
+    );
     persistChapterSession();
   }
 
@@ -551,7 +574,8 @@
       pending.resolved.queue,
       pending.resolved.index,
       pending.resolved.answer,
-      pending.mode === "session" ? pending.manual : false
+      pending.mode === "session" ? pending.manual : false,
+      pending.resolved.loopIds || []
     );
     if (pending.mode === "legacy") showToast("已按历史答题记录定位到未做题；旧随机顺序无法完全还原");
     persistChapterSession();
@@ -931,8 +955,26 @@
     container.appendChild(details);
   }
 
+  function isScheduledChapterRetry(question) {
+    return session.mode === "chapter" && Array.isArray(session.loopIds) && session.loopIds.indexOf(question.id) !== -1;
+  }
+
+  function scheduleLoopQuestion(question) {
+    if (session.mode === "chapter") {
+      session.loopIds = Array.isArray(session.loopIds) ? session.loopIds : [];
+      if (session.loopIds.indexOf(question.id) === -1) session.loopIds.push(question.id);
+    }
+    var alreadyLater = session.queue.slice(session.index + 1).some(function (q) { return q.id === question.id; });
+    if (alreadyLater) return false;
+    session.queue.splice(Math.min(session.index + 4, session.queue.length), 0, question);
+    byId("nextButton").textContent = "稍后再练 · 下一题";
+    return true;
+  }
+
   function recordAttempt(question, correct, durationMs, selectedIndex) {
     var current = state.questionStats[question.id] || { attempts: 0, wrongCount: 0, bestMs: null };
+    var scheduledChapterRetry = isScheduledChapterRetry(question);
+    var countsAsReviewPass = session.mode === "review" || scheduledChapterRetry;
     current.attempts += 1;
     current.wrongCount += correct ? 0 : 1;
     current.lastCorrect = correct;
@@ -941,21 +983,32 @@
     current.lastAt = new Date().toISOString();
     if (!correct) {
       current.review = { step: 0, due: todayKey(), passedDay: null };
-      if (session.mode === "review" && !session.queue.slice(session.index + 1).some(function (q) { return q.id === question.id; })) {
-        session.queue.splice(Math.min(session.index + 4, session.queue.length), 0, question);
-        byId("nextButton").textContent = "稍后再练 · 下一题";
-      }
-    } else if (session.mode === "review" && current.review && current.review.due <= todayKey() && current.review.passedDay !== todayKey()) {
+      if (session.mode === "review" || session.mode === "chapter") scheduleLoopQuestion(question);
+    } else if (countsAsReviewPass && current.review && current.review.due <= todayKey() && current.review.passedDay !== todayKey()) {
       var days = REVIEW_DAYS[Math.min(current.review.step, REVIEW_DAYS.length - 1)];
       current.review.step = Math.min(current.review.step + 1, REVIEW_DAYS.length);
       current.review.due = todayKey(new Date(Date.parse(todayKey() + "T12:00:00+08:00") + days * 86400000));
       current.review.passedDay = todayKey();
     }
-    if (session.mode === "review") {
-      var reviewNote = document.createElement("p");
-      reviewNote.className = "review-feedback";
-      reviewNote.textContent = correct ? "本轮已答对 · 下次复习 " + current.review.due.replace(/-/g, "/") : "本题稍后再次出现，答对后进入间隔复习。";
-      byId("answerExplanation").appendChild(reviewNote);
+    if (correct && scheduledChapterRetry && Array.isArray(session.loopIds)) {
+      session.loopIds = session.loopIds.filter(function (id) { return id !== question.id; });
+    }
+    if (session.mode === "review" || session.mode === "chapter") {
+      var shouldShowLoopNote = session.mode === "review" || !correct || scheduledChapterRetry;
+      if (shouldShowLoopNote) {
+        var reviewNote = document.createElement("p");
+        reviewNote.className = "review-feedback";
+        if (!correct) {
+          reviewNote.textContent = session.mode === "chapter"
+            ? "已记入错题本；本题会在后面再次出现，当轮回练答对后结束循环。"
+            : "本题稍后再次出现，答对后进入间隔复习。";
+        } else if (current.review && current.review.passedDay === todayKey()) {
+          reviewNote.textContent = (scheduledChapterRetry ? "本章回练答对 · " : "本轮已答对 · ") + "下次复习 " + current.review.due.replace(/-/g, "/");
+        } else {
+          reviewNote.textContent = scheduledChapterRetry ? "本章回练答对，本题循环结束。" : "本轮已答对。";
+        }
+        byId("answerExplanation").appendChild(reviewNote);
+      }
     }
     state.questionStats[question.id] = current;
     addDailyAnswer(todayKey(), correct);
